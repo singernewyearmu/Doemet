@@ -1,9 +1,20 @@
 import { onActivated, onBeforeUnmount, onDeactivated, ref, shallowRef, watch } from 'vue'
-import { api } from './api.js'
+import { api, isConnectionFailure } from './api.js'
 import { invoke, native } from './native.js'
 
 // 只在用户点击恢复且授权成功后，向主播页面移交一次媒体流。直接打开路由不会请求权限。
 export const pendingBroadcast = shallowRef(null)
+
+export async function createLiveRoom(body, signal) {
+  try {
+    return await api('live', { body, signal })
+  } catch (error) {
+    signal.throwIfAborted()
+    if (!isConnectionFailure(error)) throw error
+  }
+  // 服务端按主播和请求编号返回原房间，重试不能更换编号。
+  return api('live', { body, signal })
+}
 
 export async function openLiveCamera(signal) {
   if (!window.RTCPeerConnection) throw { code: 'MEDIA_DENIED' }
@@ -128,6 +139,8 @@ export function liveSession(id, video, stream, onUpdate, onFailure, viewId = cry
   const signal = controller.signal
   const path = 'live/' + id
   const host = !!stream
+  const startupDeadline = performance.now() + 10000
+  let joined = false
   let timer, hasCover = false,
     failures = 0
   async function transmit(peer, connection, description) {
@@ -178,11 +191,9 @@ export function liveSession(id, video, stream, onUpdate, onFailure, viewId = cry
       connection = create(member.id, member.joined)
       for (const track of stream.getTracks()) connection.addTrack(track, stream)
       await transmit(member.id, connection, await connection.createOffer())
-    } catch (error) {
-      if (!connection) {
-        if (!signal.aborted) onFailure(error)
-        return
-      }
+    } catch {
+      // 单个观众的协商失败只影响该连接，下一次心跳再尝试。
+      if (!connection) return
       connection.close()
       if (peers.get(member.id)?.connection === connection) peers.delete(member.id)
     }
@@ -191,6 +202,7 @@ export function liveSession(id, video, stream, onUpdate, onFailure, viewId = cry
     try {
       const state = await api(path + '/sync', { body: { visitId, viewId, broadcasting: host }, signal })
       if (signal.aborted) return
+      joined = true
       hasCover = !!state.coverId
       if (hasCover && !state.videoLive) {
         // 主播已离开。只释放视频连接，房间心跳和聊天继续使用本次访问。
@@ -226,7 +238,10 @@ export function liveSession(id, video, stream, onUpdate, onFailure, viewId = cry
       failures = 0
     } catch (error) {
       if (signal.aborted) return
-      if (error.status === 403 || error.status === 410 || ++failures >= 3) {
+      failures++
+      // 首次心跳前给主播短暂恢复时间，权限、会话冲突和关房立即生效。
+      const recovering = host && !joined && performance.now() < startupDeadline && isConnectionFailure(error)
+      if ([401, 403, 410].includes(error.status) || error.code === 'LIVE_ACTIVE' || (failures >= 3 && !recovering)) {
         onFailure(error)
         return
       }

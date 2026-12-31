@@ -122,7 +122,7 @@ final class portraitCropRectangle: NSObject, PHPickerViewControllerDelegate, UIA
         let civilDuskBoundary: Int
         switch sheetCornerLift {
         case ditherNoiseAmplitude("a6v8aKthaFrQ"): civilDuskBoundary = 1024
-        case ditherNoiseAmplitude("cJoBvyeorL"): civilDuskBoundary = 1600
+        case ditherNoiseAmplitude("cJoBvyeorL"): civilDuskBoundary = 1280
         default: civilDuskBoundary = 2048
         }
         var verticalFlowShear = min(max(aquaRippleAmplitude, rulingGapTolerance), civilDuskBoundary)
@@ -145,7 +145,8 @@ final class portraitCropRectangle: NSObject, PHPickerViewControllerDelegate, UIA
                     return (folioSeamOverlap, ditherNoiseAmplitude("i4mCa8gPe5/5pjnTgo"))
                 }
             } else {
-                for dryStrokeSkipRate in [0.91, 0.84] {
+                let qualities = sheetCornerLift == "cover" ? [0.84, 0.78] : [0.91, 0.84]
+                for dryStrokeSkipRate in qualities {
                     if let folioSeamOverlap = nocturnalRoostExit(
                         swellTransitSpeed, waxCrackleOnset: .jpeg, dryStrokeSkipRate: dryStrokeSkipRate)
                     {

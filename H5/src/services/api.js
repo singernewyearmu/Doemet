@@ -68,6 +68,7 @@ const messages = {
   ROOM_ENDED: 'This stream has ended.',
   LIVE_ACTIVE: 'You’re already live on another device.',
   STREAM_UNAVAILABLE: 'Couldn’t connect to the live video. Try again.',
+  LIVE_COVER_UNAVAILABLE: 'Couldn’t confirm the cover upload. Tap Start live to retry.',
   INVALID_AUDIO: 'Unsupported recording. Try again.',
   INVALID_CONFIRMATION: 'Check your password and try again.',
   MEDIA_DENIED: 'Camera or microphone unavailable. Check permissions and try again.',
@@ -97,6 +98,11 @@ export function errorText(error) {
   return 'Couldn’t connect. Check your connection and try again.'
 }
 
+export function isConnectionFailure(error) {
+  if (error.status) return [408, 500, 502, 503, 504].includes(error.status)
+  return error.code === 'NETWORK' || error instanceof TypeError || error.message === 'Timeout'
+}
+
 async function request(path, options, accessToken) {
   const { body, signal, method, binary } = options
   const headers = { 'X-Doemet-Client': 'h5', 'X-Doemet-Environment': environment }
@@ -111,7 +117,8 @@ async function request(path, options, accessToken) {
   const cancel = () => controller.abort()
   if (signal?.aborted) cancel()
   signal?.addEventListener('abort', cancel, { once: true })
-  const timeout = setTimeout(() => controller.abort(new Error('Timeout')), 12000)
+  const timeoutMs = path.startsWith('media/upload?liveCoverId=') ? 30000 : 12000
+  const timeout = setTimeout(() => controller.abort(new Error('Timeout')), timeoutMs)
   try {
     const response = await fetch('./api/v2/' + path, {
       headers,
@@ -123,7 +130,11 @@ async function request(path, options, accessToken) {
       cache: 'no-store'
     })
     if (response.ok && binary) return await response.blob()
-    const payload = await response.json()
+    // 网关超时可能返回 HTML，仍需保留状态码以判断能否安全重试。
+    const payload = await response.json().catch(error => {
+      if (!response.ok) throw Object.assign(error, { status: response.status })
+      throw error
+    })
     if (!response.ok || !Object.hasOwn(payload, 'data')) {
       throw Object.assign(new Error('Request failed'), { code: payload.error?.code, status: response.status })
     }

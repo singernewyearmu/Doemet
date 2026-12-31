@@ -168,6 +168,21 @@ export function resourceRoutes(api, pool) {
     return request
   }
 
+  // 回执丢失时只允许上传者找回本次封面。建房仍须按原规则校验图片归属。
+  async function liveCover(db, ctx, requestId) {
+    if (ctx.publicId !== '83293368' || typeof requestId !== 'string' ||
+        !/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/.test(requestId)) {
+      fail(422, 'VALIDATION_ERROR', '封面请求编号无效')
+    }
+    return one(db, `SELECT id,hash,mime,size FROM Media WHERE appId=? AND ownerId=?
+      AND attributes->>'$.liveCoverRequest'=? AND status='active' AND deletedAt IS NULL`,
+      [ctx.app, ctx.me, requestId])
+  }
+  api('GET', '/media/live-cover/:requestId', 'media', async ({ ctx, params }) => {
+    const cover = await liveCover(pool, ctx, params.requestId)
+    return { id: cover?.id ?? null }
+  })
+
   api('POST', '/media/upload', 'media', async (req, reply) => {
     if (!req.isMultipart()) fail(415, 'FILE_REQUIRED', '请上传图片')
     const file = await req.file()
@@ -187,15 +202,27 @@ export function resourceRoutes(api, pool) {
     const { app, me } = req.ctx
     const hash = digest(data)
     const id = uid()
+    const coverRequest = req.query.liveCoverId
     return transaction(pool, async (db) => {
       await lockUsers(db, app, [me])
+      const attributes = {}
+      if (coverRequest !== undefined) {
+        // 同一用户的并发重试在行锁内串行处理，禁止一个编号绑定两张图。
+        const previous = await liveCover(db, req.ctx, coverRequest)
+        if (previous) {
+          if (previous.hash !== hash || previous.mime !== mime) fail(409, 'REQUEST_REUSED', '封面已更改')
+          reply.code(201)
+          return { id: previous.id, mime, size: previous.size }
+        }
+        attributes.liveCoverRequest = coverRequest
+      }
       await db.execute(
         'INSERT INTO MediaBlob(appId,hash,data) VALUES (?,?,?) ON DUPLICATE KEY UPDATE hash=hash',
         [app, hash, data]
       )
       await db.execute(
-        'INSERT INTO Media(id,appId,ownerId,hash,mime,size,attributes) VALUES (?,?,?,?,?,?,JSON_OBJECT())',
-        [id, app, me, hash, mime, data.length]
+        'INSERT INTO Media(id,appId,ownerId,hash,mime,size,attributes) VALUES (?,?,?,?,?,?,?)',
+        [id, app, me, hash, mime, data.length, JSON.stringify(attributes)]
       )
       reply.code(201)
       return { id, mime, size: data.length }

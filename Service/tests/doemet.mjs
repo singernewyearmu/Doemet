@@ -266,6 +266,21 @@ async function scenario(base, env, db, signingKey, launch) {
   const source = readFileSync(resolve(root, 'scripts/connection-avatars/community-campfire.webp'))
   const largeUpload = new FormData()
   largeUpload.append('file', new Blob([source], { type: 'image/webp' }), 'cover.webp')
+  // 首播封面已经入库但客户端没有收到成功回执，查回和重传都应只得到本人的同一条记录。
+  const uploadKey = uid()
+  const coverUploadPath = 'media/upload?liveCoverId=' + uploadKey
+  const receiptPath = 'media/live-cover/' + uploadKey
+  assert.deepEqual(await get(a, receiptPath), { id: null })
+  const [firstCover, repeatedCover] = await Promise.all([send(a, coverUploadPath, upload, 201), send(a, coverUploadPath, upload, 201)])
+  assert.deepEqual(repeatedCover, firstCover)
+  assert.notEqual(firstCover.id, media.id)
+  assert.deepEqual(await get(a, receiptPath), { id: firstCover.id })
+  assert.deepEqual(await get(b, receiptPath), { id: null })
+  await get(b, 'media/' + firstCover.id + '/content', 404)
+  await send(a, coverUploadPath, largeUpload, 409)
+  await send(a, 'media/upload?liveCoverId=bad', upload, 422)
+  await get(a, 'media/live-cover/bad', 422)
+  await get(null, receiptPath, 401)
   const largePhoto = await send(a, 'media/upload', largeUpload, 201)
   const cardPath = 'media/' + largePhoto.id + '/content?size=card'
   const [firstPreview, secondPreview] = await Promise.all([get(a, cardPath), get(a, cardPath)])

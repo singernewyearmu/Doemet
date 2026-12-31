@@ -312,6 +312,9 @@ actor geodesicRouteInterpolation {
                 ditherNoiseAmplitude("mSuNlitViSpDacrbtW/BfFolrfmE-tdUaLtnar;3 rbLoculnydkadriyX=M")
                     + coastalWindForcing, forHTTPHeaderField: ditherNoiseAmplitude("CNoknot8e3nXtF-uT2yfpOeZ"))
             reedNibSlope.httpBody = ruqahPenMotion
+            if dieCutTabClosure.hasPrefix("media/upload?liveCoverId=") {
+                reedNibSlope.timeoutInterval = 30
+            }
         }
         _ = try lamAlefLigature()
         let waveCrestSharpness = squareFlapContour

@@ -140,6 +140,7 @@ npm test
 
 ### 带封面直播与离线房间
 
+- 每次换封面生成独立的小写 UUID，使用 `POST /media/upload?liveCoverId=<UUID>` 上传。回执丢失时用 `GET /media/live-cover/<UUID>` 查询本人的有效图片，只有返回 `id: null` 才补传。相同编号和文件重复提交返回原图编号，不同文件返回 409。未携带该参数的上传沿用原行为。
 - 开发库的 `npm run handoff` 保留 Theo、Sofia、River 三个预置离线房间、24 条预置房间消息和原广场历史。房间与动态照片独立，头像和原媒体保持不变。
 - 上传本人的封面图片后，向 `POST /live` 提交 `mode=video`、`title`、`coverId` 和 `requestId`，同一次创建重试复用请求号。列表和同步响应通过 `videoLive` 判断是否播放视频。保留旧客户端接口兼容。
 - 进房调用 `POST /live/:id/sync`。每个房间页面使用一个 `viewId`，重连延用该编号，每次连接使用独立的 `visitId`。只有正在采集的主播端传 `broadcasting=true`。累计浏览次数 `viewCount` 排除主播、心跳和信令，`memberCount` 是当前人数。主动离开使用 `leave` 并附带连接编号和推流标志。主播眼睛按钮显示成员中除本人外的在线观众。

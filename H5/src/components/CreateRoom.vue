@@ -1,8 +1,8 @@
 <script setup>
 import { nextTick, onBeforeUnmount, onDeactivated, ref, shallowRef, watch } from 'vue'
 import { upload } from '../services/content.js'
-import { openLiveCamera } from '../services/stream.js'
-import { api, errorText } from '../services/api.js'
+import { createLiveRoom, openLiveCamera } from '../services/stream.js'
+import { errorText } from '../services/api.js'
 import { useTask } from '../services/task.js'
 
 const props = defineProps({ initialProblem: String })
@@ -21,6 +21,7 @@ const mirrored = ref(false)
 const retaking = ref(false)
 let file
 let coverId
+let coverUploadId
 let requestId = crypto.randomUUID()
 let previewTimeout
 
@@ -49,6 +50,7 @@ function changeCover(next, fromCamera) {
   file = next
   cameraFrame.value = fromCamera
   coverId = null
+  coverUploadId = crypto.randomUUID()
   requestId = crypto.randomUUID()
   problem.value = ''
 }
@@ -75,7 +77,7 @@ async function takeCover(signal) {
   const height = Math.min(video.videoHeight, video.videoWidth / ratio)
   const left = (video.videoWidth - width) / 2
   const top = (video.videoHeight - height) / 2
-  const scale = Math.min(1, 1600 / Math.max(width, height))
+  const scale = Math.min(1, 1280 / Math.max(width, height))
   const canvas = document.createElement('canvas')
   canvas.width = Math.round(width * scale)
   canvas.height = Math.round(height * scale)
@@ -87,7 +89,7 @@ async function takeCover(signal) {
       context.scale(-1, 1)
     }
     context.drawImage(video, left, top, width, height, 0, 0, canvas.width, canvas.height)
-    const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/jpeg', 0.92))
+    const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/jpeg', 0.86))
     if (signal.aborted) return
     if (!blob?.size) throw { code: 'MEDIA_DENIED' }
     changeCover(new File([blob], 'cover.jpg', { type: blob.type }), true)
@@ -141,12 +143,18 @@ async function startLive(signal) {
     return cameraUnavailable()
   }
   if (!coverId) {
-    const uploaded = await upload(file, signal, 'cover')
+    const uploaded = await upload(file, signal, 'cover', coverUploadId)
     if (signal.aborted) return
     coverId = uploaded
   }
   const body = { mode: 'video', title: title.value.trim(), coverId, requestId }
-  const result = await api('live', { body, signal })
+  let result
+  try {
+    result = await createLiveRoom(body, signal)
+  } catch (error) {
+    if (!signal.aborted && error.status === 410) requestId = crypto.randomUUID()
+    throw error
+  }
   if (signal.aborted) return
   if (result.videoLive === false) {
     requestId = crypto.randomUUID()

@@ -1,5 +1,5 @@
 import { native } from './native.js'
-import { api, user } from './api.js'
+import { api, isConnectionFailure, user } from './api.js'
 export const carriers = { pigeon: 'Pigeon', bat: 'Bat', letter: 'Letter', whisper: 'Whisper', bottle: 'Bottle' }
 export const papers = {
   classic: 'Classic',
@@ -48,9 +48,10 @@ async function preparePhoto(file, purpose, signal) {
     URL.revokeObjectURL(url)
   }
   signal.throwIfAborted()
-  const maxEdge = { avatar: 1024, cover: 1600, moment: 2048, postcard: 2048 }[purpose]
+  const maxEdge = { avatar: 1024, cover: 1280, moment: 2048, postcard: 2048 }[purpose]
   const edge = Math.max(image.naturalWidth, image.naturalHeight)
-  if (edge <= maxEdge && file.size <= 1024 * 1024) return file
+  const keepBytes = purpose === 'cover' ? 256 * 1024 : 1024 * 1024
+  if (edge <= maxEdge && file.size <= keepBytes) return file
 
   const canvas = document.createElement('canvas')
   const context = canvas.getContext('2d')
@@ -64,7 +65,8 @@ async function preparePhoto(file, purpose, signal) {
       canvas.height = Math.max(1, Math.round(image.naturalHeight * scale))
       context.imageSmoothingQuality = 'high'
       context.drawImage(image, 0, 0, canvas.width, canvas.height)
-      const blob = await new Promise(resolve => canvas.toBlob(resolve, file.type, 0.91))
+      const quality = purpose === 'cover' ? 0.84 : 0.91
+      const blob = await new Promise(resolve => canvas.toBlob(resolve, file.type, quality))
       if (!blob) throw { code: 'INVALID_IMAGE' }
       if (blob.size <= 5242880) {
         if (scale === 1 && file.size <= blob.size) return file
@@ -78,7 +80,7 @@ async function preparePhoto(file, purpose, signal) {
   }
 }
 
-export async function upload(file, signal, purpose = 'postcard') {
+export async function upload(file, signal, purpose = 'postcard', liveCoverId) {
   signal.throwIfAborted()
   if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type)) throw { code: 'INVALID_IMAGE' }
   if (!native) file = await preparePhoto(file, purpose, signal)
@@ -86,5 +88,26 @@ export async function upload(file, signal, purpose = 'postcard') {
   if (file.size > 5242880) throw { status: 413 }
   const body = new FormData()
   body.append('file', file)
-  return (await api('media/upload', { body, signal })).id
+  if (!liveCoverId) return (await api('media/upload', { body, signal })).id
+
+  // 上传可能已入库，仅在服务端确认没有封面时重发一次相同的文件。
+  const path = 'media/upload?liveCoverId=' + liveCoverId
+  for (let attempt = 0; attempt < 2; attempt++) {
+    signal.throwIfAborted()
+    try {
+      return (await api(path, { body, signal })).id
+    } catch (error) {
+      signal.throwIfAborted()
+      if (!isConnectionFailure(error)) throw error
+    }
+    try {
+      const receipt = await api('media/live-cover/' + liveCoverId, { signal })
+      if (receipt.id) return receipt.id
+    } catch (error) {
+      signal.throwIfAborted()
+      if (!isConnectionFailure(error)) throw error
+      break
+    }
+  }
+  throw { code: 'LIVE_COVER_UNAVAILABLE' }
 }

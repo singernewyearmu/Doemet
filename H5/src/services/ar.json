@@ -218,6 +218,7 @@
   "Live": "بث مباشر",
   "Live room": "غرفة البث",
   "Couldn’t connect to the live video. Try again.": "تعذر الاتصال بالبث المباشر. حاول مرة أخرى.",
+  "Couldn’t confirm the cover upload. Tap Start live to retry.": "تعذّر تأكيد رفع الغلاف. اضغط على «بدء البث» للمحاولة مجددًا.",
   "Loading": "جارٍ التحميل",
   "Loading photo": "جارٍ تحميل الصورة",
   "London": "لندن",
