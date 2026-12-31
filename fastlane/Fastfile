@@ -25,25 +25,7 @@ platform :ios do
     setup_circle_ci if is_ci
   end
 
-  desc "用现有 match 配置签名并导出 IPA，不上传到分发平台"
-  lane :sign_only do
-    build_signed_app
-  end
-
   lane :release do
-    build_signed_app
-
-    deliver(
-      skip_metadata: true,
-      skip_screenshots: true,
-      submit_for_review: false,
-      run_precheck_before_submit: false
-    ) if export_method == "app-store"
-
-    pgyer(api_key: pgy_api_key) if export_method == "ad-hoc"
-  end
-
-  private_lane :build_signed_app do
     validate_release_configuration
     authenticate_app_store_connect
 
@@ -169,6 +151,15 @@ platform :ios do
       clean: true,
       silent: true
     )
+
+    deliver(
+      skip_metadata: true,
+      skip_screenshots: true,
+      submit_for_review: false,
+      run_precheck_before_submit: false
+    ) if export_method == "app-store"
+
+    pgyer(api_key: pgy_api_key) if export_method == "ad-hoc"
   end
 
   # Usage: bundle exec fastlane ios create_app name:"Pacel"
@@ -179,7 +170,7 @@ platform :ios do
     sku = options[:sku].to_s.strip
     sku = bundle_id if sku.empty?
     language = options[:language].to_s.strip
-    language = ENV.fetch("APP_LANGUAGE", "ja").to_s.strip if language.empty?
+    language = ENV.fetch("APP_LANGUAGE", "ja").to_s.strip if language.empty? # ja, en-US, ko, fr-FR, de-DE
 
     UI.user_error!("FASTLANE_USER is required") if username.empty?
     UI.user_error!("BUNDLE_ID is required") if bundle_id.empty?
@@ -248,8 +239,6 @@ platform :ios do
     }
     missing_names = required_values.select { |_, value| value.empty? }.keys
     UI.user_error!("Missing required environment variables: #{missing_names.join(", ")}") unless missing_names.empty?
-
-    UI.user_error!("Doemet requires BUNDLE_ID=com.doemet.app") unless bundle_id == "com.doemet.app"
 
     unless ["ad-hoc", "app-store"].include?(export_method)
       UI.user_error!("EXPORT_METHOD must be 'ad-hoc' or 'app-store'")
