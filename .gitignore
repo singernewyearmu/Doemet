@@ -1,9 +1,0 @@
-*.p8
-*.p12
-*.mobileprovision
-/fastlane/.env
-/fastlane/.env.*
-!/fastlane/.env.example
-/build/
-*.ipa
-*.xcarchive/
