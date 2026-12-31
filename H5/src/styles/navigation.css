@@ -1,0 +1,125 @@
+/* 状态栏固定不随页面平移，底部栏和它所属的一级页面一起进出。 */
+html,
+body {
+  overscroll-behavior-x: none;
+}
+.navigation > .nav-preview {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.navigation:not([data-motion='welcome'], [data-motion='login']) .nav-preview * {
+  animation-play-state: paused !important;
+  transition: none !important;
+}
+.navigation[data-motion] > .screen {
+  pointer-events: none;
+  will-change: transform;
+}
+.navigation > [data-layer='front'] {
+  z-index: 2;
+  box-shadow: -5px 0 22px #0003;
+}
+.navigation > [data-layer='front']:dir(rtl) {
+  box-shadow: 5px 0 22px #0003;
+}
+.navigation > [data-layer='under'] {
+  z-index: 1;
+}
+.screen:not(:has(.tab-bar)) > .page {
+  touch-action: pan-y pinch-zoom;
+}
+[data-page-back]:active {
+  opacity: 0.52;
+}
+dialog:not([open]) {
+  pointer-events: none;
+}
+dialog.sheet > header,
+dialog.sheet > .row:first-child,
+.policy-dialog > header {
+  touch-action: pan-x pinch-zoom;
+}
+
+/* 对话框保持原生焦点、遮罩和取消事件。独立使用 scale 和 translate，保留安全区居中计算。 */
+@media (prefers-reduced-motion: no-preference) {
+  dialog {
+    --closed-scale: 1.09;
+    --closed-offset: 0 0;
+    --enter: 230ms;
+    --leave: 160ms;
+  }
+  dialog.sheet,
+  dialog.policy-dialog {
+    --closed-scale: 1;
+    --closed-offset: 0 calc(50% + var(--visible-height) / 2);
+    --enter: 360ms;
+    --leave: 270ms;
+  }
+  dialog[open]::backdrop {
+    opacity: var(--dimming, 1);
+  }
+  @supports (transition-behavior: allow-discrete) {
+    dialog {
+      opacity: 0;
+      scale: 0.96;
+      translate: var(--closed-offset);
+      transition-property: translate, scale, opacity, display, overlay;
+      transition-timing-function: cubic-bezier(0.36, 0, 0.74, 0.42);
+      transition-duration: var(--leave);
+      transition-behavior: allow-discrete;
+    }
+    dialog:is(.sheet, .policy-dialog) {
+      scale: 1;
+      opacity: 1;
+    }
+    dialog::backdrop {
+      opacity: 0;
+      transition:
+        opacity 200ms,
+        display 200ms allow-discrete,
+        overlay 200ms allow-discrete;
+    }
+    dialog[open] {
+      opacity: 1;
+      scale: 1;
+      translate: 0 0;
+      transition-duration: var(--enter);
+      transition-timing-function: cubic-bezier(0.2, 0.82, 0.22, 1);
+    }
+    @starting-style {
+      dialog[open] {
+        scale: var(--closed-scale);
+        translate: var(--closed-offset);
+      }
+      dialog[open]:not(.sheet, .policy-dialog),
+      dialog[open]::backdrop {
+        opacity: 0;
+      }
+    }
+  }
+  @supports not (transition-behavior: allow-discrete) {
+    dialog[open] {
+      animation: dialog-appear var(--enter) cubic-bezier(0.2, 0.82, 0.22, 1);
+    }
+    dialog[open]::backdrop {
+      animation: backdrop-appear 200ms ease-out;
+    }
+    @keyframes dialog-appear {
+      from {
+        opacity: 0;
+        scale: var(--closed-scale);
+        translate: var(--closed-offset);
+      }
+    }
+    @keyframes backdrop-appear {
+      from {
+        opacity: 0;
+      }
+    }
+  }
+  dialog.sheet-drag,
+  dialog.sheet-drag::backdrop {
+    transition: none;
+  }
+}

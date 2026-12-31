@@ -1,0 +1,743 @@
+{
+  "batch": "real-assets-20261230",
+  "manifestSha256": "bb3ca1ceb4da2c22bd1c5c6072dd49dff238210aacef89089458c3d2addea005",
+  "backup": {
+    "manifestSha256": "e44bb168f1db8d354bb34809cae25d22b7e860e11bab53f887702d9194451d5e",
+    "files": 25,
+    "images": 18,
+    "targets": 24,
+    "emptyPointers": 4,
+    "missing": 7,
+    "rollbackTest": {
+      "restored": 24,
+      "retryChanges": 0,
+      "committed": false
+    }
+  },
+  "source": {
+    "avatars": 12,
+    "moments": 9,
+    "live": 3,
+    "letters": 6,
+    "distinct": 30,
+    "bytes": 1196540,
+    "checks": "30 张文件逐一匹配清单、SHA-256、字节数、RIFF/WEBP 和完整解码尺寸。备用图 0 张。",
+    "seedCopies": {
+      "avatars": 5,
+      "moments": 9,
+      "live": 3,
+      "unchanged": 2
+    }
+  },
+  "development": {
+    "operations": [
+      {
+        "mode": "--dry-run",
+        "matched": 24,
+        "count": 24,
+        "changed": {
+          "avatars": 12,
+          "moments": 9,
+          "live": 3,
+          "letters": 0
+        }
+      },
+      {
+        "mode": "--apply",
+        "matched": 24,
+        "count": 24,
+        "changed": {
+          "avatars": 12,
+          "moments": 9,
+          "live": 3,
+          "letters": 0
+        }
+      },
+      {
+        "mode": "--dry-run",
+        "matched": 24,
+        "count": 0,
+        "changed": {
+          "avatars": 0,
+          "moments": 0,
+          "live": 0,
+          "letters": 0
+        }
+      },
+      {
+        "mode": "--apply",
+        "matched": 24,
+        "count": 0,
+        "changed": {
+          "avatars": 0,
+          "moments": 0,
+          "live": 0,
+          "letters": 0
+        }
+      }
+    ],
+    "avatars": {
+      "distinctPeople": 11,
+      "rows": 12,
+      "luna": 2,
+      "loginRiverChanges": 0
+    },
+    "missing": [
+      "letters-20261228-v1:samira",
+      "letters-20261228-v1:letter:0",
+      "letters-20261228-v1:letter:1",
+      "letters-20261228-v1:letter:2",
+      "letters-20261228-v1:letter:3",
+      "letters-20261228-v1:letter:4",
+      "letters-20261228-v1:letter:5"
+    ],
+    "media": {
+      "before": 26,
+      "after": 50,
+      "created": 24,
+      "oldUnchanged": 26
+    },
+    "blobs": {
+      "before": 23,
+      "after": 46,
+      "created": 23
+    },
+    "users": {
+      "before": 14,
+      "after": 14
+    },
+    "letters": {
+      "before": 1,
+      "after": 1
+    },
+    "details": [
+      {
+        "category": "avatars",
+        "key": "early:Luna",
+        "hash": "54bfcdb683ca8c3c7492594f7e4c0ede85c0707739c02b471e7aaf1e0036aaee",
+        "width": 400,
+        "height": 400,
+        "bytes": 19044
+      },
+      {
+        "category": "avatars",
+        "key": "early:Moss",
+        "hash": "0229b0500a9ba460ee8f6f2c007976b4d6169ec73acb11e46317e0704cc5d2c2",
+        "width": 400,
+        "height": 400,
+        "bytes": 10196
+      },
+      {
+        "category": "avatars",
+        "key": "early:Liam Carter",
+        "hash": "c9f62e5f79a89c01f7fc4de1210b77ebedb9e3e0e8d5465f374174448593540e",
+        "width": 400,
+        "height": 400,
+        "bytes": 18914
+      },
+      {
+        "category": "avatars",
+        "key": "early:Nora Ellis",
+        "hash": "5a0e03c8103bba21c168fc6de188200aedc183346feca805105f305c97f90b71",
+        "width": 400,
+        "height": 400,
+        "bytes": 12376
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:Luna",
+        "hash": "54bfcdb683ca8c3c7492594f7e4c0ede85c0707739c02b471e7aaf1e0036aaee",
+        "width": 400,
+        "height": 400,
+        "bytes": 19044
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:River",
+        "hash": "f02f3c0804b2634167332dd3992bd55c66c6aeebbe3d24f3e832ba9747ac1dc7",
+        "width": 400,
+        "height": 400,
+        "bytes": 13844
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:Elliot",
+        "hash": "bb0188ccb749eec5e69ff0fb8efe152bcd3ab872dc1fc78067eae02f69f777cf",
+        "width": 400,
+        "height": 400,
+        "bytes": 13878
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:June",
+        "hash": "01a6de0eeefa070d1c3301f007103f39ee95192d6546647b2d46f666a4aa70f7",
+        "width": 400,
+        "height": 400,
+        "bytes": 16624
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:Theo",
+        "hash": "9e60c7b74b5c8b820f747fa20c150e864befe17db2557dd9c43c30bedfc89986",
+        "width": 400,
+        "height": 400,
+        "bytes": 18770
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:Sofia",
+        "hash": "846baa2104e5d46e04e4e6457ebe7e78be1a481785d3f642b88019e79db16bad",
+        "width": 400,
+        "height": 400,
+        "bytes": 22380
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:Cleo",
+        "hash": "a04ad4931265433043c5071b9f522044361afa0743ab0b7677a11c40e94442e5",
+        "width": 400,
+        "height": 400,
+        "bytes": 16160
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:Mia",
+        "hash": "c13b45de7cfd5febfd7321a7cf60ce723b5473fc1bdd0b191b6c7dbc30214d5e",
+        "width": 400,
+        "height": 400,
+        "bytes": 17776
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-luna-winter",
+        "hash": "4c2339f59e8e0d2b0d6e61b9299cd8e0da3600d7b3db7da981cab9a5bec43e00",
+        "width": 600,
+        "height": 900,
+        "bytes": 32170
+      },
+      {
+        "category": "moments",
+        "key": "handoff:scene-moss-sledding",
+        "hash": "2a984f0876c7ef4f27b823a1f6c30a352d5a154127e73d34d07f2c84307d8fc0",
+        "width": 1080,
+        "height": 720,
+        "bytes": 60640
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-elliot-snow-forest",
+        "hash": "697b0506a7c172a1cf44d219353d971974f2977a21d8c11149558708f2046fa7",
+        "width": 720,
+        "height": 1080,
+        "bytes": 41792
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-june-sunshine",
+        "hash": "bd043f5c406038a33f7f85edc36b7a8fda5210e9880fccaaf231c109980f7a97",
+        "width": 1080,
+        "height": 608,
+        "bytes": 52972
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-theo-everyday",
+        "hash": "668abf2d0dfdac89d14f41de2721c58a54dc1b030e5313d8c79aa4c194f98923",
+        "width": 720,
+        "height": 1080,
+        "bytes": 71192
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-sofia-snow-day",
+        "hash": "185a51c24930f35b59bb5a751ff3cda05c1b0f832ff341ba85edea7a8df21015",
+        "width": 1080,
+        "height": 720,
+        "bytes": 88372
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-cleo-city-walk",
+        "hash": "601991f129515abe9921da62d8a5c296f984906ceeaad8df64fe21e6eedd21ac",
+        "width": 1080,
+        "height": 720,
+        "bytes": 108842
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-mia-vintage",
+        "hash": "8994379ee79da3507829826ef190f95dfa7567bc2aa0400a338da0cc1507b7d9",
+        "width": 1080,
+        "height": 864,
+        "bytes": 102496
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-river-winter",
+        "hash": "1c09915f66622bc204e6f321f6b9a449265420b47ee797d413c7b022ee4ae6fa",
+        "width": 600,
+        "height": 900,
+        "bytes": 38934
+      },
+      {
+        "category": "live",
+        "key": "handoff:room:Sofia",
+        "hash": "8553d54c2b17398dafc57dc37e9e02891505cde806b6f375654a867210b25509",
+        "width": 800,
+        "height": 1100,
+        "bytes": 108384
+      },
+      {
+        "category": "live",
+        "key": "handoff:room:Theo",
+        "hash": "53f129469ff43215d3737073c0f66451d4e7481ecdad9c48a5f22eb5da517ca2",
+        "width": 800,
+        "height": 1100,
+        "bytes": 61632
+      },
+      {
+        "category": "live",
+        "key": "handoff:room:River",
+        "hash": "fc7187db65b261e713e9fcf31809b28991cbd07d3ee4021fb579a7c35ab13e37",
+        "width": 800,
+        "height": 1100,
+        "bytes": 64352
+      }
+    ],
+    "result": "24 条关联的角色归属、批次、媒体类型、尺寸、字节、数据库 SHA2 与清单一致。受保护数据前后比对通过。",
+    "route": {
+      "authorized200": 72,
+      "fixedAccount200": 60,
+      "owner200": 12,
+      "blocked404": 12,
+      "blockedKeys": [
+        "handoff:Luna",
+        "handoff:June",
+        "handoff:portrait-luna-winter",
+        "handoff:portrait-june-sunshine"
+      ],
+      "test": "在本机使用 Fastify 注入实际资源处理函数，读取原图、thumb 和 card。无外部登录。"
+    }
+  },
+  "isolated": {
+    "photos": [
+      {
+        "category": "avatars",
+        "key": "early:Liam Carter",
+        "hash": "c9f62e5f79a89c01f7fc4de1210b77ebedb9e3e0e8d5465f374174448593540e",
+        "width": 400,
+        "height": 400,
+        "bytes": 18914
+      },
+      {
+        "category": "avatars",
+        "key": "early:Nora Ellis",
+        "hash": "5a0e03c8103bba21c168fc6de188200aedc183346feca805105f305c97f90b71",
+        "width": 400,
+        "height": 400,
+        "bytes": 12376
+      },
+      {
+        "category": "avatars",
+        "key": "early:Moss",
+        "hash": "0229b0500a9ba460ee8f6f2c007976b4d6169ec73acb11e46317e0704cc5d2c2",
+        "width": 400,
+        "height": 400,
+        "bytes": 10196
+      },
+      {
+        "category": "avatars",
+        "key": "early:Luna",
+        "hash": "54bfcdb683ca8c3c7492594f7e4c0ede85c0707739c02b471e7aaf1e0036aaee",
+        "width": 400,
+        "height": 400,
+        "bytes": 19044
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:Luna",
+        "hash": "54bfcdb683ca8c3c7492594f7e4c0ede85c0707739c02b471e7aaf1e0036aaee",
+        "width": 400,
+        "height": 400,
+        "bytes": 19044
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:River",
+        "hash": "f02f3c0804b2634167332dd3992bd55c66c6aeebbe3d24f3e832ba9747ac1dc7",
+        "width": 400,
+        "height": 400,
+        "bytes": 13844
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:Elliot",
+        "hash": "bb0188ccb749eec5e69ff0fb8efe152bcd3ab872dc1fc78067eae02f69f777cf",
+        "width": 400,
+        "height": 400,
+        "bytes": 13878
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:June",
+        "hash": "01a6de0eeefa070d1c3301f007103f39ee95192d6546647b2d46f666a4aa70f7",
+        "width": 400,
+        "height": 400,
+        "bytes": 16624
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:Theo",
+        "hash": "9e60c7b74b5c8b820f747fa20c150e864befe17db2557dd9c43c30bedfc89986",
+        "width": 400,
+        "height": 400,
+        "bytes": 18770
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:Sofia",
+        "hash": "846baa2104e5d46e04e4e6457ebe7e78be1a481785d3f642b88019e79db16bad",
+        "width": 400,
+        "height": 400,
+        "bytes": 22380
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:Cleo",
+        "hash": "a04ad4931265433043c5071b9f522044361afa0743ab0b7677a11c40e94442e5",
+        "width": 400,
+        "height": 400,
+        "bytes": 16160
+      },
+      {
+        "category": "avatars",
+        "key": "handoff:Mia",
+        "hash": "c13b45de7cfd5febfd7321a7cf60ce723b5473fc1bdd0b191b6c7dbc30214d5e",
+        "width": 400,
+        "height": 400,
+        "bytes": 17776
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-luna-winter",
+        "hash": "4c2339f59e8e0d2b0d6e61b9299cd8e0da3600d7b3db7da981cab9a5bec43e00",
+        "width": 600,
+        "height": 900,
+        "bytes": 32170
+      },
+      {
+        "category": "moments",
+        "key": "handoff:scene-moss-sledding",
+        "hash": "2a984f0876c7ef4f27b823a1f6c30a352d5a154127e73d34d07f2c84307d8fc0",
+        "width": 1080,
+        "height": 720,
+        "bytes": 60640
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-elliot-snow-forest",
+        "hash": "697b0506a7c172a1cf44d219353d971974f2977a21d8c11149558708f2046fa7",
+        "width": 720,
+        "height": 1080,
+        "bytes": 41792
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-june-sunshine",
+        "hash": "bd043f5c406038a33f7f85edc36b7a8fda5210e9880fccaaf231c109980f7a97",
+        "width": 1080,
+        "height": 608,
+        "bytes": 52972
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-theo-everyday",
+        "hash": "668abf2d0dfdac89d14f41de2721c58a54dc1b030e5313d8c79aa4c194f98923",
+        "width": 720,
+        "height": 1080,
+        "bytes": 71192
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-sofia-snow-day",
+        "hash": "185a51c24930f35b59bb5a751ff3cda05c1b0f832ff341ba85edea7a8df21015",
+        "width": 1080,
+        "height": 720,
+        "bytes": 88372
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-cleo-city-walk",
+        "hash": "601991f129515abe9921da62d8a5c296f984906ceeaad8df64fe21e6eedd21ac",
+        "width": 1080,
+        "height": 720,
+        "bytes": 108842
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-mia-vintage",
+        "hash": "8994379ee79da3507829826ef190f95dfa7567bc2aa0400a338da0cc1507b7d9",
+        "width": 1080,
+        "height": 864,
+        "bytes": 102496
+      },
+      {
+        "category": "moments",
+        "key": "handoff:portrait-river-winter",
+        "hash": "1c09915f66622bc204e6f321f6b9a449265420b47ee797d413c7b022ee4ae6fa",
+        "width": 600,
+        "height": 900,
+        "bytes": 38934
+      },
+      {
+        "category": "live",
+        "key": "handoff:room:Sofia",
+        "hash": "8553d54c2b17398dafc57dc37e9e02891505cde806b6f375654a867210b25509",
+        "width": 800,
+        "height": 1100,
+        "bytes": 108384
+      },
+      {
+        "category": "live",
+        "key": "handoff:room:Theo",
+        "hash": "53f129469ff43215d3737073c0f66451d4e7481ecdad9c48a5f22eb5da517ca2",
+        "width": 800,
+        "height": 1100,
+        "bytes": 61632
+      },
+      {
+        "category": "live",
+        "key": "handoff:room:River",
+        "hash": "fc7187db65b261e713e9fcf31809b28991cbd07d3ee4021fb579a7c35ab13e37",
+        "width": 800,
+        "height": 1100,
+        "bytes": 64352
+      },
+      {
+        "category": "avatars",
+        "key": "letters-20261228-v1:samira",
+        "hash": "a4c11d813fe2d112ff9eadbb32ab441ffd7e93a3632e3c8019a061e19f9c0aea",
+        "width": 400,
+        "height": 400,
+        "bytes": 13214
+      },
+      {
+        "category": "letters",
+        "key": "letters-20261228-v1:letter:0",
+        "hash": "a4fb71d7ee02a52c9f721f0210baf976af5b75674db789a55be2fca67282f989",
+        "width": 720,
+        "height": 1080,
+        "bytes": 21368
+      },
+      {
+        "category": "letters",
+        "key": "letters-20261228-v1:letter:1",
+        "hash": "9d701ca234106a1a98ccf09b9519072564bf602d310547fced3377c06dc9d79a",
+        "width": 721,
+        "height": 1080,
+        "bytes": 18276
+      },
+      {
+        "category": "letters",
+        "key": "letters-20261228-v1:letter:2",
+        "hash": "0aa3cb8585fd2fbf42feb7fc8a0e87e193149066cc9d6d006ddad3a5b6215067",
+        "width": 720,
+        "height": 1080,
+        "bytes": 26542
+      },
+      {
+        "category": "letters",
+        "key": "letters-20261228-v1:letter:3",
+        "hash": "8ec41a0c0423780e55757b8f147e9d0c4f671394e6d2dcd88fccf62991ffe7da",
+        "width": 720,
+        "height": 1080,
+        "bytes": 13382
+      },
+      {
+        "category": "letters",
+        "key": "letters-20261228-v1:letter:4",
+        "hash": "45655d08b2aeecb4a33a3aba0477c75072d3a96f43f76519193c607991c05096",
+        "width": 1080,
+        "height": 720,
+        "bytes": 55662
+      },
+      {
+        "category": "letters",
+        "key": "letters-20261228-v1:letter:5",
+        "hash": "495272cb9b50b0816e15e6e8ab0e953bd3e4b636e1129268080d2cd9b7871006",
+        "width": 721,
+        "height": 1080,
+        "bytes": 36356
+      }
+    ],
+    "changes": {
+      "avatars": 13,
+      "moments": 9,
+      "live": 3,
+      "letters": 6
+    },
+    "dry": 0,
+    "second": 0,
+    "checked": 31,
+    "requests": 93,
+    "unique": 30,
+    "guardChecks": 5,
+    "dryBefore": 31,
+    "deleted": true,
+    "blankFirstPhotoFilled": 1,
+    "digestRecomputed": 6,
+    "rejected": [
+      "损坏的信件摘要",
+      "缺少 handoff 身份"
+    ],
+    "newSeed": {
+      "changes": {
+        "avatars": 8,
+        "moments": 0,
+        "live": 0,
+        "letters": 6
+      },
+      "after": 0,
+      "mediaReads": 93
+    },
+    "result": "完整旧种子 31 条关联命中 30 张图。信件双方、载体、信纸和正文保持一致。五项重跑守卫通过。"
+  },
+  "residual": {
+    "oldHashCount": 25,
+    "matchingOldHashes": 21,
+    "results": {
+      "avatars": {
+        "total": 14,
+        "old": 1,
+        "refs": [
+          {
+            "key": "owner",
+            "hash": "b21b33b8e75a53013985af3ac626bc2f524736ef6b80fb2e24991f03ef4e8e05"
+          }
+        ]
+      },
+      "covers": {
+        "total": 1,
+        "old": 1,
+        "refs": [
+          {
+            "key": "owner",
+            "hash": "13098f92cf9f54d8708c69f64e065fb624b5bbba6cbb34010781bd89c54cf66a"
+          }
+        ]
+      },
+      "signupAvatar": {
+        "total": 0,
+        "old": 0
+      },
+      "signupCover": {
+        "total": 0,
+        "old": 0
+      },
+      "letters": {
+        "total": 1,
+        "old": 1,
+        "refs": [
+          {
+            "key": "fixture:june",
+            "hash": "6f4830b39f478ff8317725c65ce31a6d61ef510e6d73cdaebf8b073db183c299"
+          }
+        ]
+      },
+      "bottles": {
+        "total": 0,
+        "old": 0
+      },
+      "moments": {
+        "total": 10,
+        "old": 0
+      },
+      "showcaseMoments": {
+        "total": 0,
+        "old": 0
+      },
+      "live": {
+        "total": 3,
+        "old": 0
+      },
+      "endedLive": {
+        "total": 6,
+        "old": 5,
+        "refs": [
+          {
+            "key": "handoff:room:Luna",
+            "hash": "3775134d474c41db9ca668a6db90c7a2def54731bff61bd51e5102d072881da0"
+          },
+          {
+            "key": "handoff:room:June",
+            "hash": "6f4830b39f478ff8317725c65ce31a6d61ef510e6d73cdaebf8b073db183c299"
+          },
+          {
+            "key": "handoff:room:Elliot",
+            "hash": "7b131a530bb7ebf0ee851af7da1d13099dbdc8fdc4b9548624d3af2c336731bb"
+          },
+          {
+            "key": "handoff:room:Cleo",
+            "hash": "14c9bf47a711478759d18cbecda752fc94590e50a2d05c2e9a607925a3553012"
+          },
+          {
+            "key": "handoff:room:Mia",
+            "hash": "e66b381d4ebdc05f7402f771615798367b311e8333c9ac529da9be7c958ea29e"
+          }
+        ]
+      },
+      "savedMoments": {
+        "total": 2,
+        "old": 0
+      },
+      "savedLetters": {
+        "total": 0,
+        "old": 0
+      },
+      "directMessages": {
+        "total": 0,
+        "old": 0
+      },
+      "chatGroupMessages": {
+        "total": 0,
+        "old": 0
+      },
+      "chatGroups": {
+        "total": 0,
+        "old": 0
+      },
+      "content": {
+        "total": 0,
+        "old": 0
+      },
+      "replies": {
+        "total": 0,
+        "old": 0
+      },
+      "expenses": {
+        "total": 0,
+        "old": 0
+      },
+      "places": {
+        "total": 0,
+        "old": 0
+      },
+      "rooms": {
+        "total": 0,
+        "old": 0
+      }
+    }
+  },
+  "tests": {
+    "service": "npm test 通过",
+    "acceptance": [
+      30,
+      33
+    ],
+    "doemetRequests": 721,
+    "iosClientPassed": 1,
+    "iosClientFailures": 0,
+    "localReady": "通过",
+    "diffCheck": "通过"
+  }
+}

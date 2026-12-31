@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="doemet-node-84 / SVG">
+<path id="Vector" d="M3.37778 14.7778C3.37778 9.81667 5.80556 7.38889 10.7667 7.38889H27.2333C32.1944 7.38889 34.6222 9.81667 34.6222 14.7778V23.2222C34.6222 28.1833 32.1944 30.6111 27.2333 30.6111H10.7667C5.80556 30.6111 3.37778 28.1833 3.37778 23.2222V14.7778Z" fill="url(#paint0_linear_0_96)"/>
+<path id="Vector_2" d="M6.54444 13.7222C6.54444 11.2944 8.23333 10.0278 10.9778 10.0278H24.7" stroke-width="1.26667" stroke-linecap="round" stroke="#F9EAFF" stroke-opacity="0.55"/>
+<path id="Vector_3" d="M8.44444 14.4611L16.4667 20.5833C17.9444 21.7444 20.0556 21.7444 21.5333 20.5833L29.5556 14.4611" stroke-width="2.95556" stroke-linecap="round" stroke-linejoin="round" stroke="#FFF7FF"/>
+<path id="Vector_4" d="M8.23333 26.3889L14.9889 21.1111M29.7667 26.3889L23.0111 21.1111" stroke-width="1.05556" stroke-linecap="round" stroke="#FFF7FF" stroke-opacity="0.28"/>
+<path id="Vector_5" d="M19 23.5389C20.3408 23.5389 21.4278 22.4519 21.4278 21.1111C21.4278 19.7703 20.3408 18.6833 19 18.6833C17.6592 18.6833 16.5722 19.7703 16.5722 21.1111C16.5722 22.4519 17.6592 23.5389 19 23.5389Z" fill="#FFDD89"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_96" x1="10.5556" y1="7.38889" x2="26.3889" y2="31.6667" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D6AFF2"/>
+<stop offset="1" stop-color="#A070C3"/>
+</linearGradient>
+</defs>
+</svg>

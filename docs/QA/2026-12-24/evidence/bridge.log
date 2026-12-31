@@ -1,0 +1,5 @@
+Test Case '-[DoemetTests.BridgeTests testLaunchAndBridge]' started.
+Test Case '-[DoemetTests.BridgeTests testLaunchAndBridge]' passed (2.609 seconds).
+Test Case '-[DoemetTests.BridgeTests testTrustedPage]' started.
+Test Case '-[DoemetTests.BridgeTests testTrustedPage]' passed (0.001 seconds).
+** TEST SUCCEEDED **

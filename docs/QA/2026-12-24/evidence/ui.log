@@ -1,0 +1,19 @@
+Test Case '-[DoemetUITests.EntryTests testLetterPaper]' started.
+DoemetUITests/EntryTests.swift:72: error: -[DoemetUITests.EntryTests testLetterPaper] : XCTAssertTrue failed
+DoemetUITests/EntryTests.swift:73: error: -[DoemetUITests.EntryTests testLetterPaper] : Failed to tap "Write a letter" Link: No matches found for first query match sequence: `Descendants matching type Link` -> 
+Test Case '-[DoemetUITests.EntryTests testLetterPaper]' failed (18.097 seconds).
+Test Case '-[DoemetUITests.EntryTests testLetterPaperArabic]' started.
+Test Case '-[DoemetUITests.EntryTests testLetterPaperArabic]' passed (17.233 seconds).
+Test Case '-[DoemetUITests.EntryTests testLiveCarousel]' started.
+Test Case '-[DoemetUITests.EntryTests testLiveCarousel]' passed (17.430 seconds).
+Test Case '-[DoemetUITests.EntryTests testLiveCarouselArabic]' started.
+Test Case '-[DoemetUITests.EntryTests testLiveCarouselArabic]' passed (17.948 seconds).
+Test Case '-[DoemetUITests.EntryTests testQAReview]' started.
+Test Case '-[DoemetUITests.EntryTests testQAReview]' passed (24.053 seconds).
+Test Case '-[DoemetUITests.EntryTests testSavedEmpty]' started.
+Test Case '-[DoemetUITests.EntryTests testSavedEmpty]' passed (13.107 seconds).
+Test Case '-[DoemetUITests.EntryTests testSavedEmptyArabic]' started.
+Test Case '-[DoemetUITests.EntryTests testSavedEmptyArabic]' passed (13.592 seconds).
+Test Case '-[DoemetUITests.EntryTests testWorldPlaza]' started.
+Test Case '-[DoemetUITests.EntryTests testWorldPlaza]' passed (20.396 seconds).
+** TEST FAILED **

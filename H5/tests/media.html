@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="utf-8" />
+    <title>Doemet · 本机媒体测试</title>
+  </head>
+  <body style="background: #181429; color: white; font: 16px system-ui; padding: 25px">
+    <h1>Doemet · 本机媒体测试</h1>
+    <p>同一浏览器内的两个 WebRTC 端点，仅使用测试画面和内存信令。不会请求设备权限或发布直播。</p>
+    <canvas width="240" height="160"></canvas>
+    <video autoplay playsinline muted width="240" height="160"></video>
+    <p id="result">正在等待远端视频帧</p>
+    <script type="module">
+      import { liveSession, switchLiveCamera } from '../src/services/stream.js'
+      const canvas = document.querySelector('canvas')
+      const result = document.querySelector('#result')
+      const video = document.querySelector('video')
+      const ctx = canvas.getContext('2d')
+      const rear = document.createElement('canvas')
+      rear.width = canvas.width
+      rear.height = canvas.height
+      const rearContext = rear.getContext('2d')
+      const sample = document.createElement('canvas').getContext('2d')
+      let tick = 0
+      function draw() {
+        ctx.fillStyle = '#362541'
+        ctx.fillRect(0, 0, 240, 160)
+        ctx.fillStyle = '#ff8fde'
+        ctx.font = 'bold 24px system-ui'
+        ctx.fillText('Doemet · ' + ++tick, 18, 85)
+        rearContext.fillStyle = '#217e67'
+        rearContext.fillRect(0, 0, 240, 160)
+        rearContext.fillStyle = 'white'
+        rearContext.font = ctx.font
+        rearContext.fillText('Doemet · ' + tick, 18, 85)
+      }
+      draw()
+      const interval = setInterval(draw, 100)
+      const stream = canvas.captureStream(10)
+      const controller = new AbortController()
+      const firstCamera = stream.getVideoTracks()[0]
+      // 新镜头返回前先停止旧轨道。测试设备只允许使用第二块画布。
+      Object.defineProperty(navigator, 'mediaDevices', {
+        configurable: true,
+        value: {
+          async getUserMedia(options) {
+            if (options.audio || options.video.facingMode.exact !== 'environment') throw new Error('镜头请求错误')
+            firstCamera.stop()
+            firstCamera.dispatchEvent(new Event('ended'))
+            return rear.captureStream(10)
+          }
+        }
+      })
+      const queue = { host: [], guest: [] }
+      const members = [{ id: 'host' }, { id: 'guest', joined: 'one' }]
+      // 使用真实编解码与媒体传输，隔离信令，避免进入开发库或公开房间。
+      window.fetch = async (path, options) => {
+        const role = path.includes('/host/') ? 'host' : 'guest'
+        const { signal } = JSON.parse(options.body)
+        if (signal) queue[signal.to].push({ ...signal, from: role })
+        return Response.json({
+          data: { hostId: 'host', members, signals: signal ? [] : queue[role].splice(0) }
+        })
+      }
+      let complete = false
+      const timeout = setTimeout(() => finish('未收到视频帧'), 16000)
+      function finish(message) {
+        if (complete) return
+        complete = true
+        result.textContent = message
+        clearTimeout(timeout)
+        clearInterval(interval)
+        controller.abort()
+        for (const track of stream.getTracks()) track.stop()
+        stopGuest()
+        stopHost()
+      }
+      let before = 0
+      let after = 0
+      let remoteTrack
+      async function frame() {
+        if (complete) return
+        if (before < 4) {
+          before++
+          if (before === 4) {
+            remoteTrack = video.srcObject.getVideoTracks()[0]
+            const direction = await switchLiveCamera(stream, 'user', controller.signal, stopHost.replaceTrack)
+            if (direction !== 'environment') return finish('切换失败')
+          }
+        } else {
+          // 解码后的颜色改变才能证明观众已看到新镜头，不能只检查主播本地预览。
+          sample.drawImage(video, 0, 0)
+          const [, green, blue] = sample.getImageData(8, 8, 1, 1).data
+          if (green > 90 && green > blue) after++
+          if (after === 4) {
+            if (remoteTrack !== video.srcObject.getVideoTracks()[0]) return finish('观众连接被重建')
+            return finish('通过 · 观众在同一条远端轨道上收到切换前后各 4 帧视频')
+          }
+        }
+        if (!complete) video.requestVideoFrameCallback(frame)
+      }
+      video.requestVideoFrameCallback(frame)
+      const stopHost = liveSession(
+        'host',
+        null,
+        stream,
+        () => {},
+        (err) => finish('发送失败 ' + err.message)
+      )
+      const stopGuest = liveSession(
+        'guest',
+        video,
+        null,
+        () => {},
+        (err) => finish('接收失败 ' + err.message)
+      )
+    </script>
+  </body>
+</html>

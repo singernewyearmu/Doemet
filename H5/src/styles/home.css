@@ -1,0 +1,816 @@
+.screen-discover {
+  background:
+    radial-gradient(ellipse 70% 28% at 108% 18%, #e543b7d1, #a637974a 45%, transparent 78%),
+    radial-gradient(ellipse 70% 30% at -12% 37%, #ef6c84a6, #b648713b 44%, transparent 78%),
+    radial-gradient(ellipse 68% 29% at -10% 89%, #9935bdbb, #8135ae47 44%, transparent 82%),
+    radial-gradient(ellipse 53% 27% at 107% 99%, #b132885e, transparent 78%), #181429;
+}
+.screen:has(.tab-bar) .page {
+  padding-bottom: 16px;
+}
+.row,
+.toolbar,
+.list-row,
+.profile-shortcuts,
+.moment-actions,
+.segments,
+.wallet {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.row,
+.toolbar,
+.list-row {
+  justify-content: space-between;
+}
+.toolbar {
+  min-height: 62px;
+}
+.toolbar h1,
+.profile h1 {
+  font-size: 22px;
+  letter-spacing: -0.735px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+.glass {
+  background: #ffffff0e;
+}
+.discover .toolbar {
+  min-height: 70px;
+}
+.page.discover,
+.page.inbox {
+  touch-action: pan-y pinch-zoom;
+}
+.scopes {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 5cqw, 22px);
+  margin-bottom: 12px;
+}
+.scopes button:not(.icon) {
+  position: relative;
+  min-width: 48px;
+  min-height: 44px;
+  padding-inline: 2px;
+  color: #93a6b3;
+  font-size: 14px;
+}
+.scopes button[aria-pressed='true'] {
+  color: white;
+  font-weight: 600;
+}
+.scopes button[aria-pressed='true']::after {
+  content: '';
+  position: absolute;
+  bottom: 1px;
+  inset-inline: 0;
+  height: 3px;
+  border-radius: 3px;
+  background: #ff83d8;
+}
+.scopes .icon {
+  margin-inline-start: auto;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .discover > :is(.moment-stage, .moment-actions, .moments-empty),
+  .inbox > .mail-panels {
+    translate: var(--card-offset, 0px) 0;
+    transition: translate 220ms ease-out;
+  }
+  .scopes button[aria-pressed='true']::after,
+  .inbox .segments button[aria-pressed='true']::after {
+    translate: var(--tab-offset, 0px) 0;
+    transition: translate 220ms ease-out;
+  }
+  .discover.swiping > :is(.moment-stage, .moment-actions, .moments-empty),
+  .inbox.swiping > .mail-panels,
+  .inbox.swiping .segments button[aria-pressed='true']::after,
+  .discover.swiping .scopes button[aria-pressed='true']::after {
+    transition: none;
+  }
+}
+.load-state,
+.empty,
+.balance {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+.load-state {
+  margin: 54px auto;
+  padding-inline: 15px;
+  color: #ddcee4;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.empty {
+  padding-top: 48px;
+}
+.empty h1,
+.empty h2 {
+  font-size: 22px;
+  letter-spacing: -0.55px;
+  margin: 26px 0 0;
+  line-height: 1.25;
+}
+.empty p {
+  margin-top: 14px;
+  color: var(--muted);
+  line-height: 1.6;
+  font-size: 14px;
+}
+.empty .primary {
+  margin-top: 24px;
+  width: min(100%, 260px);
+}
+.drafts .primary {
+  width: 100%;
+}
+.moments-empty {
+  padding-top: 56px;
+}
+.moment-stage {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  height: clamp(260px, 51.72cqh, 480px);
+  container-type: size;
+  overflow: hidden;
+  border-radius: 24px;
+}
+/* 矮屏先收紧留白，再由卡片让出空间，确保开信按钮完整露在底栏上方。 */
+.discover .moment-stage {
+  flex-shrink: 1;
+  min-height: 232px;
+}
+.moment-stage > * {
+  grid-area: 1/1;
+}
+.moment {
+  display: grid;
+  grid-template: 1fr / minmax(0, 1fr);
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #2d203d;
+}
+.moment > * {
+  grid-area: 1/1;
+}
+.moment > img,
+.gallery img,
+.cover > img,
+.avatar img,
+.picked {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 0;
+}
+.moment > .spinner {
+  align-self: center;
+  justify-self: center;
+}
+.moment-content {
+  padding: 14px 14px 24px 20px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(transparent 30%, #0b071294 80%, #08050de0);
+  min-height: 0;
+}
+.moment-content .row {
+  margin-bottom: auto;
+}
+.moment-content small {
+  padding: 5px 8px;
+  background: #20152988;
+  border-radius: 14px;
+  font-size: 10px;
+}
+.bookmark {
+  background: #fff0b6;
+}
+.bookmark[aria-pressed='true'] {
+  background: #ff91d8;
+}
+.moment h1 {
+  font-size: 23px;
+  line-height: 1.2;
+  letter-spacing: -0.65px;
+  max-height: 54%;
+  overflow: auto;
+  white-space: pre-wrap;
+}
+.moment-content .author-name {
+  text-align: start;
+  min-height: 44px;
+  margin-block: -2px -14px;
+  font-size: 12px;
+}
+.moment-actions {
+  container-type: inline-size;
+  gap: 12px;
+  margin-block: 24px 0;
+  justify-content: space-evenly;
+}
+.moment-actions > * {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  /* 贴纸原稿宽高为 161 × 85，图文与背景共用同一行宽度。 */
+  max-width: 178px;
+  height: clamp(64px, 25cqw, 94px);
+  gap: min(1.6cqw, 6px);
+  text-decoration: none;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-size: clamp(12px, 4.9cqw, 18px);
+  font-weight: 800;
+  white-space: nowrap;
+  padding: min(2.4cqw, 9px) 0 0;
+}
+.moment-actions img {
+  width: min(12.5cqw, 44px);
+  height: auto;
+}
+.moment-actions:dir(rtl) > * {
+  font-size: clamp(12px, 4.35cqw, 16px);
+}
+@container (max-height: 700px) {
+  .discover .toolbar {
+    min-height: 48px;
+  }
+  .discover .scopes {
+    margin-bottom: 6px;
+  }
+  .moment-actions {
+    margin-top: 10px;
+  }
+}
+.connect {
+  background-image: url('/art/08-ui-icons/button-connect-sticker.svg');
+}
+.next-post {
+  background-image: url('/art/08-ui-icons/button-next-post-sticker.svg');
+  color: #432619;
+}
+.retry-photo {
+  min-height: 44px;
+  position: relative;
+  z-index: 2;
+  align-self: center;
+  color: #ffb8e8;
+}
+.post {
+  padding-top: 16px;
+}
+label.photo-picker {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  border: 1px dashed #82639e;
+  border-radius: 22px;
+  background: #27223b;
+  color: #fff8ff;
+  font-size: 17px;
+  font-weight: 600;
+  height: clamp(184px, 34cqh, 270px);
+  overflow: hidden;
+}
+.photo-picker input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.keyboard-navigation .photo-picker:focus-within {
+  outline: 2px solid #ffacd9;
+}
+.post .primary,
+.account form .primary {
+  margin-top: 24px;
+}
+.hint {
+  font-size: 13px;
+  color: #c7b7d5;
+  margin-block: 18px;
+  line-height: 1.55;
+  text-align: center;
+}
+/* 直播首页沿用 s250 的外边距，卡片高度由可用空间决定。 */
+.screen-live {
+  --inset: 24px;
+  background: #100e18;
+}
+.live {
+  color: #faf7fc;
+  background: #090709;
+}
+.live .toolbar h1 {
+  background: #b79aff;
+  color: #211838;
+  border-radius: 12px;
+  font-size: 20px;
+  letter-spacing: -0.7px;
+  line-height: 22px;
+  padding: 4px 10px;
+  font-weight: 860;
+}
+.live .toolbar .icon {
+  display: grid;
+  place-items: center;
+  background: none;
+}
+.live .toolbar .icon::before,
+.live .toolbar .icon img {
+  grid-area: 1 / 1;
+}
+.live .toolbar .icon::before {
+  content: '';
+  width: 36px;
+  height: 36px;
+  box-sizing: border-box;
+  border-radius: 13px;
+  background: #ffe18a12;
+  border: 1px solid #ffe18a26;
+}
+.plaza {
+  display: grid;
+  margin-block-start: auto;
+  grid-template-columns: minmax(0, 1fr) 124px 20px;
+  gap: 12px;
+  align-items: center;
+  min-height: 112px;
+  padding: 16px 16px 14px;
+  border-radius: 20px;
+  background: #201b22;
+  border: 1px solid #ffffff0d;
+  text-align: start;
+}
+.plaza-copy {
+  display: grid;
+  gap: 8px;
+}
+.plaza b {
+  font-size: 16px;
+  font-weight: 590;
+  letter-spacing: -0.2px;
+  line-height: 1.2;
+}
+.plaza small {
+  color: #bbb1c2;
+  font-size: 11px;
+  line-height: 1.3;
+}
+.plaza-art {
+  --camp-width: 136px;
+  position: relative;
+  overflow: hidden;
+  height: 80px;
+  border-radius: 12px;
+}
+.plaza:dir(rtl) > img,
+.live-caption:dir(rtl) img {
+  transform: scaleX(-1);
+}
+.wallet small,
+.list-row small {
+  display: block;
+  color: var(--muted);
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.inbox .toolbar {
+  gap: 4px;
+}
+.inbox .toolbar .icon {
+  background: url('/assets/tab-bg.svg') center no-repeat;
+}
+.inbox .toolbar h1 {
+  margin-right: auto;
+}
+.segments {
+  gap: 8px;
+  min-height: 44px;
+}
+.segments button {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  font-size: 13px;
+  color: #e7daee;
+  border-radius: 16px;
+  background: #30243f;
+}
+.inbox .segments {
+  --button: linear-gradient(105deg, #ff70d1, #c46afa 55%, #ffbf59);
+  isolation: isolate;
+}
+.inbox .segments button {
+  position: relative;
+  background: #30243f;
+  border-block: 4px solid transparent;
+  background-clip: padding-box;
+  border-radius: 20px;
+}
+.inbox .segments button[aria-pressed='true']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: 16px;
+  background: var(--button);
+  pointer-events: none;
+}
+.inbox .segments button span {
+  position: relative;
+  z-index: 2;
+}
+.mail-panels {
+  margin-block-start: 8px;
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+  min-width: 0;
+}
+.segments [aria-pressed='true'] {
+  background: var(--button);
+  font-weight: 700;
+  color: white;
+}
+.mailbox {
+  padding-top: clamp(30px, 7cqh, 60px);
+}
+.mailbox > img {
+  width: min(210px, 60vw);
+  height: clamp(165px, 27.1cqh, 220px);
+}
+.mailbox h2 {
+  font-size: 21px;
+  letter-spacing: -0.9px;
+}
+.mailbox .primary {
+  width: min(100%, 240px);
+}
+.message {
+  min-height: 88px;
+  text-align: left;
+}
+.message > span {
+  flex: 1;
+  min-width: 0;
+}
+.message > img:last-child {
+  border-radius: 12px;
+  width: 48px;
+  height: 60px;
+  object-fit: cover;
+}
+.message small {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.message-body {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+dialog > img {
+  width: 100%;
+  max-height: 30vh;
+  border-radius: 12px;
+}
+.profile {
+  margin-top: calc(-1 * max(44px, var(--safe-top)));
+  padding-top: 0;
+}
+.screen-profile .status-bar {
+  pointer-events: none;
+}
+.cover {
+  margin-inline: calc(-1 * var(--inset));
+  height: clamp(210px, 36.2cqh, 360px);
+  background: radial-gradient(ellipse at 88% 10%, #c274a6, transparent 70%), #392958;
+  display: grid;
+  grid-template: 100% / 100%;
+}
+.cover > *,
+.cover::after {
+  grid-area: 1/1;
+}
+.cover::after {
+  content: '';
+  background: linear-gradient(#15122545, transparent 50%, #0a0814f0);
+  pointer-events: none;
+}
+.cover a {
+  z-index: 1;
+  justify-self: end;
+  margin: max(60px, calc(var(--safe-top) + 16px)) var(--inset) 0 0;
+  background: #15122588;
+}
+.profile-tools {
+  margin-top: -30px;
+  isolation: isolate;
+  align-items: flex-end;
+}
+.avatar {
+  background: #553b6c;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border: 3px solid #0c0915;
+  border-radius: 50%;
+  overflow: hidden;
+  font-weight: 700;
+  font-size: 24px;
+}
+.edit {
+  border: 1px solid #765e85;
+  border-radius: 20px;
+  padding: 0 16px;
+  font-size: 12px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  background: #151225aa;
+}
+.profile h1 {
+  margin-top: 10px;
+}
+.bio {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.profile-shortcuts {
+  gap: 8px;
+  margin-top: 16px;
+}
+.profile-shortcuts a {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  background: #ffffff12;
+  border-radius: 13px;
+  min-height: 44px;
+}
+.wallet {
+  background: #2b213b;
+  border: 1px solid #75517a;
+  padding: 10px 16px;
+  border-radius: 16px;
+  min-height: 68px;
+  margin-top: 12px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  gap: 12px;
+}
+.wallet span {
+  flex: 1;
+}
+.wallet small {
+  font-weight: 400;
+}
+.profile .wallet > img:first-child {
+  border-radius: 12px;
+  background: #49315d;
+}
+.my-moments {
+  margin: 24px 0 14px;
+}
+.my-moments h2,
+.account h2 {
+  font-size: 16px;
+  font-weight: 600;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.moment-tile {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  min-width: 0;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #27223b;
+}
+.moment-tile > * {
+  grid-area: 1 / 1;
+}
+.moment-tile > button[aria-haspopup] {
+  overflow: hidden;
+  border-radius: inherit;
+  padding: 12px;
+}
+.moment-tile .retry-photo {
+  place-self: center;
+  z-index: 1;
+}
+.account .page-header {
+  margin-bottom: 16px;
+}
+.account > h2 {
+  color: #dac2e2;
+  font-size: 14px;
+  margin-block: 12px;
+}
+.list-row {
+  width: 100%;
+  min-height: 50px;
+  border-bottom: 1px solid #493954;
+  color: #fff8ff;
+  font-size: 14px;
+  text-decoration: none;
+  padding: 12px 6px;
+  text-align: left;
+}
+.account .segments {
+  margin-bottom: 18px;
+}
+.request {
+  padding: 18px 0;
+  border-bottom: 1px solid #493954;
+}
+.request p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 12px 0;
+}
+.balance {
+  color: var(--muted);
+  gap: 6px;
+  margin: 26px 0;
+  font-size: 13px;
+}
+.balance strong {
+  font-size: 32px;
+  color: #fff8ff;
+}
+.profile-card {
+  padding: 20px;
+  border-radius: 24px;
+  background: #f4edf8;
+  color: #34213d;
+}
+.profile-card label {
+  color: #34213d;
+  font-size: 14px;
+  font-weight: 550;
+}
+.profile-card input:not([type='checkbox']),
+.profile-card textarea {
+  background: #fff9ff;
+  color: #34213d;
+  border-color: #decae8;
+  font-weight: 400;
+}
+.profile-card > h2 {
+  margin: 22px 0 12px;
+}
+.interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.interests label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  margin: 0;
+  font-size: 13px;
+  border-radius: 16px;
+  min-height: 44px;
+  background: #ede2f3;
+  text-transform: capitalize;
+}
+.interests input {
+  accent-color: #aa458b;
+}
+.interests label:has(:checked) {
+  background: #efb5e3;
+}
+.compose form > .row {
+  margin-top: 6px;
+  font-size: 14px;
+}
+.compose label:first-child {
+  margin-top: 16px;
+}
+.carriers {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(4px, 2cqw, 8px);
+  margin: 6px 0 20px;
+}
+.carriers button {
+  background: #ffffff12;
+  border: 1px solid #ffffff08;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  padding: 8px 0;
+  gap: 4px;
+  min-height: 96px;
+  font-size: clamp(9px, 2.67cqw, 11px);
+}
+.carriers button > img {
+  width: 40px;
+  max-width: 90%;
+}
+.carriers button[aria-pressed='true'] {
+  border-color: #f8bee9;
+  background: #563867;
+}
+.carriers small {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  color: #e2c3ff;
+  font-size: 10px;
+}
+.carriers small img {
+  width: 16px;
+}
+.compose label.photo-picker {
+  height: 72px;
+  margin-top: 20px;
+  flex-direction: row;
+  gap: 8px;
+  color: #efd9f9;
+  font-size: 14px;
+}
+.compose .picked {
+  object-fit: contain;
+}
+.compose form > small {
+  display: block;
+  margin-block: 16px 20px;
+  text-align: right;
+  color: #ccb7d5;
+}
+.compose .primary {
+  gap: 8px;
+}
+.compose textarea {
+  min-height: 176px;
+}
+@container (max-width:350px) {
+  .scopes {
+    gap: 12px;
+  }
+  .segments button {
+    font-size: 12px;
+  }
+}
+@container (max-width:360px) {
+  .live {
+    --inset: 20px;
+  }
+  .live .plaza {
+    grid-template-columns: minmax(0, 1fr) 104px 18px;
+    gap: 8px;
+    padding-inline: 14px;
+  }
+  .plaza-art {
+    --camp-width: 128px;
+  }
+  .plaza b {
+    font-size: 15px;
+  }
+}
+.profile-card select {
+  background: #fff9ff;
+  border-color: #decae8;
+  color: #34213d;
+}

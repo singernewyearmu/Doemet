@@ -1,0 +1,239 @@
+{
+  "version": "20261230-assets-01",
+  "previous": "20261230-iap-01",
+  "backup": "83293368-before-assets-20261230T094425Z-vTYx",
+  "snapshot": {
+    "beforeHash": "174ecd0a93d75f34f81c98cfedc20f87dba510174f5c8c060f88cf5c86797eaa",
+    "verifiedOld": 31,
+    "copy": 9
+  },
+  "releaseFilesVerified": 56,
+  "releaseFileSha256": {
+    "scripts/active-chats.mjs": "07230ef3f4ad8c1b6526558f087ba627bf88b74a6efc2c729a880922058791d1",
+    "scripts/connection-avatars.mjs": "13eae927fc8a4bf65b1d3ff38a4f1e907102d39023964493c902fed4aa2a758d",
+    "scripts/penpal-portraits.mjs": "394ebf411dacfcc75ac451a2f2b7efad68ea67385e9a87fb2c7e872806759970",
+    "scripts/sync-real-assets.mjs": "e7b1dcaf140d65e58ee26f808d3230fe0baee0f0e6abd117014c8b8684f5aa6a",
+    "scripts/moments.json": "1eb0162646d4d4088b47ed7ca97ce640a0ac47f04bb855fbc6b3f880ccc50196",
+    "scripts/moment-photos/portrait-cleo-city-walk.webp": "601991f129515abe9921da62d8a5c296f984906ceeaad8df64fe21e6eedd21ac",
+    "scripts/moment-photos/portrait-elliot-snow-forest.webp": "697b0506a7c172a1cf44d219353d971974f2977a21d8c11149558708f2046fa7",
+    "scripts/moment-photos/portrait-june-sunshine.webp": "bd043f5c406038a33f7f85edc36b7a8fda5210e9880fccaaf231c109980f7a97",
+    "scripts/moment-photos/portrait-luna-winter.webp": "4c2339f59e8e0d2b0d6e61b9299cd8e0da3600d7b3db7da981cab9a5bec43e00",
+    "scripts/moment-photos/portrait-mia-vintage.webp": "8994379ee79da3507829826ef190f95dfa7567bc2aa0400a338da0cc1507b7d9",
+    "scripts/moment-photos/portrait-river-winter.webp": "1c09915f66622bc204e6f321f6b9a449265420b47ee797d413c7b022ee4ae6fa",
+    "scripts/moment-photos/portrait-sofia-snow-day.webp": "185a51c24930f35b59bb5a751ff3cda05c1b0f832ff341ba85edea7a8df21015",
+    "scripts/moment-photos/portrait-theo-everyday.webp": "668abf2d0dfdac89d14f41de2721c58a54dc1b030e5313d8c79aa4c194f98923",
+    "scripts/moment-photos/scene-moss-sledding.webp": "2a984f0876c7ef4f27b823a1f6c30a352d5a154127e73d34d07f2c84307d8fc0",
+    "scripts/moment-photos/hashes.json": "92495cc677711dd943c365dffc5630b8ab1a30f7cbc93138addf8feaade1129c",
+    "scripts/live-covers/river.webp": "fc7187db65b261e713e9fcf31809b28991cbd07d3ee4021fb579a7c35ab13e37",
+    "scripts/live-covers/sofia.webp": "8553d54c2b17398dafc57dc37e9e02891505cde806b6f375654a867210b25509",
+    "scripts/live-covers/theo.webp": "53f129469ff43215d3737073c0f66451d4e7481ecdad9c48a5f22eb5da517ca2",
+    "scripts/connection-avatars/community-campfire.webp": "a27751cd982c4f6494cef57045dcc3921c765a8478d1144e6d7fb9e955117df9",
+    "scripts/connection-avatars/discovery-sky.webp": "b7dd217c3b439cb0f09d38a298b641b7173531ba3e215b404d2a6cd3d0e8b266",
+    "scripts/connection-avatars/portrait-liam-carter.webp": "c9f62e5f79a89c01f7fc4de1210b77ebedb9e3e0e8d5465f374174448593540e",
+    "scripts/connection-avatars/portrait-luna-winter.webp": "54bfcdb683ca8c3c7492594f7e4c0ede85c0707739c02b471e7aaf1e0036aaee",
+    "scripts/connection-avatars/portrait-nora-ellis.webp": "5a0e03c8103bba21c168fc6de188200aedc183346feca805105f305c97f90b71",
+    "scripts/connection-avatars/portrait-samira.webp": "a4c11d813fe2d112ff9eadbb32ab441ffd7e93a3632e3c8019a061e19f9c0aea",
+    "scripts/connection-avatars/scene-moss-sledding.webp": "0229b0500a9ba460ee8f6f2c007976b4d6169ec73acb11e46317e0704cc5d2c2",
+    "scripts/real-assets-20261230/manifest.json": "bb3ca1ceb4da2c22bd1c5c6072dd49dff238210aacef89089458c3d2addea005",
+    "scripts/real-assets-20261230/avatars/avatar-01.webp": "a4c11d813fe2d112ff9eadbb32ab441ffd7e93a3632e3c8019a061e19f9c0aea",
+    "scripts/real-assets-20261230/avatars/avatar-02.webp": "54bfcdb683ca8c3c7492594f7e4c0ede85c0707739c02b471e7aaf1e0036aaee",
+    "scripts/real-assets-20261230/avatars/avatar-03.webp": "01a6de0eeefa070d1c3301f007103f39ee95192d6546647b2d46f666a4aa70f7",
+    "scripts/real-assets-20261230/avatars/avatar-04.webp": "f02f3c0804b2634167332dd3992bd55c66c6aeebbe3d24f3e832ba9747ac1dc7",
+    "scripts/real-assets-20261230/avatars/avatar-05.webp": "846baa2104e5d46e04e4e6457ebe7e78be1a481785d3f642b88019e79db16bad",
+    "scripts/real-assets-20261230/avatars/avatar-06.webp": "a04ad4931265433043c5071b9f522044361afa0743ab0b7677a11c40e94442e5",
+    "scripts/real-assets-20261230/avatars/avatar-09.webp": "5a0e03c8103bba21c168fc6de188200aedc183346feca805105f305c97f90b71",
+    "scripts/real-assets-20261230/avatars/avatar-10.webp": "c13b45de7cfd5febfd7321a7cf60ce723b5473fc1bdd0b191b6c7dbc30214d5e",
+    "scripts/real-assets-20261230/avatars/avatar-13.webp": "9e60c7b74b5c8b820f747fa20c150e864befe17db2557dd9c43c30bedfc89986",
+    "scripts/real-assets-20261230/avatars/avatar-14.webp": "bb0188ccb749eec5e69ff0fb8efe152bcd3ab872dc1fc78067eae02f69f777cf",
+    "scripts/real-assets-20261230/avatars/avatar-15.webp": "0229b0500a9ba460ee8f6f2c007976b4d6169ec73acb11e46317e0704cc5d2c2",
+    "scripts/real-assets-20261230/avatars/avatar-16.webp": "c9f62e5f79a89c01f7fc4de1210b77ebedb9e3e0e8d5465f374174448593540e",
+    "scripts/real-assets-20261230/moments/moment-01.webp": "4c2339f59e8e0d2b0d6e61b9299cd8e0da3600d7b3db7da981cab9a5bec43e00",
+    "scripts/real-assets-20261230/moments/moment-02.webp": "bd043f5c406038a33f7f85edc36b7a8fda5210e9880fccaaf231c109980f7a97",
+    "scripts/real-assets-20261230/moments/moment-03.webp": "8994379ee79da3507829826ef190f95dfa7567bc2aa0400a338da0cc1507b7d9",
+    "scripts/real-assets-20261230/moments/moment-04.webp": "1c09915f66622bc204e6f321f6b9a449265420b47ee797d413c7b022ee4ae6fa",
+    "scripts/real-assets-20261230/moments/moment-05.webp": "601991f129515abe9921da62d8a5c296f984906ceeaad8df64fe21e6eedd21ac",
+    "scripts/real-assets-20261230/moments/moment-06.webp": "668abf2d0dfdac89d14f41de2721c58a54dc1b030e5313d8c79aa4c194f98923",
+    "scripts/real-assets-20261230/moments/moment-07.webp": "2a984f0876c7ef4f27b823a1f6c30a352d5a154127e73d34d07f2c84307d8fc0",
+    "scripts/real-assets-20261230/moments/moment-08.webp": "185a51c24930f35b59bb5a751ff3cda05c1b0f832ff341ba85edea7a8df21015",
+    "scripts/real-assets-20261230/moments/moment-09.webp": "697b0506a7c172a1cf44d219353d971974f2977a21d8c11149558708f2046fa7",
+    "scripts/real-assets-20261230/letters/letter-01.webp": "a4fb71d7ee02a52c9f721f0210baf976af5b75674db789a55be2fca67282f989",
+    "scripts/real-assets-20261230/letters/letter-02.webp": "495272cb9b50b0816e15e6e8ab0e953bd3e4b636e1129268080d2cd9b7871006",
+    "scripts/real-assets-20261230/letters/letter-03.webp": "0aa3cb8585fd2fbf42feb7fc8a0e87e193149066cc9d6d006ddad3a5b6215067",
+    "scripts/real-assets-20261230/letters/letter-05.webp": "45655d08b2aeecb4a33a3aba0477c75072d3a96f43f76519193c607991c05096",
+    "scripts/real-assets-20261230/letters/letter-08.webp": "9d701ca234106a1a98ccf09b9519072564bf602d310547fced3377c06dc9d79a",
+    "scripts/real-assets-20261230/letters/letter-09.webp": "8ec41a0c0423780e55757b8f147e9d0c4f671394e6d2dcd88fccf62991ffe7da",
+    "scripts/real-assets-20261230/live/live-03.webp": "8553d54c2b17398dafc57dc37e9e02891505cde806b6f375654a867210b25509",
+    "scripts/real-assets-20261230/live/live-06.webp": "53f129469ff43215d3737073c0f66451d4e7481ecdad9c48a5f22eb5da517ca2",
+    "scripts/real-assets-20261230/live/live-09.webp": "fc7187db65b261e713e9fcf31809b28991cbd07d3ee4021fb579a7c35ab13e37"
+  },
+  "transaction": {
+    "changes": {
+      "avatars": 13,
+      "moments": 9,
+      "live": 3,
+      "letters": 6
+    },
+    "matchedMoments": 9,
+    "media": 31,
+    "hashes": 30,
+    "dry": 0,
+    "reapply": 0,
+    "feed": {
+      "total": 48,
+      "selfCount": "0",
+      "accounts": 6
+    },
+    "protected": 14
+  },
+  "verified": {
+    "mediaChecks": 93,
+    "properties": {
+      "media": 106,
+      "blobs": 80,
+      "moments": 10,
+      "letters": 15,
+      "liveNow": 0
+    },
+    "mediaRows": 31,
+    "pictures": 30,
+    "matchedMoments": 9,
+    "verifiedText": 9,
+    "after": 0,
+    "repeat": 0,
+    "feed": {
+      "total": 48,
+      "selfCount": "0",
+      "accounts": 6
+    },
+    "sameImageInMine": 0,
+    "oldMediaVerified": 30
+  },
+  "checklist": {
+    "health": "ready",
+    "environment": "production",
+    "unauthenticated": 401,
+    "webkitChecks": 80,
+    "serviceRequests": 723,
+    "iosClientTests": 1,
+    "productionTests": 3
+  },
+  "moments": [
+    {
+      "name": "Luna",
+      "file": "moment-01.webp",
+      "businessKey": "handoff:portrait-luna-winter",
+      "displayName": "Luna",
+      "hash": "4c2339f59e8e0d2b0d6e61b9299cd8e0da3600d7b3db7da981cab9a5bec43e00",
+      "title": "One more chapter by the window.",
+      "description": "One more chapter by the window.",
+      "tags": [
+        "books",
+        "slow living"
+      ]
+    },
+    {
+      "name": "River",
+      "file": "moment-07.webp",
+      "businessKey": "handoff:scene-moss-sledding",
+      "displayName": "River",
+      "hash": "2a984f0876c7ef4f27b823a1f6c30a352d5a154127e73d34d07f2c84307d8fc0",
+      "title": "Coffee to go. I’m walking today.",
+      "description": "Coffee to go. I’m walking today.",
+      "tags": [
+        "coffee",
+        "slow living"
+      ]
+    },
+    {
+      "name": "Elliot",
+      "file": "moment-09.webp",
+      "businessKey": "handoff:portrait-elliot-snow-forest",
+      "displayName": "Elliot",
+      "hash": "697b0506a7c172a1cf44d219353d971974f2977a21d8c11149558708f2046fa7",
+      "title": "I think better with a pen in my hand.",
+      "description": "I think better with a pen in my hand.",
+      "tags": [
+        "slow living",
+        "coffee"
+      ]
+    },
+    {
+      "name": "June",
+      "file": "moment-02.webp",
+      "businessKey": "handoff:portrait-june-sunshine",
+      "displayName": "June",
+      "hash": "bd043f5c406038a33f7f85edc36b7a8fda5210e9880fccaaf231c109980f7a97",
+      "title": "A quiet table and a warm cup.",
+      "description": "A quiet table and a warm cup.",
+      "tags": [
+        "coffee",
+        "books"
+      ]
+    },
+    {
+      "name": "Theo",
+      "file": "moment-06.webp",
+      "businessKey": "handoff:portrait-theo-everyday",
+      "displayName": "Theo",
+      "hash": "668abf2d0dfdac89d14f41de2721c58a54dc1b030e5313d8c79aa4c194f98923",
+      "title": "Took the long way through the old town.",
+      "description": "Took the long way through the old town.",
+      "tags": [
+        "travel",
+        "slow living"
+      ]
+    },
+    {
+      "name": "Sofia",
+      "file": "moment-08.webp",
+      "businessKey": "handoff:portrait-sofia-snow-day",
+      "displayName": "Sofia",
+      "hash": "185a51c24930f35b59bb5a751ff3cda05c1b0f832ff341ba85edea7a8df21015",
+      "title": "The shade moved faster than my pencil.",
+      "description": "The shade moved faster than my pencil.",
+      "tags": [
+        "art",
+        "nature"
+      ]
+    },
+    {
+      "name": "Cleo",
+      "file": "moment-05.webp",
+      "businessKey": "handoff:portrait-cleo-city-walk",
+      "displayName": "Cleo",
+      "hash": "601991f129515abe9921da62d8a5c296f984906ceeaad8df64fe21e6eedd21ac",
+      "title": "Followed the cobblestones to the bell tower.",
+      "description": "Followed the cobblestones to the bell tower.",
+      "tags": [
+        "travel",
+        "photography"
+      ]
+    },
+    {
+      "name": "Mia",
+      "file": "moment-03.webp",
+      "businessKey": "handoff:portrait-mia-vintage",
+      "displayName": "Mia",
+      "hash": "8994379ee79da3507829826ef190f95dfa7567bc2aa0400a338da0cc1507b7d9",
+      "title": "A cup takes shape on the wheel.",
+      "description": "A cup takes shape on the wheel.",
+      "tags": [
+        "art",
+        "slow living"
+      ]
+    },
+    {
+      "name": "River",
+      "file": "moment-04.webp",
+      "businessKey": "handoff:portrait-river-winter",
+      "displayName": "River",
+      "hash": "1c09915f66622bc204e6f321f6b9a449265420b47ee797d413c7b022ee4ae6fa",
+      "title": "A journal entry before the last sip.",
+      "description": "A journal entry before the last sip.",
+      "tags": [
+        "slow living",
+        "coffee"
+      ]
+    }
+  ]
+}

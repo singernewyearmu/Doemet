@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="39.9" height="39.9" viewBox="0 0 39.9 39.9" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="doemet-node-54 / SVG">
+<path id="Vector" d="M26.6 15.7383L34.0258 11.1942C35.5775 10.1967 37.1292 11.0833 37.1292 12.9675V26.9325C37.1292 28.8167 35.5775 29.7033 34.0258 28.7058L26.6 24.1617V15.7383Z" fill="#FFDC78"/>
+<path id="Vector_2" d="M3.325 15.5167C3.325 10.4183 5.985 7.75835 11.0833 7.75835H22.1667C27.265 7.75835 29.925 10.4183 29.925 15.5167V24.3833C29.925 29.4817 27.265 32.1417 22.1667 32.1417H11.0833C5.985 32.1417 3.325 29.4817 3.325 24.3833V15.5167Z" fill="url(#paint0_linear_0_105)"/>
+<path id="Vector_3" d="M6.65 15.295C6.65 12.4133 8.09083 10.8617 11.0833 10.8617H18.8417" stroke-width="1.33" stroke-linecap="round" stroke="white" stroke-opacity="0.9"/>
+<path id="Vector_4" d="M11.7483 17.8442V21.5017M21.5017 17.8442V21.5017" stroke-width="3.10333" stroke-linecap="round" stroke="#702A5B"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_105" x1="11.0833" y1="7.75835" x2="26.6" y2="33.25" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFADF0"/>
+<stop offset="1" stop-color="#FA5FCB"/>
+</linearGradient>
+</defs>
+</svg>

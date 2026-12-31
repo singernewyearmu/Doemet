@@ -1,0 +1,6 @@
+Doemet/.web-*/
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+.DS_Store

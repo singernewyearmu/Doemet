@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-visual"
+    />
+    <meta name="theme-color" content="#151225" />
+    <meta name="color-scheme" content="dark" />
+    <title>Doemet · Letters Worth the Wait</title>
+    <link rel="icon" type="image/png" href="./assets/launch-logo.png" />
+    <link rel="preload" as="image" href="./assets/launch-logo.png" fetchpriority="high" />
+    <link rel="preload" as="image" href="./art/02-messengers/messenger-bottle.webp" />
+    <link rel="preload" as="image" href="./art/06-photos/portrait-june-sunshine.avif" fetchpriority="low" />
+    <link rel="preload" as="image" href="./art/06-photos/portrait-luna-winter.avif" fetchpriority="low" />
+    <link rel="stylesheet" href="./src/styles/base.css" />
+    <link rel="stylesheet" href="./src/styles/entry.css" />
+    <style>
+      #boot {
+        position: fixed;
+        inset: 0;
+        height: var(--visible-height);
+        display: grid;
+        place-items: center;
+        background: #100e1c;
+      }
+      /* 启动图画板为 375 × 812，图标中心位于 (187, 351)，阿语沿用同一位置。 */
+      #boot img {
+        position: absolute;
+        left: calc(50% - 0.5px);
+        top: 43.2266%;
+        transform: translate(-50%, -50%);
+      }
+      #boot a {
+        position: absolute;
+        inset-inline: 0;
+        bottom: calc(var(--safe-bottom) + 18px);
+        text-decoration: none;
+      }
+      #boot a[hidden] {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="boot" role="status">
+      <div class="screen launch-screen">
+        <img src="./assets/launch-logo.png" width="110" height="110" fetchpriority="high" alt="Doemet" />
+        <a class="splash-next" href="./" aria-label="Reload Doemet" hidden>↻</a>
+      </div>
+    </div>
+    <script>
+      // 启动层和 Vue 都优先采用在设置页保存的语言，避免冷启动时方向闪切。
+      const choices = navigator.languages?.length ? navigator.languages : [navigator.language]
+      const first = choices.find((locale) => /^(ar|en)([-_]|$)/i.test(locale))
+      let arabic = /^ar/i.test(first)
+      try {
+        const saved = localStorage.getItem('doemet.appLanguage')
+        if (saved === 'ar' || saved === 'en') arabic = saved === 'ar'
+      } catch {
+        // 本机偏好不可读时保留系统语言。
+      }
+      if (arabic) {
+        document.documentElement.lang = 'ar'
+        document.documentElement.dir = 'rtl'
+        document.querySelector('#boot a').setAttribute('aria-label', 'إعادة تحميل Doemet')
+      }
+      window.bootTimeout = setTimeout(() => {
+        const retry = document.querySelector('#boot a')
+        if (retry) retry.hidden = false
+      }, 8000)
+    </script>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

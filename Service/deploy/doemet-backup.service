@@ -1,0 +1,15 @@
+[Unit]
+Description=Doemet database backup
+After=doemet-db.service
+Requires=doemet-db.service
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /opt/doemet/current/deploy/backup.sh
+Nice=15
+CPUQuota=35%
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/opt/doemet/backups
+ProtectHome=true
+NoNewPrivileges=true

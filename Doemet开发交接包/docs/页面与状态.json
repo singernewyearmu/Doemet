@@ -1,0 +1,1024 @@
+{
+  "version": "Doemet-design-2026-12-03",
+  "total": 62,
+  "groups": 8,
+  "emptyStates": 7,
+  "rows": [
+    {
+      "group": "登录与注册",
+      "index": 1,
+      "id": "splash",
+      "label": "00 启动画面",
+      "kind": "entry",
+      "route": null,
+      "steps": [],
+      "initialData": "registration state",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=26-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "登录与注册",
+      "index": 2,
+      "id": "welcome-start",
+      "label": "01 Welcome 欢迎页",
+      "kind": "entry",
+      "route": null,
+      "steps": [],
+      "initialData": "registration state",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=27-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "登录与注册",
+      "index": 3,
+      "id": "community-rules",
+      "label": "02 社区规则",
+      "kind": "entry",
+      "route": null,
+      "steps": [],
+      "initialData": "registration state",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=28-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "登录与注册",
+      "index": 4,
+      "id": "welcome",
+      "label": "03 登录入口",
+      "kind": "entry",
+      "route": null,
+      "steps": [],
+      "initialData": "registration state",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=29-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "登录与注册",
+      "index": 5,
+      "id": "email",
+      "label": "04 邮箱登录或注册",
+      "kind": "entry",
+      "route": null,
+      "steps": [],
+      "initialData": "registration state",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=30-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "登录与注册",
+      "index": 6,
+      "id": "verify",
+      "label": "05 验证码状态",
+      "kind": "entry",
+      "route": null,
+      "steps": [],
+      "initialData": "registration state",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=31-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "登录与注册",
+      "index": 7,
+      "id": "intro",
+      "label": "06 资料与隐私说明",
+      "kind": "entry",
+      "route": null,
+      "steps": [],
+      "initialData": "registration state",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=32-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "登录与注册",
+      "index": 8,
+      "id": "setup-basics",
+      "label": "07 基本资料与自我介绍",
+      "kind": "main",
+      "route": "setup-0",
+      "steps": [
+        "setup:0"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=33-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "登录与注册",
+      "index": 9,
+      "id": "setup-life",
+      "label": "08 学业、职业与语言",
+      "kind": "main",
+      "route": "setup-1",
+      "steps": [
+        "setup:1"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=34-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "登录与注册",
+      "index": 10,
+      "id": "setup-interests",
+      "label": "09 兴趣与个人观点",
+      "kind": "main",
+      "route": "setup-2",
+      "steps": [
+        "setup:2"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=35-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "发现与动态",
+      "index": 1,
+      "id": "s00",
+      "label": "发现首页",
+      "kind": "main",
+      "route": "home",
+      "steps": [],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=20-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "发现与动态",
+      "index": 2,
+      "id": "s05",
+      "label": "用户详情",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:home-hello"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=36-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "发现与动态",
+      "index": 3,
+      "id": "connection-intro",
+      "label": "填写好友申请",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:home-hello",
+        "a:request-intro"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=37-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "发现与动态",
+      "index": 4,
+      "id": "connection-pending",
+      "label": "已发送的好友申请",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:home-hello",
+        "a:request-intro",
+        "fill:#dm-request-intro:I love winter walks too. What got you into photography?",
+        "a:request-send"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=38-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "发现与动态",
+      "index": 5,
+      "id": "s07",
+      "label": "发布动态",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:publish"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=39-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "慢消息",
+      "index": 1,
+      "id": "s80",
+      "label": "信箱",
+      "kind": "main",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=40-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "慢消息",
+      "index": 2,
+      "id": "s81",
+      "label": "连接列表",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:connection-requests"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=41-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "慢消息",
+      "index": 3,
+      "id": "s82",
+      "label": "收到的申请",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:connection-requests",
+        "a:received-requests",
+        "connection:Moss"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=45-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "慢消息",
+      "index": 4,
+      "id": "s83",
+      "label": "写信 · 五种载体",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:new-letter",
+        "carrier:0"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=46-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "慢消息",
+      "index": 5,
+      "id": "s811",
+      "label": "漂流瓶撰写",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "tab:Bottles",
+        "a:new-bottle"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=47-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "慢消息",
+      "index": 6,
+      "id": "s814",
+      "label": "样例旅程",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "tab:Travelling",
+        "a:journey"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=49-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "慢消息",
+      "index": 7,
+      "id": "s815",
+      "label": "收到明信片",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:read",
+        "a:flip-intro-done"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=50-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "慢消息",
+      "index": 8,
+      "id": "s816",
+      "label": "公共漂流瓶",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "tab:Bottles",
+        "a:discover"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=51-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "慢消息",
+      "index": 9,
+      "id": "letters-queued",
+      "label": "信箱在途列表",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "好友发送消息，服务器返回accepted/queued；信箱Travelling分类",
+        "preconditions": "已认证；connected；必要审核/费用已原子提交",
+        "onSuccess": "同一messageId显示ETA和当前阶段；到达后移入Inbox/已发送历史",
+        "onCancel": "送达前取消：单次冲正原发送费，文字/图片/主题回草稿",
+        "onFailure": "提交结果未知：查询原requestId，显示同步中，不重新发送/扣费"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "letters-queued",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=52-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "慢消息",
+      "index": 10,
+      "id": "flip-intro",
+      "label": "卡片翻转指引",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "第一次打开含图片的明信片，或首次添加照片后",
+        "preconditions": "卡片有照片；该账号尚未确认当前指引版本",
+        "onSuccess": "点击手/卡片只翻转；Got it后回原卡片",
+        "onCancel": "Skip同样返回原卡片；保存该账号指引已看状态",
+        "onFailure": "照片不可用时使用原卡片错误状态，不展示不可点的照片面"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "flip-intro",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=53-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "直播与世界广场",
+      "index": 1,
+      "id": "s250",
+      "label": "直播首页",
+      "kind": "main",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=54-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "直播与世界广场",
+      "index": 2,
+      "id": "s251",
+      "label": "直播间 · 在线观众样例",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "design:live-viewer-active"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=56-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "直播与世界广场",
+      "index": 3,
+      "id": "s252",
+      "label": "开播设置",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:host"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=57-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "直播与世界广场",
+      "index": 4,
+      "id": "s254",
+      "label": "世界广场",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:room"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=59-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "直播与世界广场",
+      "index": 5,
+      "id": "s258",
+      "label": "广场消息",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:room",
+        "a:voice-history"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=61-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "直播与世界广场",
+      "index": 6,
+      "id": "s259",
+      "label": "消息详情",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:room",
+        "a:voice-history",
+        "voiceMessage"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=62-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "直播与世界广场",
+      "index": 7,
+      "id": "live-ready",
+      "label": "开播前检查",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "Live页Go live，填标题后设备检查",
+        "preconditions": "登录、成人准入；主播权限/安全状态有效",
+        "onSuccess": "同页设备预检，主动Start live才建立会话",
+        "onCancel": "返回保留标题；不创建直播会话",
+        "onFailure": "权限拒绝同页说明/设置入口；无摄像头不显示样例照片假装预检"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "live-ready",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=63-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "直播与世界广场",
+      "index": 8,
+      "id": "live-active",
+      "label": "直播进行中",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "真实直播服务确认已连接和开播",
+        "preconditions": "服务返回有效roomId/streamSessionId；权限与审核许可有效",
+        "onSuccess": "计时/人数/评论来自服务；主播可管理观众",
+        "onCancel": "结束确认后停止采集、关闭会话并返回Live",
+        "onFailure": "断线同页重连；超过服务超时结束，禁止继续显示在线"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "live-active",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=65-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "直播与世界广场",
+      "index": 9,
+      "id": "live-manage",
+      "label": "主播管理观众",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "主播在自己的进行中直播打开观众管理",
+        "preconditions": "当前用户为房主或服务端授权管理者",
+        "onSuccess": "禁言/移出返回服务端处置结果后更新原列表",
+        "onCancel": "关闭操作层回同一直播，不停止会话",
+        "onFailure": "失败保留对象与操作，原处重试；无权限显示不可用"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "live-manage",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=66-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "个人与设置",
+      "index": 1,
+      "id": "s350",
+      "label": "个人主页",
+      "kind": "main",
+      "route": "me",
+      "steps": [],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=67-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "个人与设置",
+      "index": 2,
+      "id": "wallet",
+      "label": "钱包与钻石礼包",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:wallet"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=68-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "个人与设置",
+      "index": 3,
+      "id": "s351",
+      "label": "编辑资料",
+      "kind": "main",
+      "route": "edit",
+      "steps": [
+        "a:edit"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=69-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "个人与设置",
+      "index": 4,
+      "id": "s354",
+      "label": "设置",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:settings"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=70-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "个人与设置",
+      "index": 5,
+      "id": "s356",
+      "label": "隐私政策",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:settings",
+        "a:privacy"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=71-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "个人与设置",
+      "index": 6,
+      "id": "s357",
+      "label": "服务条款",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:settings",
+        "a:terms"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=72-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "安全与权限",
+      "index": 1,
+      "id": "s455",
+      "label": "安全选项",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:home-hello",
+        "a:profile-safety"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=74-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "安全与权限",
+      "index": 2,
+      "id": "s456",
+      "label": "举报表单",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:home-hello",
+        "a:profile-safety",
+        "a:report-form"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=75-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "安全与权限",
+      "index": 3,
+      "id": "s457",
+      "label": "拉黑确认",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:home-hello",
+        "a:profile-safety",
+        "a:block-confirm"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=76-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "信纸与钻石",
+      "index": 1,
+      "id": "paper-gallery",
+      "label": "信纸主题",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:new-letter",
+        "a:stationery"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=77-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "信纸与钻石",
+      "index": 2,
+      "id": "paid-bat",
+      "label": "付费载体发送确认",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:new-letter",
+        "carrier:1",
+        "select:#dm-delivery-choice:Europe/London",
+        "fill:#dm-message:A little hello",
+        "a:send"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=79-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "信纸与钻石",
+      "index": 3,
+      "id": "payment-shortfall",
+      "label": "钻石余额不足",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:new-letter",
+        "a:stationery",
+        "paper:moonlit",
+        "a:paper-purchase-info"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=80-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "信纸与钻石",
+      "index": 4,
+      "id": "diamond-confirm",
+      "label": "钻石礼包确认",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:wallet",
+        "pack:1"
+      ],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=81-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "信纸与钻石",
+      "index": 5,
+      "id": "paper-collection-owned",
+      "label": "已购信纸：滑动选择",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "撰写→Letter paper，权益同步成功且已拥有paper-v1",
+        "preconditions": "当前草稿归本人；服务端有效主题权益",
+        "onSuccess": "Use paper回原收件人与草稿；不扣钻",
+        "onCancel": "返回不改原主题/正文/图片",
+        "onFailure": "权益加载失败保留上次已确认状态，不当作未购买再次扣费"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "paper-collection-owned",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=83-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "信纸与钻石",
+      "index": 6,
+      "id": "paper-applied-moonlit",
+      "label": "同一封信：编辑",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "已购纸库选Moonlit post→Use paper",
+        "preconditions": "拥有paper-v1；同一草稿仍有效",
+        "onSuccess": "草稿记录paperId=moonlit；正文/照片保持",
+        "onCancel": "返回选纸或离开编辑保留已保存草稿",
+        "onFailure": "保存失败保持旧已保存值与未保存输入，可原处重试"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "paper-applied-moonlit",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=84-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "信纸与钻石",
+      "index": 7,
+      "id": "paper-photo-front",
+      "label": "上传后 · 点击图片翻转",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "明信片编辑中选择照片，读取/上传完成",
+        "preconditions": "本人草稿；媒体类型与大小符合服务校验",
+        "onSuccess": "照片cover铺满2:3卡片；点击翻转看背面正文",
+        "onCancel": "换图/移除不清空正文；移除后不显示无效翻转",
+        "onFailure": "读图/上传失败保留原照片和文字，给重试/移除入口"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "paper-photo-front",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=85-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "信纸与钻石",
+      "index": 8,
+      "id": "paper-received-moonlit",
+      "label": "收件人视角：月夜 · 可翻转",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "Inbox打开已到达的Moonlit post明信片",
+        "preconditions": "当前用户为接收者或发送者；可访问媒体",
+        "onSuccess": "照片/正文两面可翻；Save与收藏同步；Reply去同一好友草稿",
+        "onCancel": "返回原列表与滚动位置，不改已发送内容",
+        "onFailure": "被撤回/删除/失去媒体访问时就地不可用；好友移除后保留只读历史"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "paper-received-moonlit",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=87-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "信纸与钻石",
+      "index": 9,
+      "id": "paper-received-ocean",
+      "label": "收件人视角：海洋 · 可翻转",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "Inbox打开已到达的Ocean letter明信片",
+        "preconditions": "同Moonlit接收权限；正文与主题为发送时快照",
+        "onSuccess": "同一翻转组件，paperId=ocean；免费阅读不授予主题权益",
+        "onCancel": "返回原列表；收藏/取消收藏同步",
+        "onFailure": "内容不可用就地处理；回复提交前再次校验好友关系"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "paper-received-ocean",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=88-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "信纸与钻石",
+      "index": 10,
+      "id": "paper-received-winter",
+      "label": "收件人视角：雪窗 · 可翻转",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "Inbox打开已到达的Snowy window明信片",
+        "preconditions": "同Moonlit接收权限；正文与主题为发送时快照",
+        "onSuccess": "同一翻转组件，paperId=winter；字体/正文安全区保留",
+        "onCancel": "返回原列表；不改发送快照",
+        "onFailure": "媒体/权限异常不生成替代的其他用户照片"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "paper-received-winter",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=89-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "信纸与钻石",
+      "index": 11,
+      "id": "wallet-activity",
+      "label": "付费历史（弹窗）",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "Diamonds右上角账单图标",
+        "preconditions": "已认证，读取本人账本",
+        "onSuccess": "弹窗显示充值/消费/退款及状态、时间、钻石数量",
+        "onCancel": "关闭仍留钱包，余额和草稿不变",
+        "onFailure": "同步失败显示重试；不将未知余额设为0；空列表仅简短空态"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "wallet-activity",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=91-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "信纸与钻石",
+      "index": 12,
+      "id": "paper-confirm",
+      "label": "信纸解锁确认（弹窗）",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "选未拥有主题→Unlock 3 papers",
+        "preconditions": "当前草稿有效；最新报价200钻；拥有则直接Use paper",
+        "onSuccess": "服务原子扣200钻并授予paper-v1后返回已购选择；同requestId只扣一次",
+        "onCancel": "取消不扣钻且保持收件人/主题候选/草稿",
+        "onFailure": "余额不足原弹窗补充余额，成功后回原确认，不自动消费；未知结果查原操作"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "paper-confirm",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=92-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "空状态",
+      "index": 1,
+      "id": "setup-feed",
+      "label": "首页 · 待完善资料",
+      "kind": "main",
+      "route": "home-empty",
+      "steps": [],
+      "initialData": "isolated filled fixture",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=93-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "空状态",
+      "index": 2,
+      "id": "s352",
+      "label": "收藏 · 未收藏",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:saved"
+      ],
+      "initialData": "explicit empty:saved",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=94-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "空状态",
+      "index": 3,
+      "id": "s02",
+      "label": "动态 · 未发布",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "feed:Mine"
+      ],
+      "initialData": "explicit empty:mine",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=96-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "空状态",
+      "index": 4,
+      "id": "letters-empty",
+      "label": "信箱 · 暂无来信",
+      "kind": "state",
+      "route": null,
+      "steps": [],
+      "initialData": "isolated design-state fixture",
+      "interactionContract": {
+        "entry": "Inbox真实无来信或新账号首次进入",
+        "preconditions": "已认证；请求成功且items为空，不能将加载失败当空态",
+        "onSuccess": "使用空信箱插画与一个有效主入口；有好友去写信，无好友去Connections",
+        "onCancel": "切换分类保留当前选择",
+        "onFailure": "加载/网络错误用原列表重试，不显示假的空信箱"
+      },
+      "designEvent": {
+        "name": "doemet:design-state",
+        "detail": "letters-empty",
+        "productionAllowed": false
+      },
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=97-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "空状态",
+      "index": 5,
+      "id": "s353",
+      "label": "草稿 · 暂无内容",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:draft"
+      ],
+      "initialData": "explicit empty:drafts",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=98-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "空状态",
+      "index": 6,
+      "id": "s451",
+      "label": "举报 · 暂无记录",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:settings",
+        "a:report-history"
+      ],
+      "initialData": "explicit empty:reports",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=99-2",
+      "viewer": "../src/画板.html"
+    },
+    {
+      "group": "空状态",
+      "index": 7,
+      "id": "s452",
+      "label": "拉黑 · 暂无名单",
+      "kind": "main",
+      "route": null,
+      "steps": [
+        "a:settings",
+        "a:blocked"
+      ],
+      "initialData": "explicit empty:blocked",
+      "figma": "https://www.figma.com/design/GaI9I0aQBKuHvO5pgDZqqS/Doemet?node-id=25-2",
+      "viewer": "../src/画板.html"
+    }
+  ]
+}

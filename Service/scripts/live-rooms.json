@@ -1,0 +1,122 @@
+[
+  {
+    "host": "June",
+    "photo": "portrait-june-sunshine",
+    "title": "A little sunshine",
+    "messages": [
+      ["June", "What made you smile today? ☀️"],
+      ["River", "My dog fell asleep on my shoes."],
+      ["Cleo", "A stranger held the train for me!"],
+      ["Luna", "Love this little moment. ❤️"],
+      ["Elliot", "I found a note in a used book."],
+      ["Sofia", "Hello from here 👋"],
+      ["Mia", "This made my day 💜"],
+      ["Theo", "Good evening, everyone!"]
+    ]
+  },
+  {
+    "host": "Luna",
+    "photo": "portrait-luna-winter",
+    "title": "The winter photo club",
+    "messages": [
+      ["Luna", "Soft light or bright sunshine?"],
+      ["June", "Bright mornings, always!"],
+      ["River", "The hour just before it snows."],
+      ["Sofia", "That's when the sky turns lilac."],
+      ["Theo", "I missed it by five minutes today."],
+      ["Mia", "Got a photo of the first snow?"],
+      ["Cleo", "Just snowy rooftops from the bus."],
+      ["Luna", "That sounds like a postcard ❄️"]
+    ]
+  },
+  {
+    "host": "Elliot",
+    "photo": "portrait-elliot-snow-forest",
+    "title": "One more chapter",
+    "messages": [
+      ["Elliot", "What's on your nightstand?"],
+      ["Sofia", "Two books and an empty mug."],
+      ["Luna", "My sketchbook and a mystery novel."],
+      ["June", "Do you ever guess the ending?"],
+      ["Luna", "Every time. Usually wrong!"],
+      ["River", "I keep a map inside my book."],
+      ["Cleo", "An old train ticket here."],
+      ["Elliot", "The best bookmarks have stories 📚"]
+    ]
+  },
+  {
+    "host": "Cleo",
+    "photo": "portrait-cleo-city-walk",
+    "title": "Walk the city with me",
+    "messages": [
+      ["Cleo", "Left or right at the next corner?"],
+      ["Mia", "Left, toward the market."],
+      ["June", "Follow the smell of bread!"],
+      ["Cleo", "There's a tiny bakery here."],
+      ["River", "Any cinnamon rolls?"],
+      ["Cleo", "Just the last one."],
+      ["Theo", "Perfect timing 😂"],
+      ["Mia", "Save a little for me!"]
+    ]
+  },
+  {
+    "host": "Mia",
+    "photo": "portrait-mia-vintage",
+    "title": "Vintage finds",
+    "messages": [
+      ["Mia", "What's the oldest thing you wear?"],
+      ["June", "My grandmother's silver ring."],
+      ["Cleo", "A denim jacket from my dad."],
+      ["Theo", "I still wear my first watch."],
+      ["Luna", "Did you fix the strap?"],
+      ["Theo", "Yes, with a piece of leather."],
+      ["Sofia", "I love things with a story."],
+      ["Mia", "Especially the ones we mend 🧵"]
+    ]
+  },
+  {
+    "host": "Theo",
+    "photo": "portrait-theo-everyday",
+    "title": "Sunday coffee break",
+    "messages": [
+      ["Theo", "Taking coffee orders ☕"],
+      ["June", "Iced latte, please."],
+      ["Cleo", "Espresso for me!"],
+      ["Elliot", "Tea allowed?"],
+      ["Theo", "Of course. Mint or black?"],
+      ["Elliot", "Mint with a little honey."],
+      ["Sofia", "I'll bring cookies."],
+      ["June", "Save me a window seat."]
+    ]
+  },
+  {
+    "host": "Sofia",
+    "photo": "portrait-sofia-snow-day",
+    "title": "Sketchbook hour",
+    "messages": [
+      ["Sofia", "Let's draw the view from here."],
+      ["Luna", "How long do we have?"],
+      ["Sofia", "Five minutes, any colors."],
+      ["River", "All I see is white snow!"],
+      ["Mia", "Try blue for the shadows."],
+      ["Cleo", "I drew the plant on my desk."],
+      ["June", "My lines are a little wobbly."],
+      ["Sofia", "Keep them! They look alive 🎨"]
+    ]
+  },
+  {
+    "host": "River",
+    "photo": "portrait-river-winter",
+    "title": "Stories from the trail",
+    "messages": [
+      ["River", "What do you take on every hike?"],
+      ["Sofia", "An extra pair of socks."],
+      ["Luna", "A camera and far too many lenses."],
+      ["Mia", "Chocolate, obviously."],
+      ["June", "My lucky yellow scarf."],
+      ["Elliot", "A tiny notebook for bird sightings."],
+      ["Cleo", "What did you see today?"],
+      ["River", "Two robins on the way home 🐦"]
+    ]
+  }
+]

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Doemet · 启动图核对</title>
+    <link rel="icon" href="/assets/launch-logo.png" />
+    <style>
+      body {
+        margin: 0;
+        background: #100e1c;
+        overflow: hidden;
+      }
+      iframe {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        border: 0;
+        transform: translate(-50%, -50%) scale(var(--scale, 1));
+      }
+      iframe[hidden] {
+        display: block;
+        visibility: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <script type="module">
+      import entry from '../index.html?raw'
+
+      // 从真实入口取静态启动层，停在 Vue 接管之前，不触发登录或加载超时。
+      const page = new DOMParser().parseFromString(entry, 'text/html')
+      for (const script of page.querySelectorAll('script')) script.remove()
+      const base = page.createElement('base')
+      base.href = location.origin + '/'
+      page.head.prepend(base)
+      const sizes = [[375, 812], [320, 568], [375, 667], [393, 852], [430, 932]]
+      const problems = []
+      function fitPreview() {
+        const scale = Math.min(1, innerWidth / 375, innerHeight / 812)
+        document.body.style.setProperty('--scale', scale)
+      }
+      fitPreview()
+      window.addEventListener('resize', fitPreview)
+      for (const [width, height] of sizes) {
+        for (const lang of ['en', 'ar']) {
+          page.documentElement.lang = lang
+          page.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'
+          const frame = document.createElement('iframe')
+          frame.title = 'Doemet ' + width + ' × ' + height + ' ' + lang
+          frame.hidden = height !== 812 || lang !== 'en'
+          frame.width = width
+          frame.height = height
+          frame.srcdoc = page.documentElement.outerHTML
+          const loaded = new Promise(resolve => { frame.onload = resolve })
+          document.body.append(frame)
+          await loaded
+          const boot = frame.contentDocument.getElementById('boot')
+          const logo = boot.querySelector('img')
+          const rect = logo.getBoundingClientRect()
+          if (logo.naturalWidth < 330 || rect.width !== 110 || rect.height !== 110 ||
+              Math.abs(rect.left + 55 - (width / 2 - 0.5)) > 0.1 ||
+              Math.abs(rect.top + 55 - height * 351 / 812) > 0.1 ||
+              boot.scrollWidth > width || boot.scrollHeight > height || boot.querySelector('a').offsetHeight) {
+            problems.push(frame.title)
+          }
+          if (frame.hidden) frame.remove()
+        }
+      }
+      document.title = problems.length ? '启动图异常 ' + problems.join(', ') : 'Doemet · 启动图 10 项通过'
+    </script>
+  </body>
+</html>

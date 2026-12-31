@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="splash">
+    <device id="retina6_12" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+    </dependencies>
+    <scenes>
+        <scene sceneID="launch">
+            <objects>
+                <viewController id="splash" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="root">
+                        <rect key="frame" x="0" y="0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleToFill" image="LaunchBackground" translatesAutoresizingMaskIntoConstraints="NO" id="backdrop">
+                                <rect key="frame" x="0" y="0" width="393" height="852"/>
+                            </imageView>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleAspectFit" image="launch-logo" translatesAutoresizingMaskIntoConstraints="NO" id="logo">
+                                <rect key="frame" x="141" y="313.33333333333331" width="110" height="110"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="110" id="logo-size"/>
+                                    <constraint firstAttribute="height" secondItem="logo" secondAttribute="width" id="logo-square"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="safe"/>
+                        <color key="backgroundColor" red="0.0823529412" green="0.0705882353" blue="0.1450980392" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="backdrop" firstAttribute="top" secondItem="root" secondAttribute="top" id="backdrop-top"/>
+                            <constraint firstItem="backdrop" firstAttribute="bottom" secondItem="root" secondAttribute="bottom" id="backdrop-bottom"/>
+                            <constraint firstItem="backdrop" firstAttribute="leading" secondItem="root" secondAttribute="leading" id="backdrop-leading"/>
+                            <constraint firstItem="backdrop" firstAttribute="trailing" secondItem="root" secondAttribute="trailing" id="backdrop-trailing"/>
+                            <constraint firstItem="logo" firstAttribute="centerX" secondItem="safe" secondAttribute="centerX" constant="-0.5" id="logo-center"/>
+                            <constraint firstItem="logo" firstAttribute="centerY" secondItem="root" secondAttribute="centerY" multiplier="351:406" id="logo-height"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="first" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="LaunchBackground" width="375" height="812"/>
+        <image name="launch-logo" width="330" height="330"/>
+    </resources>
+</document>

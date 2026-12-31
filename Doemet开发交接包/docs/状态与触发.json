@@ -1,0 +1,194 @@
+{
+  "version": "Doemet-design-2026-12-03",
+  "scope": "Presentation and event contracts; transport URLs and deployment secrets are implementation configuration",
+  "relationship": {
+    "authority": "server",
+    "storedStates": [
+      "pending",
+      "connected",
+      "declined",
+      "expired",
+      "removed",
+      "blocked"
+    ],
+    "incoming": "derived: status=pending AND fromUserId!=currentUserId",
+    "priority": "先检查双向拉黑，再读取最新服务端关系版本；仅connected可私信",
+    "dailyNewRequests": 10,
+    "dayBoundary": "UTC",
+    "expiresAfterDays": 7,
+    "cancelRetryAfterHours": 24,
+    "none": "derived: no active relationship record"
+  },
+  "states": {
+    "letters-queued": {
+      "entry": "好友发送消息，服务器返回accepted/queued；信箱Travelling分类",
+      "preconditions": "已认证；connected；必要审核/费用已原子提交",
+      "onSuccess": "同一messageId显示ETA和当前阶段；到达后移入Inbox/已发送历史",
+      "onCancel": "送达前取消：单次冲正原发送费，文字/图片/主题回草稿",
+      "onFailure": "提交结果未知：查询原requestId，显示同步中，不重新发送/扣费"
+    },
+    "flip-intro": {
+      "entry": "第一次打开含图片的明信片，或首次添加照片后",
+      "preconditions": "卡片有照片；该账号尚未确认当前指引版本",
+      "onSuccess": "点击手/卡片只翻转；Got it后回原卡片",
+      "onCancel": "Skip同样返回原卡片；保存该账号指引已看状态",
+      "onFailure": "照片不可用时使用原卡片错误状态，不展示不可点的照片面"
+    },
+    "live-ready": {
+      "entry": "Live页Go live，填标题后设备检查",
+      "preconditions": "登录、成人准入；主播权限/安全状态有效",
+      "onSuccess": "同页设备预检，主动Start live才建立会话",
+      "onCancel": "返回保留标题；不创建直播会话",
+      "onFailure": "权限拒绝同页说明/设置入口；无摄像头不显示样例照片假装预检"
+    },
+    "live-active": {
+      "entry": "真实直播服务确认已连接和开播",
+      "preconditions": "服务返回有效roomId/streamSessionId；权限与审核许可有效",
+      "onSuccess": "计时/人数/评论来自服务；主播可管理观众",
+      "onCancel": "结束确认后停止采集、关闭会话并返回Live",
+      "onFailure": "断线同页重连；超过服务超时结束，禁止继续显示在线"
+    },
+    "live-manage": {
+      "entry": "主播在自己的进行中直播打开观众管理",
+      "preconditions": "当前用户为房主或服务端授权管理者",
+      "onSuccess": "禁言/移出返回服务端处置结果后更新原列表",
+      "onCancel": "关闭操作层回同一直播，不停止会话",
+      "onFailure": "失败保留对象与操作，原处重试；无权限显示不可用"
+    },
+    "paper-collection-owned": {
+      "entry": "撰写→Letter paper，权益同步成功且已拥有paper-v1",
+      "preconditions": "当前草稿归本人；服务端有效主题权益",
+      "onSuccess": "Use paper回原收件人与草稿；不扣钻",
+      "onCancel": "返回不改原主题/正文/图片",
+      "onFailure": "权益加载失败保留上次已确认状态，不当作未购买再次扣费"
+    },
+    "paper-applied-moonlit": {
+      "entry": "已购纸库选Moonlit post→Use paper",
+      "preconditions": "拥有paper-v1；同一草稿仍有效",
+      "onSuccess": "草稿记录paperId=moonlit；正文/照片保持",
+      "onCancel": "返回选纸或离开编辑保留已保存草稿",
+      "onFailure": "保存失败保持旧已保存值与未保存输入，可原处重试"
+    },
+    "paper-photo-front": {
+      "entry": "明信片编辑中选择照片，读取/上传完成",
+      "preconditions": "本人草稿；媒体类型与大小符合服务校验",
+      "onSuccess": "照片cover铺满2:3卡片；点击翻转看背面正文",
+      "onCancel": "换图/移除不清空正文；移除后不显示无效翻转",
+      "onFailure": "读图/上传失败保留原照片和文字，给重试/移除入口"
+    },
+    "paper-received-moonlit": {
+      "entry": "Inbox打开已到达的Moonlit post明信片",
+      "preconditions": "当前用户为接收者或发送者；可访问媒体",
+      "onSuccess": "照片/正文两面可翻；Save与收藏同步；Reply去同一好友草稿",
+      "onCancel": "返回原列表与滚动位置，不改已发送内容",
+      "onFailure": "被撤回/删除/失去媒体访问时就地不可用；好友移除后保留只读历史"
+    },
+    "paper-received-ocean": {
+      "entry": "Inbox打开已到达的Ocean letter明信片",
+      "preconditions": "同Moonlit接收权限；正文与主题为发送时快照",
+      "onSuccess": "同一翻转组件，paperId=ocean；免费阅读不授予主题权益",
+      "onCancel": "返回原列表；收藏/取消收藏同步",
+      "onFailure": "内容不可用就地处理；回复提交前再次校验好友关系"
+    },
+    "paper-received-winter": {
+      "entry": "Inbox打开已到达的Snowy window明信片",
+      "preconditions": "同Moonlit接收权限；正文与主题为发送时快照",
+      "onSuccess": "同一翻转组件，paperId=winter；字体/正文安全区保留",
+      "onCancel": "返回原列表；不改发送快照",
+      "onFailure": "媒体/权限异常不生成替代的其他用户照片"
+    },
+    "wallet-activity": {
+      "entry": "Diamonds右上角账单图标",
+      "preconditions": "已认证，读取本人账本",
+      "onSuccess": "弹窗显示充值/消费/退款及状态、时间、钻石数量",
+      "onCancel": "关闭仍留钱包，余额和草稿不变",
+      "onFailure": "同步失败显示重试；不将未知余额设为0；空列表仅简短空态"
+    },
+    "paper-confirm": {
+      "entry": "选未拥有主题→Unlock 3 papers",
+      "preconditions": "当前草稿有效；最新报价200钻；拥有则直接Use paper",
+      "onSuccess": "服务原子扣200钻并授予paper-v1后返回已购选择；同requestId只扣一次",
+      "onCancel": "取消不扣钻且保持收件人/主题候选/草稿",
+      "onFailure": "余额不足原弹窗补充余额，成功后回原确认，不自动消费；未知结果查原操作"
+    },
+    "letters-empty": {
+      "entry": "Inbox真实无来信或新账号首次进入",
+      "preconditions": "已认证；请求成功且items为空，不能将加载失败当空态",
+      "onSuccess": "使用空信箱插画与一个有效主入口；有好友去写信，无好友去Connections",
+      "onCancel": "切换分类保留当前选择",
+      "onFailure": "加载/网络错误用原列表重试，不显示假的空信箱"
+    }
+  },
+  "errors": [
+    {
+      "code": "AUTH_EXPIRED",
+      "presentation": "返回登录，成功后恢复原目的地",
+      "retains": "同账号草稿；不向其他账号展示",
+      "retry": "认证后重新报价/校验"
+    },
+    {
+      "code": "RELATIONSHIP_REQUIRED",
+      "presentation": "资料/Connections同页建连提示",
+      "retains": "正文/媒体/主题草稿",
+      "retry": "接受后允许继续"
+    },
+    {
+      "code": "BLOCKED_OR_REMOVED",
+      "presentation": "只读历史，禁止发送",
+      "retains": "本人草稿",
+      "retry": "仅状态真实恢复后可发送"
+    },
+    {
+      "code": "INSUFFICIENT_DIAMONDS",
+      "presentation": "同一消费确认内补充余额",
+      "retains": "收件人、正文、照片、主题、原报价",
+      "retry": "充值后主动重新确认"
+    },
+    {
+      "code": "SUBMISSION_UNKNOWN",
+      "presentation": "原页同步中",
+      "retains": "原requestId及所有输入",
+      "retry": "只查询原请求"
+    },
+    {
+      "code": "MEDIA_FAILED",
+      "presentation": "原图片区域重试或移除",
+      "retains": "原文字/已保存媒体",
+      "retry": "重新上传同一文件或更换"
+    },
+    {
+      "code": "CONTENT_REJECTED",
+      "presentation": "原编辑器短原因和可编辑内容",
+      "retains": "草稿与未消费余额",
+      "retry": "修改后新版本送审"
+    },
+    {
+      "code": "RATE_LIMITED",
+      "presentation": "原页短提示及retryAt",
+      "retains": "申请介绍/草稿",
+      "retry": "到期才可再发"
+    },
+    {
+      "code": "PERSIST_FAILED",
+      "presentation": "原处错误状态",
+      "retains": "已保存旧值和未保存输入",
+      "retry": "显式重试"
+    },
+    {
+      "code": "LIVE_DISCONNECTED",
+      "presentation": "同一直播页重连",
+      "retains": "房间/标题/会话身份",
+      "retry": "服务确认后才恢复在线"
+    }
+  ],
+  "fieldMaxLengths": {
+    "name": 50,
+    "bio": 320,
+    "school": 80,
+    "study": 80,
+    "occupation": 80,
+    "languages": 100,
+    "genderText": 50,
+    "introduction": 240
+  }
+}

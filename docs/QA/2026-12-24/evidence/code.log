@@ -1,0 +1,40 @@
+23:  birthday: '',
+45:  if (!form.birthday) return null
+49:    Number(form.birthday.slice(0, 4)) -
+50:    Number(today.slice(5) < form.birthday.slice(5))
+68:    locked.value = !!me.birthday
+102:  if (form.birthday && !locked.value && !confirmed) {
+124:      locked.value = !!body.birthday
+145:      <button v-if="step >= 0" class="link" :disabled="busy" @click="save(true)">{{ $t('Skip') }}</button>
+158:      ><button class="text-button" :disabled="busy" @click="save(true)">{{ $t('Skip for now') }}</button>
+212:          if (body.birthday) {
+276:            [app, me, revision, JSON.stringify(values), mode === 'complete' ? new Date() : null]
+50:        guard let owner else { throw BridgeError.unavailable }
+77:                  await UIApplication.shared.open(url) else { throw BridgeError.unavailable }
+85:        case "apple.signIn", "store.purchase":
+87:            throw BridgeError.unavailable
+24:        network = URLSession(configuration: config, delegate: ServiceClient(), delegateQueue: nil)
+56:        #if DEBUG
+65:        #if DEBUG && targetEnvironment(simulator)
+77:        guard let data, let key = String(data: data, encoding: .utf8) else {
+78:            throw BridgeError.configuration
+84:    #if DEBUG
+92:            throw BridgeError.configuration
+113:        guard let data = json?["data"], (200...299).contains(http.statusCode) else { throw BridgeError.invalid }
+128:        guard let data = result["data"] as? [String: Any],
+181:        guard let data = result["data"] as? [String: Any] else { return result }
+237:      <a href="mailto:doemet@gmail.com" class="text-button">{{ $t('Support & appeals') }}</a>
+250:      <a href="mailto:doemet@gmail.com">{{ $t('Contact support') }}</a>
+299:      <a href="mailto:doemet@gmail.com" class="list-row panel support">
+106:        let allowed = action.targetFrame?.isMainFrame == true && WebAssets.trusted(action.request.url)
+107:        decisionHandler(allowed ? .allow : .cancel)
+126:        let allowed = frame.isMainFrame && WebAssets.trusted(frame.request.url) && bridge?.media.videoRequested == true
+127:        decisionHandler(allowed ? .grant : .deny)
+20:        return url.scheme == "doemet" && url.host == "app" && url.user == nil &&
+21:            url.password == nil && url.port == nil && url.path == "/index.html" && url.query == nil
+86:        guard url.scheme == "doemet", url.host == "app", url.user == nil, url.password == nil, url.port == nil,
+Service/src/admin.mjs:170:          "UPDATE Ticket SET status='reviewing',updatedAt=NOW(3) WHERE appId=? AND id=?",
+Service/src/admin.mjs:173:      } else if (key === 'reports' && action === 'reviewing') {
+Service/src/admin.mjs:176:          "UPDATE Ticket SET status='reviewing',updatedAt=NOW(3) WHERE appId=? AND id=? AND status='pending'",
+Service/src/community.mjs:370:        "INSERT INTO Ticket(id,appId,kind,reporterId,targetType,targetId,reason,detail,updatedAt) VALUES(?,?,'deletion',?,'user',?,'Account deletion','',NOW(3))",
+Service/src/community.mjs:381:      await db.execute("UPDATE User SET status='inactive',updatedAt=NOW(3) WHERE appId=? AND id=?", [app, me])

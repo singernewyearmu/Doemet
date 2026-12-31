@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>Doemet 实测记录</title><style>body{font:17px/1.44 -apple-system,system-ui;background:#11182a;color:#ebf5ff;width:925px;padding:26px 42px}p{color:#9edfc9;letter-spacing:.5px;font-weight:600}h2{font-size:26px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.43 Menlo,monospace;border-left:3px solid #72dbc3;padding:0 20px;color:#d2def3}b{color:#f8dc99}</style><p>DOEMET　/　2026.12.24　/　1.0 (1)</p><h2 id="t">实测日志</h2><pre></pre><b></b><script type="module">
+const views={sla:['正式库举报时长（只读查询，单位为分钟）','report-age.log'],auth:['注册、年龄和资料','extra.log',0,16],social:['举报、删除与关系','extra.log',16,34],money:['消费、解黑、注销和计时','extra.log',32,68],build:['构建与材料清点','build.log'],text:['发布包文案检索','text-scan.log'],api:['接口自动化','Service.log'],catalog:['生产商品目录与账号状态','catalog.log'],app:['客户端与服务端代码定位','code.log'],test:['测试执行日志','ui.log']};
+const [name,file,from,to]=views[location.search.slice(1)]||views.build
+const log=async f=>(await (await fetch(f)).text()).trim()
+let records=(await log(file)).split('\n').slice(from,to)
+if(file==='catalog.log'){const flags=JSON.parse(records[0]),p=JSON.parse(records[1]);records=['健康检查    '+await log('health.log'),'正式账号    '+JSON.stringify(flags.profile[0]),'功能配置    '+flags.flags.map(f=>f.key+'='+f.config.value).join('  '),'','USD        钻石       Apple Product ID      active',...p.products.map(x=>x.price.padEnd(11)+Number(x.grant_amount).toString().padEnd(11)+x.product_id.padEnd(22)+x.active),'','七档比对    '+p.exact,...records.slice(2)]}
+if(file==='Service.log')records.push(await log('production-tests.log'),await log('bridge.log'),await log('retest.log'))
+document.querySelector('h2').textContent=name+'　/　'+file
+document.querySelector('pre').textContent=records.join('\n')
+document.querySelector('b').textContent='日志摘录　·　非设备画面'
+</script></html>

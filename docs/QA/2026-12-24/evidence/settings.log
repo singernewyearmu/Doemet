@@ -1,0 +1,6 @@
+Test Case '-[DoemetUITests.EntryTests testQALiveList]' started.
+DoemetUITests/EntryTests.swift:407: error: -[DoemetUITests.EntryTests testQALiveList] : XCTAssertTrue failed
+Test Case '-[DoemetUITests.EntryTests testQALiveList]' failed (30.400 seconds).
+Test Case '-[DoemetUITests.EntryTests testQASettings]' started.
+Test Case '-[DoemetUITests.EntryTests testQASettings]' passed (43.456 seconds).
+** TEST FAILED **

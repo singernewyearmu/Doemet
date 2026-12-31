@@ -1,0 +1,5 @@
+Official Apple button image service; downloaded 2026-12-02. Original artwork preserved without redrawing, cropping, or recoloring.
+https://appleid.cdn-apple.com/appleid/button?color=white&border=false&type=continue&width=327&height=56&scale=2&locale=en_US
+https://appleid.cdn-apple.com/appleid/button?color=white&border=false&type=continue&width=327&height=56&scale=2&locale=ar_SA
+Guidance: https://developer.apple.com/design/human-interface-guidelines/sign-in-with-apple
+Native implementation must use ASAuthorizationAppleIDButton and actual authentication. These local buttons preserve the existing unavailable response.

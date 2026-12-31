@@ -1,0 +1,457 @@
+/* 入场增加一段五载体飞行。后续翻看只播放一次开信。 */
+.moment-stage.arrival {
+  --gather: 1.15s;
+  --open: 0.96s;
+}
+.moment-stage.next {
+  --gather: 0s;
+  --open: 0.78s;
+}
+.moment-stage:is(.arrival, .next) > * {
+  pointer-events: none;
+}
+.moment-stage.arrival .skip-delivery {
+  z-index: 6;
+  pointer-events: auto;
+  border-radius: inherit;
+}
+.delivery-sky {
+  border-radius: inherit;
+  background:
+    radial-gradient(circle at 50% 50%, #ffce8d51, #ff80db24 28%, transparent 61%),
+    radial-gradient(ellipse at 49% 42%, #65416f 0%, #392453 53%, #221830 98%);
+  animation: sky-clear var(--open) ease var(--gather) both;
+}
+.delivery-sky::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 14% 9%, #fff 1px, transparent 1.6px),
+    radial-gradient(circle at 40% 15%, #f8bdff 1.5px, transparent 2px),
+    radial-gradient(circle at 91% 39%, #ffdf97 1.6px, transparent 2px),
+    radial-gradient(circle at 25% 53%, #fff5d0 1.1px, transparent 1.9px),
+    radial-gradient(circle at 71% 86%, #8efff7 1.1px, transparent 2px);
+  background-size: 55% 47%;
+  opacity: 0.8;
+}
+@keyframes sky-clear {
+  0%,
+  66% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.couriers {
+  z-index: 4;
+  display: grid;
+  grid-template: 100% / 100%;
+  place-items: center;
+}
+.couriers > * {
+  grid-area: 1/1;
+}
+.flight-lines {
+  width: 100%;
+  height: 100%;
+  animation: flight-traces 1.23s ease-out both;
+}
+@keyframes flight-traces {
+  0%,
+  10% {
+    opacity: 0;
+    stroke-dashoffset: 48;
+  }
+  48%,
+  68% {
+    opacity: 0.65;
+  }
+  100% {
+    opacity: 0;
+    stroke-dashoffset: -12;
+  }
+}
+.courier {
+  width: min(27cqw, 24cqh);
+  filter: drop-shadow(0 6px 6px #1e092c40);
+  animation-fill-mode: both;
+  animation-timing-function: ease-in-out;
+}
+/* 信鸽先掠过左侧再上扬，蝙蝠从右上快速俯冲。 */
+.flight-pigeon {
+  animation-name: pigeon-swoop;
+  animation-duration: 0.98s;
+  animation-delay: 0.12s;
+}
+@keyframes pigeon-swoop {
+  0% {
+    transform: translate(-72cqw, -4cqh) rotate(-32deg) scale(0.62);
+  }
+  43% {
+    transform: translate(-28cqw, -27cqh) rotate(-13deg) scale(1.06);
+  }
+  70% {
+    transform: translate(-21cqw, -25cqh) rotate(9deg);
+  }
+  92% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(0, 0) rotate(23deg) scale(0.18);
+    opacity: 0;
+  }
+}
+.flight-bat {
+  animation-name: bat-dive;
+  animation-duration: 0.86s;
+  animation-delay: 0.31s;
+}
+@keyframes bat-dive {
+  0% {
+    transform: translate(41cqw, -71cqh) rotate(24deg) scale(0.45);
+  }
+  31% {
+    transform: translate(30cqw, -19cqh) rotate(-19deg) scale(1.08);
+  }
+  52% {
+    transform: translate(23cqw, -26cqh) rotate(9deg);
+  }
+  66% {
+    transform: translate(22cqw, -24cqh) rotate(-6deg);
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(0, 0) rotate(-21deg) scale(0.22);
+    opacity: 0;
+  }
+}
+/* 轻语随风回旋，漂流瓶沿水波起伏并轻轻倾侧。 */
+.flight-whisper {
+  animation-name: whisper-drift;
+  animation-duration: 1.2s;
+}
+@keyframes whisper-drift {
+  0% {
+    transform: translate(-67cqw, 44cqh) rotate(27deg) scale(0.42);
+    opacity: 0;
+  }
+  34% {
+    transform: translate(-29cqw, 20cqh) rotate(-11deg) scale(0.92);
+    opacity: 1;
+  }
+  52% {
+    transform: translate(-24cqw, 25cqh) rotate(8deg);
+  }
+  73% {
+    transform: translate(-21cqw, 18cqh) rotate(-8deg);
+  }
+  93% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(0, 0) rotate(12deg) scale(0.24);
+    opacity: 0;
+  }
+}
+.flight-bottle {
+  animation-name: bottle-bob;
+  animation-duration: 1.02s;
+  animation-delay: 0.04s;
+}
+@keyframes bottle-bob {
+  0% {
+    transform: translate(69cqw, 27cqh) rotate(43deg) scale(0.66);
+  }
+  32% {
+    transform: translate(34cqw, 29cqh) rotate(-17deg);
+  }
+  50% {
+    transform: translate(27cqw, 21cqh) rotate(18deg);
+  }
+  70% {
+    transform: translate(22cqw, 24cqh) rotate(-8deg);
+  }
+  91% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(0, 0) rotate(-30deg) scale(0.15);
+    opacity: 0;
+  }
+}
+.flight-letter {
+  width: min(38cqw, 33cqh);
+  animation-name: letter-land;
+  animation-duration: 1.32s;
+}
+@keyframes letter-land {
+  0% {
+    transform: translateY(74cqh) rotate(-18deg) scale(0.45);
+  }
+  35% {
+    transform: translateY(-2cqh) rotate(5deg) scale(1.06);
+  }
+  53% {
+    transform: rotate(-3deg);
+  }
+  75% {
+    transform: scale(0.92);
+  }
+  87% {
+    transform: scale(1.14);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.52);
+    opacity: 0;
+  }
+}
+
+.delivery-envelope {
+  position: relative;
+  place-self: center;
+  width: min(63cqw, 61cqh);
+  aspect-ratio: 240/156;
+  animation: mail-unfold var(--open) linear var(--gather) both;
+}
+.envelope-back {
+  z-index: 1;
+}
+.envelope-front {
+  z-index: 3;
+}
+.inside-paper,
+.inner-fold,
+.pocket,
+.envelope-lid {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.inside-paper {
+  inset: 2%;
+  width: auto;
+  height: auto;
+  background: linear-gradient(#e59446, #ffbe70);
+  border-radius: 7%;
+}
+.inner-fold {
+  clip-path: polygon(1% 4%, 99% 4%, 50% 65%);
+  background: linear-gradient(#ffdfa0, #ffeac4 44%, #fffaf0 44%);
+  transform-origin: 50% 5%;
+  animation: inside-lid var(--open) linear var(--gather) both;
+}
+.envelope-lid {
+  transform-origin: 50% 5%;
+  animation: outside-lid var(--open) linear var(--gather) both;
+}
+.heart-seal {
+  position: absolute;
+  width: 25%;
+  left: 37.5%;
+  top: 37%;
+  filter: drop-shadow(0 3px 1px #9e341628);
+  animation: heart-lift var(--open) ease-in-out var(--gather) both;
+}
+@keyframes mail-unfold {
+  0% {
+    transform: translateY(24%) rotate(-9deg) scale(0.56);
+    opacity: 0;
+  }
+  11% {
+    transform: translateY(5%) rotate(2deg) scale(1.05);
+    opacity: 1;
+  }
+  22% {
+    transform: translateY(8%);
+  }
+  46% {
+    transform: translateY(11%) scale(1.03);
+  }
+  62% {
+    transform: translateY(30%) rotate(1deg);
+    opacity: 1;
+  }
+  81% {
+    transform: translateY(106%) rotate(6deg) scale(0.86);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(122%) scale(0.76);
+    opacity: 0;
+  }
+}
+@keyframes heart-lift {
+  0%,
+  16% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  26% {
+    transform: translateY(-12%) scale(1.18);
+  }
+  40%,
+  100% {
+    transform: translateY(-106%) scale(0.35);
+    opacity: 0;
+  }
+}
+@keyframes outside-lid {
+  0%,
+  23% {
+    transform: perspective(500px) rotateX(0deg);
+  }
+  36% {
+    transform: perspective(500px) rotateX(90deg);
+    opacity: 1;
+  }
+  37%,
+  100% {
+    transform: rotateX(90deg);
+    opacity: 0;
+  }
+}
+@keyframes inside-lid {
+  0%,
+  36% {
+    transform: perspective(500px) rotateX(90deg);
+  }
+  53% {
+    transform: perspective(500px) rotateX(186deg);
+  }
+  65%,
+  100% {
+    transform: perspective(500px) rotateX(174deg);
+  }
+}
+.moment-stage:is(.arrival, .next) > .moment:not(.previous-moment) {
+  z-index: 2;
+  animation: moment-unfold var(--open) linear var(--gather) both;
+}
+@keyframes moment-unfold {
+  0%,
+  37% {
+    transform: translateY(7%) scale(0.35);
+    opacity: 0;
+    clip-path: inset(0 0 45%);
+  }
+  47% {
+    transform: translateY(4%) scale(0.4);
+    opacity: 1;
+    clip-path: inset(0 0 43%);
+  }
+  64% {
+    transform: translateY(-13%) rotate(-3deg) scale(0.53);
+    clip-path: inset(0 0 10%);
+  }
+  74% {
+    transform: translateY(-12%) rotate(-2deg) scale(0.72);
+    clip-path: inset(0);
+  }
+  90% {
+    transform: translateY(0.5%) scale(0.985);
+  }
+  100% {
+    transform: none;
+    opacity: 1;
+    clip-path: inset(0);
+  }
+}
+.moment-stage:is(.arrival, .next) > .moment:not(.previous-moment) .moment-content {
+  animation: moment-caption var(--open) ease-out var(--gather) both;
+}
+@keyframes moment-caption {
+  0%,
+  70% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.moment-stage.next > .previous-moment {
+  z-index: 1;
+  animation: put-away 0.21s ease-out both;
+}
+@keyframes put-away {
+  to {
+    opacity: 0;
+    transform: translateY(10%) rotate(4deg) scale(0.76);
+  }
+}
+.moment-actions.first-delivery {
+  animation: first-actions 0.32s ease-out 1.79s both;
+}
+@keyframes first-actions {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.moment-actions:is(.first-delivery, .next-delivery) button {
+  opacity: 1;
+}
+.next-delivery .next-post img {
+  animation: next-stamp 0.48s ease-out;
+}
+@keyframes next-stamp {
+  30% {
+    transform: translateY(-15%) rotate(-14deg) scale(1.16);
+  }
+  70% {
+    transform: rotate(9deg);
+  }
+}
+.delivery-sparks {
+  z-index: 5;
+  display: grid;
+  grid-template: 100% / 100%;
+  place-items: center;
+}
+.delivery-sparks i {
+  grid-area: 1/1;
+  width: 5cqw;
+  aspect-ratio: 1;
+  background: #ffe498;
+  clip-path: polygon(50% 0, 61% 35%, 100% 50%, 61% 63%, 50% 100%, 39% 63%, 0 50%, 39% 35%);
+  transform: rotate(var(--angle));
+  animation: mail-spark var(--open) ease-out var(--gather) both;
+}
+.delivery-sparks i:nth-child(even) {
+  background: #ffe3fb;
+  width: 3.6cqw;
+}
+@keyframes mail-spark {
+  0%,
+  30% {
+    transform: rotate(var(--angle)) translateY(-6cqw) scale(0);
+    opacity: 0;
+  }
+  55% {
+    transform: rotate(var(--angle)) translateY(-30cqw) scale(1.2);
+    opacity: 1;
+  }
+  89%,
+  100% {
+    transform: rotate(var(--angle)) translateY(-50cqw) scale(0.25);
+    opacity: 0;
+  }
+}
+
+/* 旧卡片仍正常退场，只暂停新信封和照片的时间轴。 */
+.moment-stage.wait-photo
+  :is(.delivery-envelope, .inner-fold, .envelope-lid, .heart-seal, .delivery-sparks i, .delivery-sky),
+.moment-stage.wait-photo > .moment:not(.previous-moment),
+.moment-stage.wait-photo > .moment:not(.previous-moment) .moment-content,
+.wait-photo + .first-delivery {
+  animation-play-state: paused;
+}

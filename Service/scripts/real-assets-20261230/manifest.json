@@ -1,0 +1,411 @@
+{
+  "batch": "real-assets-20261230",
+  "note": "Qian confirmed usable 2026-12-30. Live finalized live-03/live-06/live-09, no pending item.",
+  "avatars": {
+    "Samira": {
+      "file": "avatar-01.webp",
+      "sha256": "a4c11d813fe2d112ff9eadbb32ab441ffd7e93a3632e3c8019a061e19f9c0aea",
+      "size_bytes": 13214,
+      "width": 400,
+      "height": 400,
+      "fit_for": "Samira型（阿拉伯语女主笔友）",
+      "description": "米色hijab女性户外微笑，头肩居中",
+      "source_url": "https://www.pexels.com/photo/8350508/",
+      "license": "Pexels License 可商用"
+    },
+    "Luna": {
+      "file": "avatar-02.webp",
+      "sha256": "54bfcdb683ca8c3c7492594f7e4c0ede85c0707739c02b471e7aaf1e0036aaee",
+      "size_bytes": 19044,
+      "width": 400,
+      "height": 400,
+      "fit_for": "阿拉伯地区多元女笔友",
+      "description": "紫色hijab黑人女性影棚微笑特写",
+      "source_url": "https://www.pexels.com/photo/34670837/",
+      "license": "Pexels License 可商用"
+    },
+    "June": {
+      "file": "avatar-03.webp",
+      "sha256": "01a6de0eeefa070d1c3301f007103f39ee95192d6546647b2d46f666a4aa70f7",
+      "size_bytes": 16624,
+      "width": 400,
+      "height": 400,
+      "fit_for": "国际女笔友（东亚）",
+      "description": "东亚女性长发户外阳光微笑，头肩居中（日韩感）",
+      "source_url": "https://www.pexels.com/photo/1645500/",
+      "license": "Pexels License 可商用"
+    },
+    "River": {
+      "file": "avatar-04.webp",
+      "sha256": "f02f3c0804b2634167332dd3992bd55c66c6aeebbe3d24f3e832ba9747ac1dc7",
+      "size_bytes": 13844,
+      "width": 400,
+      "height": 400,
+      "fit_for": "国际女笔友（非洲）",
+      "description": "非洲女性自然卷发芥末黄西装影棚微笑，头肩居中",
+      "source_url": "https://www.pexels.com/photo/8498327/",
+      "license": "Pexels License 可商用"
+    },
+    "Sofia": {
+      "file": "avatar-05.webp",
+      "sha256": "846baa2104e5d46e04e4e6457ebe7e78be1a481785d3f642b88019e79db16bad",
+      "size_bytes": 22380,
+      "width": 400,
+      "height": 400,
+      "fit_for": "国际女笔友（拉美）",
+      "description": "拉美感女性深色卷发黄色上衣灿笑，头肩居中",
+      "source_url": "https://www.pexels.com/photo/4445631/",
+      "license": "Pexels License 可商用"
+    },
+    "Cleo": {
+      "file": "avatar-06.webp",
+      "sha256": "a04ad4931265433043c5071b9f522044361afa0743ab0b7677a11c40e94442e5",
+      "size_bytes": 16160,
+      "width": 400,
+      "height": 400,
+      "fit_for": "国际女笔友（欧洲·红发）",
+      "description": "欧洲红发女性户外托腮微笑，头肩居中",
+      "source_url": "https://www.pexels.com/photo/4877872/",
+      "license": "Pexels License 可商用"
+    },
+    "Nora Ellis": {
+      "file": "avatar-09.webp",
+      "sha256": "5a0e03c8103bba21c168fc6de188200aedc183346feca805105f305c97f90b71",
+      "size_bytes": 12376,
+      "width": 400,
+      "height": 400,
+      "fit_for": "国际女笔友（欧洲）",
+      "description": "长棕发欧洲女性户外微笑",
+      "source_url": "https://www.pexels.com/photo/948875/",
+      "license": "Pexels License 可商用"
+    },
+    "Mia": {
+      "file": "avatar-10.webp",
+      "sha256": "c13b45de7cfd5febfd7321a7cf60ce723b5473fc1bdd0b191b6c7dbc30214d5e",
+      "size_bytes": 17776,
+      "width": 400,
+      "height": 400,
+      "fit_for": "国际女笔友（地中海/拉美感）",
+      "description": "长黑发女性连帽衫户外微笑",
+      "source_url": "https://www.pexels.com/photo/12626892/",
+      "license": "Pexels License 可商用"
+    },
+    "Theo": {
+      "file": "avatar-13.webp",
+      "sha256": "9e60c7b74b5c8b820f747fa20c150e864befe17db2557dd9c43c30bedfc89986",
+      "size_bytes": 18770,
+      "width": 400,
+      "height": 400,
+      "fit_for": "Theo型（阿拉伯语男笔友）",
+      "description": "蓄须地中海面孔男性户外肖像",
+      "source_url": "https://www.pexels.com/photo/8350401/",
+      "license": "Pexels License 可商用"
+    },
+    "Elliot": {
+      "file": "avatar-14.webp",
+      "sha256": "bb0188ccb749eec5e69ff0fb8efe152bcd3ab872dc1fc78067eae02f69f777cf",
+      "size_bytes": 13878,
+      "width": 400,
+      "height": 400,
+      "fit_for": "国际男笔友（东亚）",
+      "description": "东亚男性白T恤微笑肖像，头肩居中",
+      "source_url": "https://www.pexels.com/photo/5384445/",
+      "license": "Pexels License 可商用"
+    },
+    "Moss": {
+      "file": "avatar-15.webp",
+      "sha256": "0229b0500a9ba460ee8f6f2c007976b4d6169ec73acb11e46317e0704cc5d2c2",
+      "size_bytes": 10196,
+      "width": 400,
+      "height": 400,
+      "fit_for": "国际男笔友（非洲）",
+      "description": "非洲男性条纹衬衫红墙前微笑，头肩居中",
+      "source_url": "https://www.pexels.com/photo/5945334/",
+      "license": "Pexels License 可商用"
+    },
+    "Liam Carter": {
+      "file": "avatar-16.webp",
+      "sha256": "c9f62e5f79a89c01f7fc4de1210b77ebedb9e3e0e8d5465f374174448593540e",
+      "size_bytes": 18914,
+      "width": 400,
+      "height": 400,
+      "fit_for": "地中海/国际男笔友",
+      "description": "深发蓄须男性影棚肖像",
+      "source_url": "https://www.pexels.com/photo/2379005/",
+      "license": "Pexels License 可商用"
+    }
+  },
+  "moments": [
+    {
+      "author": "Luna",
+      "photo_key": "portrait-luna-winter",
+      "file": "moment-01.webp",
+      "sha256": "4c2339f59e8e0d2b0d6e61b9299cd8e0da3600d7b3db7da981cab9a5bec43e00",
+      "size_bytes": 32170,
+      "width": 600,
+      "height": 900,
+      "fit_for": "动态·咖啡馆读书/窗边阳光",
+      "description": "戴浅粉头巾的成年女性坐在咖啡馆窗边木桌旁低头读书，桌上有笔记本与咖啡，阳光洒入",
+      "source_url": "https://www.pexels.com/photo/7582590/",
+      "license": "Pexels License (free to use, commercial use allowed, no attribution required)"
+    },
+    {
+      "author": "River",
+      "photo_key": "scene-moss-sledding",
+      "file": "moment-07.webp",
+      "sha256": "2a984f0876c7ef4f27b823a1f6c30a352d5a154127e73d34d07f2c84307d8fc0",
+      "size_bytes": 60640,
+      "width": 1080,
+      "height": 720,
+      "fit_for": "动态·非洲女性城市漫步/日常",
+      "description": "非洲感成年女性卷发穿灰色长大衣手持咖啡杯走过城市斑马线，肩背黑色托特包，日常通勤感",
+      "source_url": "https://www.pexels.com/photo/5358096/",
+      "license": "Pexels License (free to use, commercial use allowed, no attribution required)"
+    },
+    {
+      "author": "Elliot",
+      "photo_key": "portrait-elliot-snow-forest",
+      "file": "moment-09.webp",
+      "sha256": "697b0506a7c172a1cf44d219353d971974f2977a21d8c11149558708f2046fa7",
+      "size_bytes": 41792,
+      "width": 720,
+      "height": 1080,
+      "fit_for": "动态·东亚男性写手账/咖啡馆创作",
+      "description": "东亚感成年男性戴眼镜穿白T恤坐在木桌旁低头在手账本上书写，旁有咖啡杯与笔记本电脑",
+      "source_url": "https://www.pexels.com/photo/8518622/",
+      "license": "Pexels License (free to use, commercial use allowed, no attribution required)"
+    },
+    {
+      "author": "June",
+      "photo_key": "portrait-june-sunshine",
+      "file": "moment-02.webp",
+      "sha256": "bd043f5c406038a33f7f85edc36b7a8fda5210e9880fccaaf231c109980f7a97",
+      "size_bytes": 52972,
+      "width": 1080,
+      "height": 608,
+      "fit_for": "动态·咖啡馆读书/东亚日常",
+      "description": "东亚感成年女性穿浅灰毛衣坐在咖啡馆木桌旁低头读书，桌上有白咖啡杯与手机，暖光氛围",
+      "source_url": "https://www.pexels.com/photo/39910807/",
+      "license": "Pexels License (free to use, commercial use allowed, no attribution required)"
+    },
+    {
+      "author": "Theo",
+      "photo_key": "portrait-theo-everyday",
+      "file": "moment-06.webp",
+      "sha256": "668abf2d0dfdac89d14f41de2721c58a54dc1b030e5313d8c79aa4c194f98923",
+      "size_bytes": 71192,
+      "width": 720,
+      "height": 1080,
+      "fit_for": "动态·城市漫步/阿拉伯老城",
+      "description": "穿粉色长裙戴头巾的成年女性走在阳光下的老城石巷，背景有宣礼塔",
+      "source_url": "https://www.pexels.com/photo/17409727/",
+      "license": "Pexels License (free to use, commercial use allowed, no attribution required)"
+    },
+    {
+      "author": "Sofia",
+      "photo_key": "portrait-sofia-snow-day",
+      "file": "moment-08.webp",
+      "sha256": "185a51c24930f35b59bb5a751ff3cda05c1b0f832ff341ba85edea7a8df21015",
+      "size_bytes": 88372,
+      "width": 1080,
+      "height": 720,
+      "fit_for": "动态·南亚女性素描绘画/户外创作",
+      "description": "南亚感成年女性戴眼镜坐在公园树荫石桌旁用画笔在纸上绘画，桌上有水彩与画具",
+      "source_url": "https://www.pexels.com/photo/4589804/",
+      "license": "Pexels License (free to use, commercial use allowed, no attribution required)"
+    },
+    {
+      "author": "Cleo",
+      "photo_key": "portrait-cleo-city-walk",
+      "file": "moment-05.webp",
+      "sha256": "601991f129515abe9921da62d8a5c296f984906ceeaad8df64fe21e6eedd21ac",
+      "size_bytes": 108842,
+      "width": 1080,
+      "height": 720,
+      "fit_for": "动态·拉美老城街道漫步",
+      "description": "拉美感成年女性穿酒红长裙背对镜头走在石板老城街道上，两侧彩色殖民建筑与远处教堂钟楼",
+      "source_url": "https://www.pexels.com/photo/6610546/",
+      "license": "Pexels License (free to use, commercial use allowed, no attribution required)"
+    },
+    {
+      "author": "Mia",
+      "photo_key": "portrait-mia-vintage",
+      "file": "moment-03.webp",
+      "sha256": "8994379ee79da3507829826ef190f95dfa7567bc2aa0400a338da0cc1507b7d9",
+      "size_bytes": 102496,
+      "width": 1080,
+      "height": 864,
+      "fit_for": "动态·陶艺手工/欧洲慢生活创作",
+      "description": "欧洲感成年女性在陶艺工作室俯身用双手修整拉坯机上的陶杯，砖墙与工具架背景，神情专注",
+      "source_url": "https://www.pexels.com/photo/9736292/",
+      "license": "Pexels License (free to use, commercial use allowed, no attribution required)"
+    },
+    {
+      "author": "River",
+      "photo_key": "portrait-river-winter",
+      "file": "moment-04.webp",
+      "sha256": "1c09915f66622bc204e6f321f6b9a449265420b47ee797d413c7b022ee4ae6fa",
+      "size_bytes": 38934,
+      "width": 600,
+      "height": 900,
+      "fit_for": "动态·写手账/写信日常",
+      "description": "戴浅色头巾的成年女性在木桌旁专注书写打开的手账，旁有外带咖啡杯",
+      "source_url": "https://www.pexels.com/photo/8640111/",
+      "license": "Pexels License (free to use, commercial use allowed, no attribution required)"
+    }
+  ],
+  "live_covers": {
+    "Sofia": {
+      "file": "live-03.webp",
+      "sha256": "8553d54c2b17398dafc57dc37e9e02891505cde806b6f375654a867210b25509",
+      "size_bytes": 108384,
+      "width": 800,
+      "height": 1100,
+      "fit_for": "reading chapter",
+      "description": "女性坐在高大书架前低头读书，书房氛围安静",
+      "source_url": "",
+      "license": "Pexels License (free to use)"
+    },
+    "Theo": {
+      "file": "live-06.webp",
+      "sha256": "53f129469ff43215d3737073c0f66451d4e7481ecdad9c48a5f22eb5da517ca2",
+      "size_bytes": 61632,
+      "width": 800,
+      "height": 1100,
+      "fit_for": "coffee break",
+      "description": "女性在咖啡馆窗边双手捧杯喝咖啡，表情放松",
+      "source_url": "https://www.pexels.com/zh-cn/photo/6184653/",
+      "license": "Pexels License (free to use)"
+    },
+    "River": {
+      "file": "live-09.webp",
+      "sha256": "fc7187db65b261e713e9fcf31809b28991cbd07d3ee4021fb579a7c35ab13e37",
+      "size_bytes": 64352,
+      "width": 800,
+      "height": 1100,
+      "fit_for": "sunshine",
+      "description": "男性抱电吉他弹奏特写，音乐直播感",
+      "source_url": "https://chordly.com/blog/cliffs-of-dover-hybrid-picking",
+      "license": "Pexels License (free to use)"
+    }
+  },
+  "letters": [
+    {
+      "showcase_index": 0,
+      "carrier": "letter",
+      "direction": "Liam Carter->owner",
+      "file": "letter-01.webp",
+      "sha256": "a4fb71d7ee02a52c9f721f0210baf976af5b75674db789a55be2fca67282f989",
+      "size_bytes": 21368,
+      "width": 720,
+      "height": 1080,
+      "fit_for": "Letter",
+      "description": "双手握钢笔在白纸上写信开头，白色长袖得体",
+      "source_url": "https://www.pexels.com/photo/6918482/",
+      "license": "Pexels License"
+    },
+    {
+      "showcase_index": 1,
+      "carrier": "bat",
+      "direction": "Samira->owner",
+      "file": "letter-08.webp",
+      "sha256": "9d701ca234106a1a98ccf09b9519072564bf602d310547fced3377c06dc9d79a",
+      "size_bytes": 18276,
+      "width": 721,
+      "height": 1080,
+      "fit_for": "Bat",
+      "description": "成年男性在夜晚台灯下伏案写信",
+      "source_url": "https://www.pexels.com/photo/7063748/",
+      "license": "Pexels License"
+    },
+    {
+      "showcase_index": 2,
+      "carrier": "whisper",
+      "direction": "Liam Carter->owner",
+      "file": "letter-03.webp",
+      "sha256": "0aa3cb8585fd2fbf42feb7fc8a0e87e193149066cc9d6d006ddad3a5b6215067",
+      "size_bytes": 26542,
+      "width": 720,
+      "height": 1080,
+      "fit_for": "Whisper",
+      "description": "年长女性从信封中取出手写信细读，另一人陪伴，亲密温情",
+      "source_url": "https://www.pexels.com/photo/6918477/",
+      "license": "Pexels License"
+    },
+    {
+      "showcase_index": 3,
+      "carrier": "whisper",
+      "direction": "Samira->owner",
+      "file": "letter-09.webp",
+      "sha256": "8ec41a0c0423780e55757b8f147e9d0c4f671394e6d2dcd88fccf62991ffe7da",
+      "size_bytes": 13382,
+      "width": 720,
+      "height": 1080,
+      "fit_for": "Whisper",
+      "description": "烛光下双手在笔记本上书写，夜色亲密安静",
+      "source_url": "https://www.pexels.com/photo/6037572/",
+      "license": "Pexels License"
+    },
+    {
+      "showcase_index": 4,
+      "carrier": "letter",
+      "direction": "owner->Liam Carter",
+      "file": "letter-05.webp",
+      "sha256": "45655d08b2aeecb4a33a3aba0477c75072d3a96f43f76519193c607991c05096",
+      "size_bytes": 55662,
+      "width": 1080,
+      "height": 720,
+      "fit_for": "Letter",
+      "description": "双手在深色木桌上书写明信片",
+      "source_url": "https://www.pexels.com/photo/15650554/",
+      "license": "Pexels License"
+    },
+    {
+      "showcase_index": 5,
+      "carrier": "whisper",
+      "direction": "owner->Samira",
+      "file": "letter-02.webp",
+      "sha256": "495272cb9b50b0816e15e6e8ab0e953bd3e4b636e1129268080d2cd9b7871006",
+      "size_bytes": 36356,
+      "width": 721,
+      "height": 1080,
+      "fit_for": "Letter",
+      "description": "戴头巾的成年女性在窗边桌前安静写信，得体适配阿拉伯地区",
+      "source_url": "https://www.pexels.com/photo/9218644/",
+      "license": "Pexels License"
+    }
+  ],
+  "spares_not_in_db": {
+    "avatars": [
+      "avatar-07.webp",
+      "avatar-08.webp",
+      "avatar-11.webp",
+      "avatar-12.webp",
+      "avatar-17.webp",
+      "avatar-18.webp"
+    ],
+    "moments": [
+      "moment-10.webp",
+      "moment-11.webp",
+      "moment-12.webp",
+      "moment-13.webp",
+      "moment-14.webp"
+    ],
+    "live": [
+      "live-01.webp",
+      "live-02.webp",
+      "live-04.webp",
+      "live-05.webp",
+      "live-07.webp",
+      "live-08.webp",
+      "live-10.webp",
+      "live-11.webp",
+      "live-12.webp"
+    ],
+    "letters": [
+      "letter-04.webp",
+      "letter-06.webp",
+      "letter-07.webp"
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Doemet · 管理后台</title>
+  <link rel="stylesheet" href="/admin/style.css">
+</head>
+<body>
+<% if (!session) { %>
+  <main class="login">
+    <section>
+      <div class="brand"><i></i>Doemet</div>
+      <h1>登录管理后台</h1>
+      <p><%= environment %> · 平台管理员</p>
+      <form action="/admin/login" method="post">
+        <input type="hidden" name="csrf" value="<%= csrf %>">
+        <label>管理员邮箱<input required type="email" autocomplete="username" name="email" placeholder="name@example.com"></label>
+        <label>密码<input required type="password" autocomplete="current-password" name="password" placeholder="请输入管理员密码"></label>
+        <% if (error) { %><p role="alert"><%= error %></p><% } %>
+        <button>登录</button>
+      </form>
+    </section>
+  </main>
+<% } else { %>
+  <% function fields() { %>
+    <input type="hidden" name="csrf" value="<%= csrf %>">
+    <input type="hidden" name="appId" value="<%= session.appId %>">
+    <input type="hidden" name="version" value="<%= session.version %>">
+    <input type="hidden" name="revision" value="<%= session.revision %>">
+  <% } %>
+  <header><div class="wrap row">
+    <div class="brand"><i></i>Doemet</div>
+    <form method="post" action="/admin/logout" class="row">
+      <span><%= session.email %></span><% fields() %><button class="secondary">退出</button>
+    </form>
+  </div></header>
+  <main class="wrap">
+    <div class="row"><h1>运营概览</h1><span class="tag"><%= environment %> · ID <%= session.publicId %></span></div>
+    <nav><a href="#bottles">漂流瓶审核</a><a href="#reports">用户举报</a><a href="#users">用户与余额</a><a href="#settings">应用配置</a><a href="#audit">操作记录</a></nav>
+    <div class="stats">
+      <% for (const [name,value] of Object.entries({'用户总数':stats.users,'私聊会话':stats.chats,'投递途中':stats.travelling,'已送达':stats.arrived,'待审核':stats.pending,'已公开':stats.published})) { %>
+        <div><span><%= name %></span><strong><%= value %></strong></div>
+      <% } %>
+    </div>
+    <section id="bottles">
+      <h2>漂流瓶审核 <small>按提交时间，最多显示 50 条</small></h2>
+      <% if (!bottles.length) { %><p>暂无待审核的漂流瓶。</p><% } %>
+      <% for (const item of bottles) { %>
+        <article>
+          <b dir="auto"><%= item.topic %></b> · <span dir="auto"><%= item.displayName %></span>
+          <p dir="auto" class="body"><%= item.body %></p>
+          <% if (item.media) { %><img src="/admin/files/<%= session.appId %>/<%= item.media %>" alt="待审核照片"><% } %>
+          <form method="post" action="/admin/manage/bottles">
+            <% fields() %><input type="hidden" name="id" value="<%= item.id %>">
+            <button name="action" value="published">通过并公开</button>
+            <button name="action" value="rejected" class="secondary">驳回</button>
+          </form>
+        </article>
+      <% } %>
+    </section>
+    <section id="reports">
+      <h2>待受理举报与注销申请</h2>
+      <% if (!tickets.length) { %><p>暂无待受理的举报。</p><% } %>
+      <% for (const t of tickets) { %>
+        <article><b><%= t.targetType %> · <%= t.reason %></b><p><%= t.targetId %></p><p dir="auto"><%= t.detail %></p>
+          <form method="post" action="/admin/manage/reports">
+            <% fields() %><input type="hidden" name="id" value="<%= t.id %>">
+            <button name="action" value="reviewing">标记为处理中</button>
+            <% if(t.targetType==='live'){ %><button name="action" value="stop">紧急停播</button><% } %>
+            <% if(t.targetType==='plaza'){ %><button name="action" value="hide">隐藏消息</button><% } %>
+          </form>
+        </article>
+      <% } %>
+    </section>
+    <section id="users">
+      <h2>用户与余额 <small>最新 20 位</small></h2>
+      <table><thead><tr><th>昵称</th><th>来源</th><th>状态</th><th>钻石</th></tr></thead>
+        <tbody><% for (const user of users) { %>
+          <tr><td dir="auto"><%= user.displayName %></td><td><%= user.imported==='true'?'导入':'注册' %></td>
+            <td><%= user.status==='active'?'正常':user.status %></td><td><%= Number(user.balance) %></td></tr>
+        <% } %></tbody>
+      </table>
+    </section>
+    <section id="settings"><h2>应用配置 <small>版本 <%= session.revision %></small></h2>
+      <form class="row" method="post" action="/admin/manage/settings">
+        <% fields() %>
+        <div>用户发布动态<p>更改后将在下次读取配置时生效。</p></div>
+        <button name="action" value="<%= rules.feeds==='on'?'off':'on' %>"><%= rules.feeds==='on'?'关闭发布':'开启发布' %></button>
+      </form>
+    </section>
+    <section id="audit"><h2>操作记录 <small>最近 10 次</small></h2>
+      <% if (!audit.length) { %><p>还没有后台操作记录。</p><% } %>
+      <% for (const log of audit) { %>
+        <article><b><%= log.action %></b> · <%= log.createdAt.toLocaleString('zh-CN') %> · <%= log.detail?.id %></article>
+      <% } %>
+    </section>
+  </main>
+<% } %>
+</body>
+</html>

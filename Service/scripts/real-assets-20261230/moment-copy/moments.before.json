@@ -1,0 +1,162 @@
+[
+  {
+    "bio": "Finding little joys in winter days.",
+    "occupation": "Photo editor",
+    "languages": "English, Arabic",
+    "outlook": "A familiar place can still surprise you if you slow down.",
+    "conversation": "Tell me about a photo you almost didn’t take.",
+    "name": "Luna",
+    "photo": "portrait-luna-winter",
+    "title": "A softer kind of winter.",
+    "tags": [
+      "winter",
+      "photography",
+      "nature"
+    ],
+    "interests": [
+      "winter",
+      "nature",
+      "photography"
+    ]
+  },
+  {
+    "bio": "Cold hands, warm heart.",
+    "occupation": "Outdoor guide",
+    "languages": "English, Spanish",
+    "name": "River",
+    "photo": "scene-moss-sledding",
+    "title": "The best way down.",
+    "tags": [
+      "adventure",
+      "nature",
+      "travel"
+    ],
+    "interests": [
+      "winter",
+      "adventure"
+    ]
+  },
+  {
+    "bio": "A quiet cup of coffee and a good story.",
+    "occupation": "Bookseller",
+    "languages": "English, French",
+    "outlook": "A good question can change the way you see a book.",
+    "conversation": "Which book would you lend to a friend?",
+    "name": "Elliot",
+    "photo": "portrait-elliot-snow-forest",
+    "title": "The world went quiet.",
+    "tags": [
+      "winter",
+      "photography",
+      "nature"
+    ],
+    "interests": [
+      "books",
+      "coffee",
+      "nature"
+    ]
+  },
+  {
+    "bio": "Collecting stories and sunny afternoons.",
+    "occupation": "Ceramic artist",
+    "languages": "English, Korean",
+    "outlook": "The things we make by hand are worth keeping.",
+    "conversation": "What’s playing in your studio?",
+    "name": "June",
+    "photo": "portrait-june-sunshine",
+    "title": "Small things. Big smile.",
+    "tags": [
+      "little joys",
+      "music",
+      "slow living"
+    ],
+    "interests": [
+      "travel",
+      "music",
+      "photography"
+    ]
+  },
+  {
+    "bio": "Taking the long way home.",
+    "occupation": "Barista",
+    "conversation": "What does your perfect Sunday look like?",
+    "name": "Theo",
+    "photo": "portrait-theo-everyday",
+    "title": "Sunday, unhurried.",
+    "tags": [
+      "everyday",
+      "coffee",
+      "slow living"
+    ],
+    "interests": [
+      "coffee",
+      "slow living"
+    ]
+  },
+  {
+    "bio": "Always making time for a little adventure.",
+    "occupation": "Illustrator",
+    "conversation": "Where do you go for a change of scenery?",
+    "name": "Sofia",
+    "photo": "portrait-sofia-snow-day",
+    "title": "Snow days, always.",
+    "tags": [
+      "winter",
+      "travel"
+    ],
+    "interests": [
+      "winter",
+      "travel",
+      "photography"
+    ]
+  },
+  {
+    "bio": "Finding new corners in familiar cities.",
+    "outlook": "Walkable streets make room for small surprises.",
+    "name": "Cleo",
+    "photo": "portrait-cleo-city-walk",
+    "title": "A pause in the city.",
+    "tags": [
+      "city walks",
+      "travel",
+      "photography"
+    ],
+    "interests": [
+      "travel",
+      "art"
+    ]
+  },
+  {
+    "bio": "Collecting pieces with a past.",
+    "occupation": "Costume maker",
+    "conversation": "What’s the oldest thing you still wear?",
+    "name": "Mia",
+    "photo": "portrait-mia-vintage",
+    "title": "Meet me at the old place.",
+    "tags": [
+      "vintage",
+      "art"
+    ],
+    "interests": [
+      "vintage",
+      "art"
+    ]
+  },
+  {
+    "bio": "Cold hands, warm heart.",
+    "occupation": "Outdoor guide",
+    "languages": "English, Spanish",
+    "name": "River",
+    "photo": "portrait-river-winter",
+    "title": "Cold hands, warm heart.",
+    "tags": [
+      "winter",
+      "nature",
+      "travel"
+    ],
+    "interests": [
+      "winter",
+      "adventure"
+    ]
+  }
+]

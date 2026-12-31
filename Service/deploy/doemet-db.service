@@ -1,0 +1,24 @@
+[Unit]
+Description=Doemet MySQL
+After=local-fs.target
+
+[Service]
+User=doemet-db
+Group=doemet
+RuntimeDirectory=doemet-db
+RuntimeDirectoryMode=0750
+Environment=LD_LIBRARY_PATH=/opt/doemet/runtime/mysql/usr/lib64
+ExecStart=/opt/doemet/runtime/mysql/usr/libexec/mysqld --defaults-file=/opt/doemet/mysql.cnf
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=120
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/doemet-db
+MemoryMax=768M
+CPUQuota=75%
+
+[Install]
+WantedBy=multi-user.target

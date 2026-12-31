@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon / camp">
+<path id="Vector" d="M85.3333 50.4889L109.156 35.9111C114.133 32.7111 119.111 35.5556 119.111 41.6V86.4C119.111 92.4444 114.133 95.2889 109.156 92.0889L85.3333 77.5111V50.4889Z" fill="#FFCD73"/>
+<path id="Vector_2" d="M10.6667 49.7778C10.6667 33.4222 19.2 24.8889 35.5556 24.8889H71.1111C87.4667 24.8889 96 33.4222 96 49.7778V78.2222C96 94.5778 87.4667 103.111 71.1111 103.111H35.5556C19.2 103.111 10.6667 94.5778 10.6667 78.2222V49.7778Z" fill="url(#paint0_linear_0_73)"/>
+<path id="Vector_3" d="M21.3333 49.0667C21.3333 39.8222 25.9556 34.8444 35.5556 34.8444H60.4444" stroke-width="4.26667" stroke-linecap="round" stroke="white" stroke-opacity="0.8"/>
+<path id="Vector_4" d="M37.6889 57.2444V68.9778M68.9778 57.2444V68.9778" stroke-width="9.95556" stroke-linecap="round" stroke="#07576B"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_73" x1="35.5556" y1="24.8889" x2="85.3333" y2="106.667" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFC2EB"/>
+<stop offset="1" stop-color="#EC56A4"/>
+</linearGradient>
+</defs>
+</svg>

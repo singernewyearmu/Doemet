@@ -1,0 +1,847 @@
+.screen-splash {
+  background: #181429;
+}
+.splash {
+  justify-content: space-between;
+  padding-bottom: max(49px, var(--safe-bottom));
+  color: white;
+  text-align: center;
+}
+.sky {
+  margin-top: 22px;
+  display: grid;
+  justify-items: center;
+  flex: 1 1 auto;
+  min-height: 212px;
+  container-type: size;
+}
+.constellation {
+  position: relative;
+  width: min(100cqw, 81cqh, 370px);
+  aspect-ratio: 327/404;
+  align-self: start;
+  container-type: inline-size;
+}
+.carrier,
+.twinkle,
+.orbit,
+.sticker {
+  position: absolute;
+}
+.twinkle {
+  font:
+    normal 6.42cqw/1.25 -apple-system,
+    system-ui,
+    sans-serif;
+  color: #ffe17c;
+}
+.twinkle.left {
+  left: 1.22%;
+  top: 47.52%;
+}
+.twinkle.right {
+  left: 93.67%;
+  top: 51.98%;
+  color: #a9f4ef;
+}
+.twinkle.top {
+  left: 31.8%;
+  top: 4.95%;
+  color: #a9f4ef;
+  font-size: 3.98cqw;
+}
+.twinkle.bottom {
+  left: 67.07%;
+  top: 86.63%;
+  font-size: 4.89cqw;
+}
+.orbit {
+  width: 66.67%;
+  aspect-ratio: 1;
+  border: 1px solid #f4a2d633;
+  border-radius: 100%;
+  left: 16.51%;
+  top: 21.04%;
+}
+.carrier {
+  aspect-ratio: 1;
+  filter: drop-shadow(0 6px 14px #0007);
+}
+.bottle {
+  width: 39.14%;
+  left: 30.28%;
+  top: 28.47%;
+  transform: rotate(8deg);
+}
+.pigeon {
+  width: 22.02%;
+  left: 7.95%;
+  top: 14.85%;
+  transform: rotate(-12deg);
+}
+.bat {
+  width: 20.18%;
+  left: 73.09%;
+  top: 20.3%;
+  transform: rotate(13deg);
+}
+.letter {
+  width: 21.41%;
+  left: 10.4%;
+  top: 63.86%;
+  transform: rotate(-8deg);
+}
+.whisper {
+  width: 20.8%;
+  left: 70.64%;
+  top: 66.34%;
+  transform: rotate(10deg);
+}
+.sticker {
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  font-size: 3.36cqw;
+  font-weight: 590;
+  height: 7.18%;
+  white-space: nowrap;
+}
+.hello {
+  top: 2%;
+  left: 63.06%;
+  width: 16.82%;
+  background: #48314b;
+  color: #f8d9f1;
+  transform: rotate(7deg);
+}
+.slow {
+  top: 90.84%;
+  left: 32.11%;
+  width: 26.61%;
+  background: #ffc681;
+  color: #40202d;
+  transform: rotate(-5deg);
+}
+.splash-footer {
+  padding-top: 22px;
+}
+.splash-footer h1 {
+  font-size: 32px;
+  line-height: 38px;
+  letter-spacing: -1.5px;
+  font-weight: 700;
+}
+.splash-footer h1 span,
+.login h1 span {
+  color: #f879c5;
+}
+.splash-footer p {
+  margin-top: 5px;
+  font-size: 13px;
+  line-height: 20.15px;
+  color: #afc4ca;
+}
+.splash-next {
+  margin: 24px auto 0;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #f598d2;
+  border-radius: 50%;
+  background: #563248;
+  color: #ffe1f4;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  line-height: 1;
+}
+.splash-next:active:not(:disabled) {
+  transform: scale(0.95);
+}
+.launch-screen,
+.screen-welcome,
+.screen-guidelines {
+  background: radial-gradient(ellipse 138.6% 138.6% at 100% 4%, #76336736, transparent 46%), var(--surface);
+}
+.brand {
+  flex: none;
+  align-self: auto;
+  max-width: 100%;
+}
+.welcome {
+  padding-top: 16px;
+}
+.portraits {
+  flex: 1 1 auto;
+  display: grid;
+  place-items: center;
+  container-type: size;
+  min-height: 170px;
+}
+.photos {
+  position: relative;
+  width: min(90.52cqw, 83cqh, 340px);
+  aspect-ratio: 296/304;
+}
+.photos img {
+  position: absolute;
+  object-fit: cover;
+  border: 4px solid;
+  border-radius: 24px;
+}
+.photos .summer {
+  width: 67.9%;
+  height: 88.82%;
+  top: 11.84%;
+  left: 4.05%;
+  transform: rotate(-3deg);
+  border-color: #fff2fc;
+}
+.photos .winter {
+  width: 43.92%;
+  height: 62.5%;
+  top: 1.32%;
+  left: 56.38%;
+  transform: rotate(9deg);
+  border-color: #f9b5dc;
+}
+.welcome h1 {
+  font-size: clamp(36px, 11.2cqw, 42px);
+  font-weight: 860;
+  letter-spacing: -1.5px;
+  line-height: 1.06;
+}
+.welcome p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 21px;
+  margin: 16px 0 40px;
+}
+.welcome .primary,
+.guidelines footer .primary {
+  min-height: 56px;
+  border-radius: 20px;
+}
+.guides-header {
+  margin: 16px -8px 8px;
+  min-height: 44px;
+}
+.rules {
+  display: grid;
+  gap: 16px;
+}
+.rules article {
+  background: #ffffff08;
+  border-radius: 20px;
+  padding: 16px;
+}
+.rules h2 {
+  font-size: 16px;
+  line-height: 20.8px;
+  letter-spacing: -0.6px;
+}
+.rules p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 19.5px;
+  margin-top: 6px;
+}
+.guidelines footer {
+  margin-top: auto;
+  padding-top: 25px;
+}
+.guidelines footer p {
+  margin-bottom: 20px;
+  color: #d4b7e5;
+  font-size: 12px;
+  text-align: center;
+  line-height: 15px;
+}
+.screen-login {
+  background:
+    linear-gradient(180deg, #15102780 0%, #15102708 30%, #15102736 44%, #171024e8 70%, #181429 100%),
+    url('/art/06-photos/portrait-june-sunshine.avif') center / cover no-repeat,
+    #0b151b;
+}
+.login {
+  padding-top: 18px;
+  justify-content: space-between;
+  padding-bottom: max(28px, var(--safe-bottom));
+}
+.login-body {
+  padding-top: 54px;
+}
+.login h1 {
+  font-size: clamp(31px, 9.6cqw, 36px);
+  color: white;
+  line-height: 1.08;
+  letter-spacing: -1.1px;
+}
+.login-body > p {
+  font-size: 14px;
+  color: #d4e1e3;
+  line-height: 21px;
+  margin-top: 1px;
+}
+.login-actions {
+  display: grid;
+  gap: 12px;
+  margin-top: 26px;
+}
+.login-actions > button {
+  width: 100%;
+  border-radius: 18px;
+  min-height: 56px;
+  font-size: calc(clamp(20px, 6.4cqw, 24px) - 5px);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.apple-adult {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+.apple-button {
+  background: white;
+}
+.apple-button img {
+  /* Apple 图标和文字在同一张原图中，按设计稿 327px 宽、24px 字号等比缩放。 */
+  width: calc(1em * 327 / 24);
+  max-width: 100%;
+}
+.email-button {
+  font-weight: 500;
+  letter-spacing: -0.45px;
+  background: linear-gradient(135.836deg, #ff63d1 6.173%, #c563f4 52.63%, #ffbd60 93.827%);
+}
+.legal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #e8d9ed;
+}
+.legal label,
+.legal .policy-link {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  min-width: 44px;
+}
+.legal input {
+  appearance: none;
+  height: 20px;
+  width: 20px;
+  background: #f8f8f880;
+  border: 1px solid #d1d1d180;
+  border-radius: 2px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  margin: 0;
+}
+.legal input:checked {
+  background: #fa7ecd;
+  border-color: #fa7ecd;
+}
+.legal input:checked::before {
+  content: '✓';
+  font-weight: 700;
+  color: #251432;
+}
+.auth-form header {
+  padding-top: 6px;
+  height: 56px;
+  margin-inline-start: -10px;
+  color: #ffc1ea;
+  font-size: 17px;
+  font-weight: 700;
+}
+.auth-form form {
+  margin-top: 48px;
+}
+.auth-form h1 {
+  font-size: 28px;
+  letter-spacing: -0.6px;
+  line-height: 32.48px;
+}
+.auth-form form > p:not(.error) {
+  color: #bdcad0;
+  font-size: 14px;
+  line-height: 21.7px;
+  margin-top: 10px;
+}
+.auth-form .primary {
+  margin-top: 40px;
+}
+.auth-form .primary[aria-busy='true'],
+.login dialog .primary[aria-busy='true'] {
+  opacity: 1;
+}
+.auth-form .text-button {
+  margin-top: 6px;
+}
+.auth-form input::placeholder {
+  color: #dddbe4;
+}
+.auth-form footer {
+  margin-top: auto;
+  padding-top: 32px;
+  font-size: 12px;
+  line-height: 19px;
+  color: #98a9b1;
+}
+.auth-form footer .policy-link {
+  color: #ffc1ea;
+  white-space: nowrap;
+}
+.policy {
+  padding-bottom: max(26px, var(--safe-bottom));
+}
+.policy article {
+  padding-top: 40px;
+  color: #bdcad0;
+  font-size: 14px;
+  line-height: 26px;
+}
+.policy article p + p,
+.policy h2 {
+  margin-block-start: 32px;
+}
+.policy h2 {
+  font-size: 17px;
+  line-height: 24px;
+  margin-bottom: 14px;
+  font-weight: 600;
+  color: #fff8ff;
+}
+.policy .primary {
+  margin-top: 32px;
+}
+@container (max-height:700px) {
+  .welcome p {
+    margin: 12px 0 22px;
+  }
+  .welcome .brand {
+    margin-bottom: 12px;
+  }
+  .portraits {
+    margin-bottom: 14px;
+  }
+  .sky {
+    margin-top: 12px;
+  }
+  .login h1 {
+    font-size: 32px;
+  }
+  .auth-form form {
+    margin-top: 24px;
+  }
+  .auth-form .primary {
+    margin-top: 24px;
+  }
+}
+@container (max-height:540px) {
+  .auth-form form {
+    margin-top: 8px;
+  }
+  .auth-form .primary {
+    margin-top: 16px;
+  }
+  .auth-form form > p:not(.error) {
+    margin-top: 5px;
+  }
+  .auth-form label {
+    margin-top: 12px;
+  }
+  .auth-form footer {
+    padding-block-start: 14px;
+  }
+}
+@container (max-height:610px) {
+  .guides-header {
+    margin-top: 4px;
+  }
+  .rules {
+    gap: 10px;
+  }
+  .rules article {
+    padding: 12px 14px;
+  }
+  .guidelines footer {
+    padding-top: 14px;
+  }
+  .guidelines footer p {
+    margin-bottom: 12px;
+  }
+  .guidelines {
+    padding-bottom: max(20px, var(--safe-bottom));
+  }
+}
+.keyboard .auth-form form {
+  margin-top: 0;
+}
+.keyboard .auth-form header {
+  height: 44px;
+  padding-top: 0;
+}
+.keyboard .auth-form form > p:not(.error) {
+  margin-top: 6px;
+}
+.keyboard .auth-form label {
+  margin-top: 10px;
+}
+.keyboard .auth-form .primary {
+  margin-top: 12px;
+}
+.keyboard .auth-form .link {
+  min-height: 30px;
+}
+.welcome .brand {
+  align-self: flex-start;
+  height: 48px;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: left;
+}
+.login .brand {
+  align-self: flex-start;
+  height: 54px;
+}
+/* 登录字标原稿带深色底，在照片上用变亮混合保留白字、星形和弧线。 */
+.login .brand {
+  mix-blend-mode: lighten;
+}
+
+.splash-next .next-arrow {
+  width: 26px;
+  filter: brightness(0) invert(95%) sepia(12%) saturate(990%) hue-rotate(278deg);
+}
+
+.policy-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+.policy-link + span {
+  margin-inline: 0.3em;
+}
+.legal .policy-link + span {
+  margin: 0;
+}
+.policy-dialog {
+  padding: 0 20px 20px;
+  text-align: start;
+}
+.policy-dialog header {
+  position: sticky;
+  top: 0;
+  background: #251e37;
+  padding-top: 8px;
+  border-bottom: 1px solid #ffffff15;
+  justify-content: space-between;
+}
+.policy-dialog header h2 {
+  margin: 0;
+}
+.policy-dialog article {
+  padding-top: 6px;
+}
+.policy-dialog article p + p,
+.policy-dialog article h2 {
+  margin-top: 18px;
+}
+.password-field {
+  display: grid;
+  align-items: center;
+  margin-top: 8px;
+}
+.password-field input#password {
+  grid-area: 1/1;
+  margin: 0;
+  padding-inline-end: 54px;
+}
+.password-field .icon {
+  grid-area: 1/1;
+  justify-self: end;
+  margin-inline-end: 4px;
+}
+.auth-form bdi + .link {
+  margin-inline-start: 8px;
+}
+.auth-form form {
+  overflow-wrap: anywhere;
+}
+.auth-form .error + .primary {
+  margin-top: 16px;
+}
+
+/* 让五载体在启动图撤下后再开始播放，避免首段动画被遮住。 */
+@media (prefers-reduced-motion: no-preference) {
+  #app:has(+ #boot) .splash * {
+    animation-play-state: paused;
+  }
+  .splash .bottle {
+    --pull: 0 6%;
+    --lift: 0 -9%;
+    --tilt: -18deg;
+    --delay: 0ms;
+    --period: 4.8s;
+  }
+  .splash .pigeon {
+    --pull: 44% 38%;
+    --lift: -12% -23%;
+    --tilt: 21deg;
+    --delay: 65ms;
+    --period: 3.3s;
+  }
+  .splash .bat {
+    --pull: -42% 36%;
+    --lift: 13% -17%;
+    --tilt: -24deg;
+    --delay: 140ms;
+    --period: 3.8s;
+  }
+  .splash .whisper {
+    --pull: -39% -42%;
+    --lift: 15% 9%;
+    --tilt: 16deg;
+    --delay: 220ms;
+    --period: 5.2s;
+  }
+  .splash .letter {
+    --pull: 43% -36%;
+    --lift: -16% 12%;
+    --tilt: -20deg;
+    --delay: 300ms;
+    --period: 4.3s;
+  }
+  .screen-splash:not(.nav-preview) .carrier {
+    animation:
+      splash-launch 840ms ease-in-out var(--delay),
+      splash-float var(--period) ease-in-out calc(840ms + var(--delay)) infinite;
+  }
+  /* 光尾和星点共用原有圆环，只旋转这一层，不改变五个载体的落点。 */
+  .splash .orbit {
+    rotate: -42deg;
+  }
+  .screen-splash:not(.nav-preview) .orbit {
+    animation: splash-orbit 1.9s cubic-bezier(.38, .05, .22, 1), splash-orbit 12s linear 1.9s infinite;
+  }
+  .splash .orbit::before {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border-radius: 50%;
+    background: conic-gradient(transparent 76%, #fa9bd4a6 94%, #fff2d4);
+    -webkit-mask: radial-gradient(closest-side, transparent calc(100% - 2px), black calc(100% - 1px));
+    mask: radial-gradient(closest-side, transparent calc(100% - 2px), black calc(100% - 1px));
+  }
+  .splash .orbit::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    translate: -50% -50%;
+    width: 1.55cqw;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #fff5db;
+    box-shadow: 0 0 5px 1px #ffb1db, 0 0 14px 4px #ff79c987;
+  }
+  .screen-splash:not(.nav-preview) .twinkle {
+    animation: splash-spark 3.4s ease-in-out infinite;
+  }
+  .splash .twinkle.top { animation-delay: -1.7s; }
+  .splash .twinkle.right { animation-delay: -.85s; }
+  .splash .twinkle.bottom { animation-delay: -2.55s; }
+  .screen-splash:not(.nav-preview) .sticker {
+    animation: splash-bounce 570ms ease-out 410ms;
+  }
+  .screen-splash:not(.nav-preview) .slow {
+    animation-delay: 700ms;
+  }
+  .screen-splash:not(.nav-preview) .next-arrow {
+    animation: splash-hint 3.6s ease-in-out 950ms infinite;
+  }
+}
+@keyframes splash-launch {
+  23% {
+    translate: var(--pull);
+    rotate: var(--tilt);
+    scale: .88;
+  }
+  59% {
+    translate: var(--lift);
+    rotate: calc(var(--tilt) * -.48);
+    scale: 1.08;
+  }
+  82% {
+    translate: 0 3%;
+    rotate: calc(var(--tilt) * .16);
+    scale: .98;
+  }
+}
+@keyframes splash-float {
+  30% {
+    translate: 1% -6%;
+    rotate: calc(var(--tilt) * .23);
+  }
+  72% {
+    translate: -2% 4%;
+    rotate: calc(var(--tilt) * -.18);
+  }
+}
+@keyframes splash-orbit {
+  from { rotate: -42deg; }
+  to { rotate: 318deg; }
+}
+@keyframes splash-spark {
+  0%, 100% { opacity: .55; scale: .78; rotate: -12deg; }
+  42% { opacity: 1; scale: 1.2; rotate: 15deg; }
+}
+@keyframes splash-bounce {
+  25% { scale: .86; }
+  58% { scale: 1.12; translate: 0 -14%; }
+  80% { scale: .98; }
+}
+@keyframes splash-hint {
+  8% { translate: 3px 0; }
+  17% { translate: -1px 0; }
+  26%, 100% { translate: 0 0; }
+}
+
+/* 首次打开时的插画收束、相片铺开和文案入场。返回时沿用普通页面手势。 */
+@media (prefers-reduced-motion: no-preference) {
+  .navigation:is([data-motion='welcome'], [data-motion='login']) .nav-preview .constellation {
+    transform-origin: 50% 48%;
+    animation: orbit-away 300ms cubic-bezier(0.26, 0, 0.6, 1) both;
+  }
+  /* 外圈按各自尺寸向瓶子靠拢，保留每个载体原有的倾角。 */
+  .navigation[data-motion='welcome'] .nav-preview .pigeon {
+    --inward: 115% 100%;
+  }
+  .navigation[data-motion='welcome'] .nav-preview .bat {
+    --inward: -138% 80%;
+  }
+  .navigation[data-motion='welcome'] .nav-preview .letter {
+    --inward: 115% -130%;
+  }
+  .navigation[data-motion='welcome'] .nav-preview .whisper {
+    --inward: -120% -145%;
+  }
+  .navigation[data-motion='welcome'] .nav-preview .carrier:not(.bottle) {
+    animation: gather 265ms cubic-bezier(0.48, 0, 0.74, 0.72) both;
+  }
+  .navigation:is([data-motion='welcome'], [data-motion='login']) .nav-preview .splash-footer {
+    animation: splash-away 240ms ease-in both;
+  }
+  .navigation[data-motion='welcome'] .welcome .brand {
+    animation: welcome-rise 430ms 210ms both;
+  }
+  .navigation[data-motion='welcome'] .summer {
+    animation: summer-unpack 590ms cubic-bezier(0.18, 0.78, 0.21, 1) 185ms both;
+  }
+  .navigation[data-motion='welcome'] .winter {
+    animation: winter-unpack 590ms cubic-bezier(0.15, 0.78, 0.21, 1) 300ms both;
+  }
+  .navigation[data-motion='welcome'] .welcome h1,
+  .navigation[data-motion='welcome'] .welcome p,
+  .navigation[data-motion='welcome'] .welcome .primary {
+    animation: welcome-rise 405ms cubic-bezier(0.2, 0.8, 0.22, 1) 385ms both;
+  }
+  .navigation[data-motion='welcome'] .welcome p {
+    animation-delay: 460ms;
+  }
+  .navigation[data-motion='welcome'] .welcome .primary {
+    animation-delay: 550ms;
+  }
+  .navigation[data-motion='push'] .guidelines article {
+    animation: welcome-rise 240ms ease-out both;
+  }
+  .navigation[data-motion='push'] .guidelines article:nth-child(2) {
+    animation-delay: 55ms;
+  }
+  .navigation[data-motion='push'] .guidelines article:last-child {
+    animation-delay: 110ms;
+  }
+  .navigation[data-motion='login'] .login h1,
+  .navigation[data-motion='login'] .login-body > p,
+  .navigation[data-motion='login'] .login-actions > button,
+  .navigation[data-motion='login'] .legal {
+    animation: welcome-rise 335ms cubic-bezier(0.18, 0.78, 0.23, 1) 120ms both;
+  }
+  .navigation[data-motion='login'] .login-actions .apple-button {
+    animation-delay: 195ms;
+  }
+  .navigation[data-motion='login'] .login-actions .email-button {
+    animation-delay: 255ms;
+  }
+  .navigation[data-motion='login'] .legal {
+    animation-delay: 320ms;
+  }
+}
+@keyframes gather {
+  to {
+    translate: var(--inward);
+    scale: 0.56;
+  }
+}
+@keyframes orbit-away {
+  22% {
+    transform: scale(1.035) rotate(-3deg);
+    opacity: 1;
+  }
+  to {
+    transform: scale(0.62) rotate(15deg);
+    opacity: 0;
+  }
+}
+@keyframes splash-away {
+  to {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+}
+@keyframes summer-unpack {
+  from {
+    opacity: 0;
+    transform: translate(24%, 12%) rotate(9deg) scale(0.62);
+  }
+  38% {
+    opacity: 1;
+  }
+  75% {
+    transform: translate(-1%, -1%) rotate(-5deg) scale(1.018);
+  }
+  to {
+    transform: rotate(-3deg);
+  }
+}
+@keyframes winter-unpack {
+  from {
+    opacity: 0;
+    transform: translate(-48%, 38%) rotate(-11deg) scale(0.65);
+  }
+  40% {
+    opacity: 1;
+  }
+  76% {
+    transform: translate(1%, -2%) rotate(12deg) scale(1.025);
+  }
+  to {
+    transform: rotate(9deg);
+  }
+}
+@keyframes welcome-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}

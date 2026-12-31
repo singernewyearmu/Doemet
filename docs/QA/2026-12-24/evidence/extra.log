@@ -1,0 +1,61 @@
+Doemet | 83293368 | 仅限独立本机数据库 | 2026-12-24T03:38:17.563Z
+G05 未注册 401 INVALID_CREDENTIALS
+G03 注册 A 201 
+G03 注册 B 201 
+G03 注册 C 201 
+G03 重复注册 409 CONFLICT
+G05 密码错误 401 INVALID_CREDENTIALS
+G03 正常登录 200 
+G04 未登录使用钱包 401 UNAUTHORIZED
+G01 差一天满18 422 AGE_REQUIRED
+G01 当天满18 200 
+G01 未填写生日完成资料 200 
+G01 B 资料读回 200 
+G01 B 完成标记 true 生日为空 true
+G01 成年资料 200 
+G25 他人视角资料 200 
+G25 生日字段 false 年龄字段 false
+G16 测试广告语，仅本机 201 
+G16 B 立即读取 200 
+G16 独立账户可读原文 true
+G12 B 举报 A 动态 201 pending
+G12 B 举报记录 200 
+G12 后台工单 pending 与前台 ID 一致 true
+G15 A 删除自己的动态 200 
+G15 B 读取已删动态 404 NOT_FOUND
+G14 陌生人寄信报价 403 CONTACT_DENIED
+G14 A 申请 B 201 pending
+G14 B 拒绝 200 declined
+G14 再申请 403 REQUEST_DENIED
+G13 A 申请 C 201 pending
+G13 C 接受 200 accepted
+G13 成为好友后报价 200 
+G19 零余额蝙蝠 400 INSUFFICIENT_BALANCE
+G19 蝙蝠寄出 201 travelling
+G19 蝙蝠余额 200 
+G19 撤销蝙蝠 200 cancelled
+G19 撤销后余额 200 
+G19 信纸套装 200 
+G20 再登录 200 
+G20 登录后读取信纸 200 
+G19 购买后余额 200 
+G19 隔离库余额 220 210.00 220.00 20.00 重登已购 true
+G13 C 拉黑 A 200 
+G13 被拉黑后报价 403 CONTACT_DENIED
+G13 解除拉黑 200 
+G13 解黑后报价 403 CONTACT_DENIED
+G13 解黑后重新申请 201 pending
+G13 解黑后资料页 200 
+G13 解黑后好友页 200 
+G24 C 请求销户 200 pending
+G24 老会话 401 UNAUTHORIZED
+G24 再次登录 404 USER_UNAVAILABLE
+G24 A 读取已注销者资料 404 NOT_FOUND
+G24 注销单 pending 用户状态 inactive 记录存在 true 删除时间为空 true
+D01 纽约夏令时 2026-03-08T13:00:00.000Z 符合预期
+D02 悄悄话 2026-03-07T22:00:00.000Z 符合预期
+D04 信鸽同城 2026-03-07T18:00:00.000Z 符合预期
+D04 信鸽远距 2026-03-08T04:00:00.000Z 符合预期
+D05 蝙蝠跨白天 2026-01-01T19:15:00.000Z 符合预期
+D05 蝙蝠日间 2026-01-01T20:00:00.000Z 符合预期
+独立数据库已回收

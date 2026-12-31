@@ -1,0 +1,12 @@
+2026-12-24  |  Doemet 1.0 (1)  |  83293368
+  "CFBundleIdentifier" => "online.doemetbright.Doemet"
+  "CFBundleShortVersionString" => "1.0"
+  "CFBundleVersion" => "1"
+  "NSCameraUsageDescription" => "Use the camera to preview and share live video."
+  "NSMicrophoneUsageDescription" => "Use the microphone for voice messages and live video."
+  "NSPhotoLibraryUsageDescription" => "Choose photos for your profile, posts, postcards or room cover."
+Vite dist / iOS Web / Release Web 一致
+Web 139284cdcf9d9b605fe8ed7e082b2df5f117c14daaf54f7473b55f427fb38a33
+提审材料核对范围为本轮附件与项目目录
+未提供同状态真机截图、商店截图、审核备注、Apple 后台分级与商务状态
+已读取 Doemet-design-2026-12-03，62 个页面状态

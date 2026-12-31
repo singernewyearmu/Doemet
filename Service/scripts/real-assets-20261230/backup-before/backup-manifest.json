@@ -1,0 +1,408 @@
+{
+  "files": [
+    {
+      "file": "connection-avatars/community-campfire.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 40764,
+      "hash": "a27751cd982c4f6494cef57045dcc3921c765a8478d1144e6d7fb9e955117df9"
+    },
+    {
+      "file": "connection-avatars/discovery-sky.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 31344,
+      "hash": "b7dd217c3b439cb0f09d38a298b641b7173531ba3e215b404d2a6cd3d0e8b266"
+    },
+    {
+      "file": "connection-avatars/portrait-liam-carter.webp",
+      "width": 800,
+      "height": 800,
+      "bytes": 101884,
+      "hash": "beb9f2cc969196d8c9d5886900f34eb2ea68b35498d01c4660a06302c3ec0a43"
+    },
+    {
+      "file": "connection-avatars/portrait-luna-winter.avif",
+      "width": 1200,
+      "height": 1500,
+      "bytes": 35564,
+      "hash": "3775134d474c41db9ca668a6db90c7a2def54731bff61bd51e5102d072881da0"
+    },
+    {
+      "file": "connection-avatars/portrait-samira.webp",
+      "width": 800,
+      "height": 800,
+      "bytes": 146802,
+      "hash": "f8ccc5e46b7a1e8f059a8a64de1d147aeefa5a6e5f973d2ff3fc3abe6409b987"
+    },
+    {
+      "file": "connection-avatars/scene-moss-sledding.avif",
+      "width": 706,
+      "height": 916,
+      "bytes": 39605,
+      "hash": "13098f92cf9f54d8708c69f64e065fb624b5bbba6cbb34010781bd89c54cf66a"
+    },
+    {
+      "file": "live-covers/river.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 186248,
+      "hash": "b2c67695ce4a6eb145a3a3215d3972bd720894d9274d70155916187b9a31eb46"
+    },
+    {
+      "file": "live-covers/sofia.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 199862,
+      "hash": "7c6b586483dcb83e43f17b49fbaea2b53e8f2d2e9c875dac94f6b190e0f130f2"
+    },
+    {
+      "file": "live-covers/theo.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 146066,
+      "hash": "986873ca8fdf6376ef1877bb6c5ed45c55f6be16238acade61862ab9f35cd436"
+    },
+    {
+      "file": "moment-photos/hashes.json",
+      "bytes": 866,
+      "hash": "036e0ec371cd470d604f2aa2064fa2d056b97cfa9e22ad31751c235766a7e028"
+    },
+    {
+      "file": "moment-photos/portrait-cleo-city-walk.webp",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 147874,
+      "hash": "49e0a5d989550aa16720ceb2e17c3b2032896ba08f0790bc5155b9ad8ff5c5c2"
+    },
+    {
+      "file": "moment-photos/portrait-elliot-snow-forest.webp",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 164786,
+      "hash": "5e76149d32b89eda914e4a9b333eb9a435a7d241c1848f15548459425fb4d20c"
+    },
+    {
+      "file": "moment-photos/portrait-june-sunshine.webp",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 240094,
+      "hash": "2312c1d31d583d3bd4edcf3345e3c08e3d5092916320ca79601868cb95cc45f3"
+    },
+    {
+      "file": "moment-photos/portrait-luna-winter.webp",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 188160,
+      "hash": "f3ea69c0a9811ba5bc8e4d76823607558b3c5d899534a120e0ac4130f7226ea6"
+    },
+    {
+      "file": "moment-photos/portrait-mia-vintage.webp",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 109278,
+      "hash": "397062be0277535b2d26d636c40b40569ea9bfd9f8e4b6e1862afda3ef536ee4"
+    },
+    {
+      "file": "moment-photos/portrait-river-winter.webp",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 220744,
+      "hash": "aaecb887720742a53fbb3c1500a1e6ab1f1f5bad341a59418ead9038f72ab8d2"
+    },
+    {
+      "file": "moment-photos/portrait-sofia-snow-day.webp",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 182180,
+      "hash": "5debeee41835251b260ed63a5e008c2426a1b30f812fbb2fdbe369b1df91d98f"
+    },
+    {
+      "file": "moment-photos/portrait-theo-everyday.webp",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 219854,
+      "hash": "8f63b40472f0898e127904cff85a41235252969fb0ea79f15c8248976eb59251"
+    },
+    {
+      "file": "moment-photos/scene-moss-sledding.webp",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 166902,
+      "hash": "adf03f57f21688e3704b271b44282c9084e104153107a6685cbcb3be693b800e"
+    },
+    {
+      "file": "active-chats.mjs",
+      "bytes": 5273,
+      "hash": "aeefb7d3a79e1f69626563347c73c1c0fd28a49ac2ec067060c8951aa54becd2"
+    },
+    {
+      "file": "connection-avatars.mjs",
+      "bytes": 5803,
+      "hash": "174e8def18f95ed8ae3759d61f81a080131c67840b51eb7b50533f8230715fb8"
+    },
+    {
+      "file": "penpal-portraits.mjs",
+      "bytes": 4847,
+      "hash": "13f974e490d9229e50119f4c50bc2bc2263202c83abcc33893d2681f9c4962cd"
+    },
+    {
+      "file": "moment-photos.mjs",
+      "bytes": 4592,
+      "hash": "ff20b444c74242df7bb44f8f185c09d5909bbb4ce1be60b66b48307b2306c1bd"
+    },
+    {
+      "file": "account-showcase.mjs",
+      "bytes": 14767,
+      "hash": "44b877f60e13a8baad3a6b153172b527d96300a8c8ad91c72534e65a7efd743a"
+    },
+    {
+      "file": "handoff.mjs",
+      "bytes": 8905,
+      "hash": "d0a48754943d112edbdcaae280bf5c3c87f0c0fd0ac4c9674cd8537f580ee730"
+    }
+  ],
+  "pointers": [
+    {
+      "category": "avatars",
+      "key": "early:Luna",
+      "mediaFingerprint": null,
+      "hash": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "category": "avatars",
+      "key": "early:Moss",
+      "mediaFingerprint": null,
+      "hash": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "category": "avatars",
+      "key": "early:Liam Carter",
+      "mediaFingerprint": null,
+      "hash": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "category": "avatars",
+      "key": "early:Nora Ellis",
+      "mediaFingerprint": null,
+      "hash": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "category": "avatars",
+      "key": "handoff:Luna",
+      "mediaFingerprint": "9e965fb428cfda9b6f527d02294d8cc027ed6225373b4388cd464b9c6cd449b5",
+      "width": 1200,
+      "height": 1500,
+      "bytes": 35564,
+      "hash": "3775134d474c41db9ca668a6db90c7a2def54731bff61bd51e5102d072881da0"
+    },
+    {
+      "category": "avatars",
+      "key": "handoff:June",
+      "mediaFingerprint": "562690a7782c6dedc0f529055344cd7fecc1941ecb0330be7bc402b4faad1945",
+      "width": 1200,
+      "height": 1800,
+      "bytes": 427058,
+      "hash": "6f4830b39f478ff8317725c65ce31a6d61ef510e6d73cdaebf8b073db183c299"
+    },
+    {
+      "category": "avatars",
+      "key": "handoff:Elliot",
+      "mediaFingerprint": "4f04c4e450ca3e3c7b06c4439f7995e572a0b7ec8b987183993d89da41e34ae0",
+      "width": 1200,
+      "height": 1496,
+      "bytes": 122526,
+      "hash": "7b131a530bb7ebf0ee851af7da1d13099dbdc8fdc4b9548624d3af2c336731bb"
+    },
+    {
+      "category": "avatars",
+      "key": "handoff:Theo",
+      "mediaFingerprint": "86c53736697d7cff27cb6561ffd324b4c0c958c9c04cf37ba1386707191133a1",
+      "width": 1200,
+      "height": 1600,
+      "bytes": 32710,
+      "hash": "23d20e59b51f2aba8cf488f5741c7f8720f8959c3734d0fc05da4929b2f84b9d"
+    },
+    {
+      "category": "avatars",
+      "key": "handoff:Cleo",
+      "mediaFingerprint": "78756903c4fc1e26f82aa97562b44df23e41a6b5a69f62225cccfe429a1c1975",
+      "width": 743,
+      "height": 1200,
+      "bytes": 111377,
+      "hash": "14c9bf47a711478759d18cbecda752fc94590e50a2d05c2e9a607925a3553012"
+    },
+    {
+      "category": "avatars",
+      "key": "handoff:Sofia",
+      "mediaFingerprint": "4123c5fcbe1ad0fe220e74e14950adb009c0962a59f66c538392beaada9d03d0",
+      "width": 1200,
+      "height": 1500,
+      "bytes": 181869,
+      "hash": "ca4e60e18ab0c56641927ce81ab709b4f4e10ac67f4e0b4b4c609869af9f4de2"
+    },
+    {
+      "category": "avatars",
+      "key": "handoff:River",
+      "mediaFingerprint": "67567c901ab0791103e31569e3c84b29466cde962dd16b6a508d86d153807609",
+      "width": 706,
+      "height": 916,
+      "bytes": 39605,
+      "hash": "13098f92cf9f54d8708c69f64e065fb624b5bbba6cbb34010781bd89c54cf66a"
+    },
+    {
+      "category": "avatars",
+      "key": "handoff:Mia",
+      "mediaFingerprint": "483cbb8bbce88d6ce84edb6eee69329083e408f56ea2b8dc1548b9f81b7a8227",
+      "width": 1012,
+      "height": 1200,
+      "bytes": 85864,
+      "hash": "e66b381d4ebdc05f7402f771615798367b311e8333c9ac529da9be7c958ea29e"
+    },
+    {
+      "category": "moments",
+      "key": "handoff:portrait-river-winter",
+      "mediaFingerprint": "7a88ea9e7ff342a6202ad6689089ee150a7a35ab4140dd079ab9ca6a1249bcee",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 220744,
+      "hash": "aaecb887720742a53fbb3c1500a1e6ab1f1f5bad341a59418ead9038f72ab8d2"
+    },
+    {
+      "category": "moments",
+      "key": "handoff:portrait-sofia-snow-day",
+      "mediaFingerprint": "7820b0e585d46e5f165936c96213cb6cfec13394102bc692aff3484080b30bae",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 182180,
+      "hash": "5debeee41835251b260ed63a5e008c2426a1b30f812fbb2fdbe369b1df91d98f"
+    },
+    {
+      "category": "moments",
+      "key": "handoff:portrait-cleo-city-walk",
+      "mediaFingerprint": "7aaa052646f4d6564cf04610ae5b81f4262bdcf581238a7e98dc76c60ff5cf4f",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 147874,
+      "hash": "49e0a5d989550aa16720ceb2e17c3b2032896ba08f0790bc5155b9ad8ff5c5c2"
+    },
+    {
+      "category": "moments",
+      "key": "handoff:scene-moss-sledding",
+      "mediaFingerprint": "5b7b632f589446daee2acbc3c321e632eb3a849870af03faa8c5a2b921cbcc95",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 166902,
+      "hash": "adf03f57f21688e3704b271b44282c9084e104153107a6685cbcb3be693b800e"
+    },
+    {
+      "category": "moments",
+      "key": "handoff:portrait-mia-vintage",
+      "mediaFingerprint": "0be4f12580a781cf49dedc12ba104b2f8779f8403caf8b07c664814b327923a7",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 109278,
+      "hash": "397062be0277535b2d26d636c40b40569ea9bfd9f8e4b6e1862afda3ef536ee4"
+    },
+    {
+      "category": "moments",
+      "key": "handoff:portrait-luna-winter",
+      "mediaFingerprint": "f10dd3fca014aadfabacad550aebc4eac0c2cf144bd36783396822839c3e1f67",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 188160,
+      "hash": "f3ea69c0a9811ba5bc8e4d76823607558b3c5d899534a120e0ac4130f7226ea6"
+    },
+    {
+      "category": "moments",
+      "key": "handoff:portrait-june-sunshine",
+      "mediaFingerprint": "422364ef261f4fa0a7fc7695e037e3ba540a1400dd1ab040fc8508b7073b7084",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 240094,
+      "hash": "2312c1d31d583d3bd4edcf3345e3c08e3d5092916320ca79601868cb95cc45f3"
+    },
+    {
+      "category": "moments",
+      "key": "handoff:portrait-theo-everyday",
+      "mediaFingerprint": "963af9b27d266f407779d50c5826c08f2941f14100697353571438e92267096b",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 219854,
+      "hash": "8f63b40472f0898e127904cff85a41235252969fb0ea79f15c8248976eb59251"
+    },
+    {
+      "category": "moments",
+      "key": "handoff:portrait-elliot-snow-forest",
+      "mediaFingerprint": "edb6c0c0fcb3f93557b4c7a539d20d5eee971522ac8578d694e52cf41309411c",
+      "width": 1000,
+      "height": 1250,
+      "bytes": 164786,
+      "hash": "5e76149d32b89eda914e4a9b333eb9a435a7d241c1848f15548459425fb4d20c"
+    },
+    {
+      "category": "live",
+      "key": "handoff:room:River",
+      "mediaFingerprint": "35c1e1c49f652085da9f77b3fd11a60a378657d003ca48daf75facf02823599a",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 186248,
+      "hash": "b2c67695ce4a6eb145a3a3215d3972bd720894d9274d70155916187b9a31eb46"
+    },
+    {
+      "category": "live",
+      "key": "handoff:room:Theo",
+      "mediaFingerprint": "110d44cc47f4101254be2a06fe81f4f82f5f2eae9e601e9059ac67cb6acca38f",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 146066,
+      "hash": "986873ca8fdf6376ef1877bb6c5ed45c55f6be16238acade61862ab9f35cd436"
+    },
+    {
+      "category": "live",
+      "key": "handoff:room:Sofia",
+      "mediaFingerprint": "8786bbc4da9b4f7647be713392732cd3d2ff2bab24f609fee5c1b19ba04696eb",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 199862,
+      "hash": "7c6b586483dcb83e43f17b49fbaea2b53e8f2d2e9c875dac94f6b190e0f130f2"
+    }
+  ],
+  "missing": [
+    "letters-20261228-v1:samira",
+    "letters-20261228-v1:letter:0",
+    "letters-20261228-v1:letter:1",
+    "letters-20261228-v1:letter:2",
+    "letters-20261228-v1:letter:3",
+    "letters-20261228-v1:letter:4",
+    "letters-20261228-v1:letter:5"
+  ],
+  "outside": [
+    {
+      "category": "protected",
+      "key": "owner",
+      "mediaFingerprint": "81f8b2b811407ab1eb9574133d7ad6fbfc1135de0875b5157e591c6780d0f4f5",
+      "width": 1200,
+      "height": 1660,
+      "bytes": 141390,
+      "hash": "b21b33b8e75a53013985af3ac626bc2f524736ef6b80fb2e24991f03ef4e8e05"
+    },
+    {
+      "category": "protected",
+      "key": "fixture:june",
+      "mediaFingerprint": "562690a7782c6dedc0f529055344cd7fecc1941ecb0330be7bc402b4faad1945",
+      "width": 1200,
+      "height": 1800,
+      "bytes": 427058,
+      "hash": "6f4830b39f478ff8317725c65ce31a6d61ef510e6d73cdaebf8b073db183c299"
+    }
+  ]
+}

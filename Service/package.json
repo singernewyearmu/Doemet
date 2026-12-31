@@ -1,0 +1,30 @@
+{
+  "name": "doemet-service",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "handoff": "node scripts/handoff.mjs",
+    "setup": "node scripts/setup.mjs",
+    "start": "node scripts/local.mjs start",
+    "stop": "node scripts/local.mjs stop",
+    "status": "node scripts/local.mjs status",
+    "dev": "node src/server.mjs",
+    "test": "node tests/run.mjs && node --test tests/ios-client.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@fastify/cookie": "11.1.6",
+    "@fastify/multipart": "9.4.0",
+    "@fastify/rate-limit": "10.3.0",
+    "ejs": "3.1.10",
+    "fastify": "5.12.10",
+    "jose": "^6.3.1",
+    "mysql2": "3.27.0",
+    "sharp": "0.35.5",
+    "ws": "8.23.3"
+  }
+}

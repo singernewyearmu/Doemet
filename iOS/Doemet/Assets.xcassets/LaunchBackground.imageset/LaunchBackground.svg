@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="10" gradientTransform="matrix(0 -112.56 -51.983 0 375 32.48)">
+      <stop offset="0" stop-color="#763367" stop-opacity=".21"/>
+      <stop offset=".46" stop-color="#763367" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="375" height="812" fill="#151225"/>
+  <rect width="375" height="812" fill="url(#glow)"/>
+</svg>

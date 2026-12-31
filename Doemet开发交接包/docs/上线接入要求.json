@@ -1,0 +1,71 @@
+{
+  "version": "Doemet-design-2026-12-03",
+  "productionReady": false,
+  "rule": "必要项未确认或服务验证未通过时，发布检查失败；不得补写虚构信息。",
+  "items": [
+    {
+      "id": "identity",
+      "item": "运营主体与首发地区",
+      "owner": "业务负责人",
+      "requiredValues": "主体名称、联系信息、国家/地区",
+      "impact": "生产发布阻断",
+      "status": "待实际提供或接入"
+    },
+    {
+      "id": "policies",
+      "item": "正式条款与隐私",
+      "owner": "业务及法律审核",
+      "requiredValues": "完整正文、版本、生效日、数据用途/保存/删除周期",
+      "impact": "复用已有协议弹窗/政策页；替换本机正文",
+      "status": "待实际提供或接入"
+    },
+    {
+      "id": "age",
+      "item": "年龄准入方案",
+      "owner": "业务及认证开发",
+      "requiredValues": "18+准入及首发地区适用验证方式",
+      "impact": "注册准入校验；已知未成年不可绕过",
+      "status": "待实际提供或接入"
+    },
+    {
+      "id": "support",
+      "item": "客服及审核责任",
+      "owner": "运营负责人",
+      "requiredValues": "确认doemet@gmail.com负责人与排班、升级和申诉方式",
+      "impact": "设置/举报回执/直播处置",
+      "status": "待实际提供或接入"
+    },
+    {
+      "id": "storekit",
+      "item": "内购商品配置",
+      "owner": "Apple开发团队",
+      "requiredValues": "商品ID、100/330/700钻礼包、本地化价格、服务器通知",
+      "impact": "钱包与系统购买；未配置禁止生产充值",
+      "status": "待实际提供或接入"
+    },
+    {
+      "id": "services",
+      "item": "真实服务接入",
+      "owner": "开发负责人",
+      "requiredValues": "认证、关系、媒体、投递、账本、直播、内容审核和删除接口",
+      "impact": "原型动作替换为真实事件，禁止客户端虚构成功",
+      "status": "待实际提供或接入"
+    },
+    {
+      "id": "privacy",
+      "item": "SDK与原生权限",
+      "owner": "开发及业务",
+      "requiredValues": "实际SDK/数据收集及App Privacy、权限用途声明",
+      "impact": "仅使用时申请权限，拒绝不阻断无关功能",
+      "status": "待实际提供或接入"
+    },
+    {
+      "id": "deviceQA",
+      "item": "真机验收",
+      "owner": "QA与开发",
+      "requiredValues": "实际iOS系统栏/安全区、键盘、VoiceOver、弱网、后台恢复及StoreKit测试",
+      "impact": "正式发布前通过；桌面HTML结果不替代",
+      "status": "待实际提供或接入"
+    }
+  ]
+}

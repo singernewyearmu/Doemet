@@ -1,0 +1,316 @@
+/* 一次申请只播放一轮。外层负责淡入、退场和通知页面恢复交互。 */
+.intro-delivery {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 52%, #9751819c, transparent 52%),
+    radial-gradient(ellipse at 55% 18%, #744da48f, transparent 48%),
+    #150e29f7;
+  animation: send-scene 2.56s ease both;
+}
+.intro-delivery button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: manipulation;
+}
+.intro-sky {
+  position: absolute;
+  inset: max(44px, var(--safe-top)) 0 max(16px, var(--safe-bottom));
+  container-type: size;
+  background:
+    radial-gradient(circle at 14% 9%, #fff 1px, transparent 1.6px),
+    radial-gradient(circle at 41% 30%, #f8bdff 1.3px, transparent 2px),
+    radial-gradient(circle at 90% 54%, #ffdf97 1.6px, transparent 2px),
+    radial-gradient(circle at 23% 68%, #fff5d0 1.1px, transparent 1.8px),
+    radial-gradient(circle at 65% 90%, #8efff7 1px, transparent 1.8px);
+  background-size: 46% 39%;
+}
+@keyframes send-scene {
+  0%, 100% { opacity: 0 }
+  7%, 90% { opacity: 1 }
+}
+
+/* 信纸从输入框升起，先折下沿，再盖上沿。两面沿同一折痕旋转。 */
+.paper-start {
+  position: absolute;
+  top: 54%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(69cqw, 46cqh, 268px);
+  aspect-ratio: 1.07;
+  perspective: 850px;
+}
+.note {
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  animation: lift-note 1.43s cubic-bezier(.24,.74,.33,1) both;
+}
+@keyframes lift-note {
+  0% {
+    transform: translate(var(--from-x), var(--from-y)) scale(var(--from-width),var(--from-height));
+    opacity: .4;
+  }
+  26% { transform: translateY(-4%) rotate(-4deg); opacity: 1 }
+  44% { transform: rotate(1.5deg) }
+  72% { transform: scale(.68, .94) rotate(-3deg) }
+  85% { transform: scale(.73, 1) rotate(-3deg); opacity: 1 }
+  100% { transform: scale(.32) rotate(8deg); opacity: 0 }
+}
+.fold {
+  position: absolute;
+  inset-inline: 0;
+  height: 33.44%;
+  transform-style: preserve-3d;
+}
+.fold.middle { top: 33.33% }
+.fold.bottom {
+  z-index: 1;
+  bottom: 0;
+  transform-origin: center top;
+  animation: fold-up .42s .39s cubic-bezier(.4,0,.22,1) both;
+}
+.fold.top {
+  z-index: 2;
+  top: 0;
+  transform-origin: center bottom;
+  animation: fold-down .43s .67s cubic-bezier(.4,0,.22,1) both;
+}
+@keyframes fold-up {
+  to { transform: translateZ(1px) rotateX(-180deg) }
+}
+@keyframes fold-down {
+  to { transform: translateZ(2px) rotateX(180deg) }
+}
+.paper-face, .reverse {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #f8f1df;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+.top .paper-face { border-radius: 14px 14px 0 0 }
+.bottom .paper-face { border-radius: 0 0 14px 14px }
+.middle .paper-face {
+  box-shadow: inset 0 1px #caa66b3d, inset 0 -1px #caa66b3d;
+}
+.ink {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 300%;
+  padding: 7% 8%;
+  font-size: min(4cqw, 2.6cqh, 16px);
+  color: #533650;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.middle .ink { top: -100% }
+.bottom .ink { top: -200% }
+.ink strong {
+  display: block;
+  margin-bottom: .6em;
+  color: #a05264;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  font-family: Georgia, serif;
+  font-size: 1.14em;
+}
+.ink > div {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 7;
+  overflow: hidden;
+  white-space: pre-wrap;
+  line-height: 1.65;
+  background: repeating-linear-gradient(transparent 0 calc(1.65em - 1px), #c599853d 0 1.65em);
+  min-height: 11.55em;
+}
+/* 长文在折叠预览中优先多排两行，投送后的资料页仍显示完整原文。 */
+.compact .ink {
+  font-size: min(3.3cqw, 2.2cqh, 13px);
+}
+.compact .ink > div {
+  -webkit-line-clamp: 9;
+  min-height: 14.85em;
+}
+.reverse {
+  transform: rotateX(180deg) translateZ(.2px);
+  background:
+    linear-gradient(145deg, transparent 48%, #e3a054 49%, #ffdc9d 51%) left / 51% 100% no-repeat,
+    linear-gradient(-145deg, transparent 48%, #e3a054 49%, #ffdc9d 51%) right / 51% 100% no-repeat,
+    #ffe9bc;
+  border-radius: 9px;
+}
+.top .reverse {
+  background: #dc9152;
+  clip-path: polygon(0 0, 50% 67%, 100% 0);
+}
+.top .reverse::before {
+  content: '';
+  position: absolute;
+  inset: -4px 0 4px;
+  background: linear-gradient(#fff8df, #ffdf9e);
+  clip-path: inherit;
+}
+.seal {
+  position: absolute;
+  z-index: 3;
+  width: 20%;
+  height: 14%;
+  top: 51%;
+  left: 50%;
+  transform: translate3d(-50%, -50%, 4px) scaleX(1.34);
+  animation: press-seal .32s .98s both;
+}
+@keyframes press-seal {
+  0% { scale: 1.8; opacity: 0 }
+  46% { scale: .85; opacity: 1 }
+  73% { scale: 1.1 }
+  100% { scale: 1 }
+}
+
+/* 信封领飞。信鸽斜掠，蝙蝠俯冲，轻语飘起，漂流瓶摇摆。 */
+.trails {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  stroke-linecap: round;
+  stroke-dasharray: 3 9;
+  stroke-width: 1.8;
+  animation: trace .68s 1.46s ease both;
+}
+.trails path {
+  vector-effect: non-scaling-stroke;
+}
+@keyframes trace {
+  0% { opacity: 0; stroke-dashoffset: 36 }
+  48% { opacity: .64 }
+  100% { opacity: 0; stroke-dashoffset: 0 }
+}
+.escort {
+  position: absolute;
+  inset: 54% 0 auto;
+  display: grid;
+  grid-template: 0 / 100%;
+  place-items: center;
+}
+.escort img {
+  grid-area: 1 / 1;
+  width: min(21cqw, 14cqh, 91px);
+  filter: drop-shadow(0 7px 5px #200e3859);
+  animation: escort-flight 1.19s var(--delay) ease-in-out both;
+}
+.escort .letter {
+  width: min(36cqw, 22cqh, 150px);
+  animation: letter-flight .95s 1.17s both;
+}
+.pigeon {
+  --start: translate(-63cqw, 8cqh) rotate(-45deg);
+  --join: translate(-28cqw,-7cqh) rotate(14deg);
+  --rise: translate(-25cqw,-22cqh) rotate(-18deg);
+  --delay: .89s;
+}
+.bat {
+  --start: translate(61cqw,-29cqh) rotate(38deg);
+  --join: translate(28cqw,-6cqh) rotate(-14deg);
+  --rise: translate(29cqw,-18cqh) rotate(16deg);
+  --delay: .94s;
+}
+.whisper {
+  --start: translate(-44cqw,35cqh) rotate(28deg);
+  --join: translate(-22cqw,11cqh) rotate(-10deg);
+  --rise: translate(-32cqw,-10cqh) rotate(-24deg);
+  --delay: 1.01s;
+}
+.bottle {
+  --start: translate(25cqw,38cqh) rotate(-35deg);
+  --join: translate(21cqw,12cqh) rotate(14deg);
+  --rise: translate(29cqw,-6cqh) rotate(32deg);
+  --delay: 1.05s;
+}
+@keyframes escort-flight {
+  0% { transform: var(--start) scale(.4); opacity: 0 }
+  25% { opacity: 1 }
+  41% { transform: var(--join) scale(1.1) }
+  53% { transform: var(--join) scale(.97) }
+  74% { transform: var(--rise) scale(.85); opacity: 1 }
+  100% { transform: translateY(-35cqh) scale(.12); opacity: 0 }
+}
+@keyframes letter-flight {
+  0% { transform: scale(.25); opacity: 0 }
+  23% { transform: scale(1.09) rotate(-7deg); opacity: 1 }
+  40% { transform: translateY(2cqh) rotate(5deg) }
+  61% { transform: translate(-3cqw,-8cqh) rotate(-9deg) }
+  86% { transform: translate(3cqw,-29cqh) rotate(7deg) scale(.6); opacity: 1 }
+  100% { transform: translateY(-35cqh) scale(.14); opacity: 0 }
+}
+
+/* 头像与队伍的终点都在可用区域的 19% 处。 */
+.destination {
+  position: absolute;
+  left: 50%;
+  top: 19%;
+  translate: -50% -50%;
+  width: min(20cqw, 14cqh, 88px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  padding: 3px;
+  background: var(--button);
+  border-radius: 50%;
+  box-shadow: 0 0 0 7px #ffd7f221, 0 0 40px #efa1f581;
+  animation: receive 2.37s ease both;
+}
+.destination img, .destination span {
+  position: absolute;
+  width: calc(100% - 6px);
+  height: calc(100% - 6px);
+  border-radius: inherit;
+  object-fit: cover;
+  object-position: 50% 31%;
+  background: #4e3158;
+  display: grid;
+  place-items: center;
+  font-size: 26px;
+}
+@keyframes receive {
+  0%, 13% { opacity: 0; transform: scale(.52) }
+  26%, 82% { opacity: 1; transform: scale(1) }
+  89% { transform: scale(1.15) }
+  100% { transform: scale(1) }
+}
+.destination i {
+  position: absolute;
+  width: 15%;
+  aspect-ratio: 1;
+  background: #ffdc81;
+  clip-path: polygon(50% 0%,63% 37%,100% 50%,63% 63%,50% 100%,37% 63%,0% 50%,37% 37%);
+  animation: sparkle .47s 1.98s ease-out both;
+}
+.destination i:nth-of-type(even) { background: #ffabed; width: 10% }
+@keyframes sparkle {
+  0% { transform: rotate(var(--angle)) translateY(-4cqh) scale(0); opacity: 0 }
+  42% { opacity: 1 }
+  100% { transform: rotate(var(--angle)) translateY(-13cqh) scale(1.35); opacity: 0 }
+}
+.sent {
+  position: absolute;
+  top: 41%;
+  width: 100%;
+  color: #fff7e8;
+  text-align: center;
+  font-size: clamp(19px, 6cqw, 26px);
+  font-weight: 700;
+  letter-spacing: -.4px;
+  animation: confirmation .32s 1.96s both;
+}
+@keyframes confirmation {
+  from { opacity: 0; transform: translateY(10px) }
+  to { opacity: 1; transform: translateY(0) }
+}

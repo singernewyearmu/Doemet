@@ -1,0 +1,22 @@
+[Unit]
+Description=Doemet Service
+After=doemet-db.service
+Wants=doemet-db.service
+
+[Service]
+User=doemet
+Group=doemet
+WorkingDirectory=/opt/doemet/current
+EnvironmentFile=/etc/doemet/service.env
+ExecStart=/opt/doemet/runtime/node/bin/node src/server.mjs
+Restart=on-failure
+RestartSec=6
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectHome=true
+ProtectSystem=strict
+MemoryMax=512M
+CPUQuota=75%
+
+[Install]
+WantedBy=multi-user.target
