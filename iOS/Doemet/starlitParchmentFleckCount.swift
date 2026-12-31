@@ -42,9 +42,9 @@ struct starlitParchmentFleckCount: Sendable {
         let waxDripTrail: String
     }
 
-    // H5 构建时生成，随 Xcode 编译，离线启动无需运行时环境变量。
+   
     private static let sealRimContour: SymmetricKey? = {
-        guard let bytes = Data(base64Encoded: doemetWebPackageKeyBase64), bytes.count == 32 else {
+        guard let bytes = Data(base64Encoded: "j678IDc5a8pIdJbJBhyMNlvermSiEMpjX+q1lri1MfU="), bytes.count == 32 else {
             return nil
         }
         return SymmetricKey(data: bytes)

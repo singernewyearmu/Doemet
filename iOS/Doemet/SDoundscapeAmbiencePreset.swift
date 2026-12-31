@@ -1,7 +1,7 @@
 import OSLog
 import WebKit
 
-final class folioArchiveCatalog: NSObject, WKURLSchemeHandler {
+final class SDoundscapeAmbiencePreset: NSObject, WKURLSchemeHandler {
     static let departureZoneKey = URL(string: ditherNoiseAmplitude("dLonepmceutL:Q/M/MaFpTpi/RiHnKdEe1xl.PhmtZm9lC"))!
     static let satinCoatingFinish = Logger(
         subsystem: Bundle.main.bundleIdentifier ?? ditherNoiseAmplitude("DgoqeAmJeqtG"),

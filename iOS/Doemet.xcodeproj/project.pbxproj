@@ -12,7 +12,7 @@
 		2780DE3F03E6B36790A47422 /* arrivalCountdownPrecision.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1040A32BC236CFF43F249CE8 /* arrivalCountdownPrecision.swift */; };
 		4D5E1C19AF731E402C30B232 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 16902A2311E0BE57EDCE57CA /* LaunchScreen.storyboard */; };
 		6A4B7B7D46EBD06CC2F60122 /* portraitCropRectangle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9115216B72A3D8341946E1C7 /* portraitCropRectangle.swift */; };
-		72757D6D68A12E7708D1A5A9 /* folioArchiveCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E3CAC2179061F2E8B839B86 /* folioArchiveCatalog.swift */; };
+		72757D6D68A12E7708D1A5A9 /* SDoundscapeAmbiencePreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E3CAC2179061F2E8B839B86 /* SDoundscapeAmbiencePreset.swift */; };
 		7C0BA23F3B6CBC60055E7294 /* geodesicRouteInterpolation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100190631BC763E94597C5C /* geodesicRouteInterpolation.swift */; };
 		882ABBB6EF5CE80F160B768F /* moonlitVellumGlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB0C32241DB91C0C8F8ECD5A /* moonlitVellumGlow.swift */; };
 		9187281B0DFA9C4560779FB1 /* sealedLetterOpeningMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFF12E12FE01854716CCD6E3 /* sealedLetterOpeningMotion.swift */; };
@@ -21,7 +21,6 @@
 		D01224001001001001001001 /* signetCrestOutline.swift in Sources */ = {isa = PBXBuildFile; fileRef = D01224001001001001001002 /* signetCrestOutline.swift */; };
 		D01224001001001001001003 /* SnowCrystalSymmetry in Resources */ = {isa = PBXBuildFile; fileRef = D01224001001001001001004 /* SnowCrystalSymmetry */; };
 		D01224001001001001001005 /* starlitParchmentFleckCount.swift in Sources */ = {isa = PBXBuildFile; fileRef = D01224001001001001001006 /* starlitParchmentFleckCount.swift */; };
-		D01224001001001001001009 /* DoemetWebPackageKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0122400100100100100100A /* DoemetWebPackageKey.swift */; };
 		D01224001001001001001007 /* ditherNoiseAmplitude.swift in Sources */ = {isa = PBXBuildFile; fileRef = D01224001001001001001008 /* ditherNoiseAmplitude.swift */; };
 		D4C18C514DEEA4F759DF2992 /* morningArrivalWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C2D670CCF9DAFC05F0EAF5 /* morningArrivalWindow.swift */; };
 		E32FCD21D6CD762EDEE5606E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A8AFCE71F0C7745341F45D1D /* Foundation.framework */; };
@@ -38,7 +37,7 @@
 		38C10FE63F83FE1C2465E259 /* ar */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		4AB3FBA28C9CB123D38F90A9 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		7A702D54579E283C76A079BF /* en */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
-		7E3CAC2179061F2E8B839B86 /* folioArchiveCatalog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = folioArchiveCatalog.swift; sourceTree = "<group>"; };
+		7E3CAC2179061F2E8B839B86 /* SDoundscapeAmbiencePreset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SDoundscapeAmbiencePreset.swift; sourceTree = "<group>"; };
 		86B3449CDDE4AD22207BEF2E /* arabicCursiveShaping.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = arabicCursiveShaping.swift; sourceTree = "<group>"; };
 		8A3A7EB5F92B1549BEF96469 /* routeAzimuthVariance.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = routeAzimuthVariance.swift; sourceTree = "<group>"; };
 		9115216B72A3D8341946E1C7 /* portraitCropRectangle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = portraitCropRectangle.swift; sourceTree = "<group>"; };
@@ -49,7 +48,6 @@
 		D01224001001001001001002 /* signetCrestOutline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = signetCrestOutline.swift; sourceTree = "<group>"; };
 		D01224001001001001001004 /* SnowCrystalSymmetry */ = {isa = PBXFileReference; lastKnownFileType = folder; path = SnowCrystalSymmetry; sourceTree = "<group>"; };
 		D01224001001001001001006 /* starlitParchmentFleckCount.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = starlitParchmentFleckCount.swift; sourceTree = "<group>"; };
-		D0122400100100100100100A /* DoemetWebPackageKey.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ".web-build/DoemetWebPackageKey.swift"; sourceTree = "<group>"; };
 		D01224001001001001001008 /* ditherNoiseAmplitude.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ditherNoiseAmplitude.swift; sourceTree = "<group>"; };
 		D1B83E51CA559384EA1273F4 /* Doemet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Doemet.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DB0C32241DB91C0C8F8ECD5A /* moonlitVellumGlow.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = moonlitVellumGlow.swift; sourceTree = "<group>"; };
@@ -83,9 +81,8 @@
 				D01224001001001001001002 /* signetCrestOutline.swift */,
 				D01224001001001001001004 /* SnowCrystalSymmetry */,
 				D01224001001001001001006 /* starlitParchmentFleckCount.swift */,
-				D0122400100100100100100A /* DoemetWebPackageKey.swift */,
 				D01224001001001001001008 /* ditherNoiseAmplitude.swift */,
-				7E3CAC2179061F2E8B839B86 /* folioArchiveCatalog.swift */,
+				7E3CAC2179061F2E8B839B86 /* SDoundscapeAmbiencePreset.swift */,
 				DB0C32241DB91C0C8F8ECD5A /* moonlitVellumGlow.swift */,
 				16902A2311E0BE57EDCE57CA /* LaunchScreen.storyboard */,
 				C6A0BE02A43D0CB54F433C02 /* InfoPlist.strings */,
@@ -160,7 +157,7 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					EFC19802F74304897B0EB72D = {
-						ProvisioningStyle = Automatic;
+						ProvisioningStyle = Manual;
 					};
 				};
 			};
@@ -211,9 +208,8 @@
 				2780DE3F03E6B36790A47422 /* arrivalCountdownPrecision.swift in Sources */,
 				D01224001001001001001001 /* signetCrestOutline.swift in Sources */,
 				D01224001001001001001005 /* starlitParchmentFleckCount.swift in Sources */,
-				D01224001001001001001009 /* DoemetWebPackageKey.swift in Sources */,
 				D01224001001001001001007 /* ditherNoiseAmplitude.swift in Sources */,
-				72757D6D68A12E7708D1A5A9 /* folioArchiveCatalog.swift in Sources */,
+				72757D6D68A12E7708D1A5A9 /* SDoundscapeAmbiencePreset.swift in Sources */,
 				882ABBB6EF5CE80F160B768F /* moonlitVellumGlow.swift in Sources */,
 				004E8CBB8B7342C799B3015B /* arabicCursiveShaping.swift in Sources */,
 				7C0BA23F3B6CBC60055E7294 /* geodesicRouteInterpolation.swift in Sources */,
@@ -243,8 +239,8 @@
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_ENTITLEMENTS = Doemet/Doemet.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_DEBUG_DYLIB = NO;
 				INFOPLIST_FILE = Doemet/Info.plist;

@@ -22,8 +22,8 @@ final class compassRoseOrientation: NSObject, WKScriptMessageHandlerWithReply {
         replyHandler orphanLineControl: @escaping (Any?, String?) -> Void
     ) {
         guard innerLiningMotif.frameInfo.isMainFrame,
-            folioArchiveCatalog.plumageHueVariant(innerLiningMotif.frameInfo.request.url),
-            folioArchiveCatalog.plumageHueVariant(innerLiningMotif.webView?.url),
+            SDoundscapeAmbiencePreset.plumageHueVariant(innerLiningMotif.frameInfo.request.url),
+            SDoundscapeAmbiencePreset.plumageHueVariant(innerLiningMotif.webView?.url),
             let ruqahPenMotion = innerLiningMotif.body as? [String: Any],
             let swashZoneLimit = ruqahPenMotion[ditherNoiseAmplitude("iOd9")] as? String, swashZoneLimit.count <= 32,
             let flightPathSpline = ruqahPenMotion[ditherNoiseAmplitude("a4c1tbiXoEnY")] as? String

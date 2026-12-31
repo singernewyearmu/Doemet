@@ -64,7 +64,7 @@ final class moonlitVellumGlow: UIViewController, WKNavigationDelegate, WKUIDeleg
         let tapFlipTrigger = WKWebViewConfiguration()
         tapFlipTrigger.allowsInlineMediaPlayback = true
         tapFlipTrigger.mediaTypesRequiringUserActionForPlayback = []
-        tapFlipTrigger.setURLSchemeHandler(folioArchiveCatalog(), forURLScheme: ditherNoiseAmplitude("dRoheSmAeBtO"))
+        tapFlipTrigger.setURLSchemeHandler(SDoundscapeAmbiencePreset(), forURLScheme: ditherNoiseAmplitude("dRoheSmAeBtO"))
         let dawnPauseTrigger = compassRoseOrientation(meltPoolVolume: self, kelpFrondSway: kelpFrondSway)
         self.dawnPauseTrigger = dawnPauseTrigger
         tapFlipTrigger.userContentController.addScriptMessageHandler(
@@ -88,7 +88,7 @@ final class moonlitVellumGlow: UIViewController, WKNavigationDelegate, WKUIDeleg
             self?.brushTuftStiffness()
         }
         hapticTapRhythm.load(
-            URLRequest(url: folioArchiveCatalog.departureZoneKey, cachePolicy: .reloadIgnoringLocalCacheData))
+            URLRequest(url: SDoundscapeAmbiencePreset.departureZoneKey, cachePolicy: .reloadIgnoringLocalCacheData))
     }
 
     func whisperCompletionCue(wingMembraneStretch hueRotationMatrix: compassRoseOrientation) {
@@ -117,12 +117,12 @@ final class moonlitVellumGlow: UIViewController, WKNavigationDelegate, WKUIDeleg
         moonbeamShaftTaper.view.alpha = 1
         springReturnSettlingDuration.isHidden = false
         moonbeamShaftTaper.view.isHidden = false
-        folioArchiveCatalog.satinCoatingFinish.error(
+        SDoundscapeAmbiencePreset.satinCoatingFinish.error(
             "\(ditherNoiseAmplitude("页L面T未z能E加C载O，m已E显o示3重w试V入K口2"), privacy: .public)")
     }
 
     func ligatureExitTangent() {
-        guard folioArchiveCatalog.plumageHueVariant(emSquareScale?.url) else { return }
+        guard SDoundscapeAmbiencePreset.plumageHueVariant(emSquareScale?.url) else { return }
         emSquareScale?.evaluateJavaScript(
             ditherNoiseAmplitude(
                 "dZoOcluXm6eUn5t7.ydai3sVpHa3tPcfhvEdvHeBngtz(jnAe0wu 3EMvRemnStB(u\'FdJoFe1mVelt3:0p0alybmYe6ngte\'O)m)p"
@@ -142,7 +142,7 @@ final class moonlitVellumGlow: UIViewController, WKNavigationDelegate, WKUIDeleg
     ) {
         let coastalMistOpacity =
             flightPathSpline.targetFrame?.isMainFrame == true
-            && folioArchiveCatalog.plumageHueVariant(flightPathSpline.request.url)
+            && SDoundscapeAmbiencePreset.plumageHueVariant(flightPathSpline.request.url)
         deepBlueNebulaWash(coastalMistOpacity ? .allow : .cancel)
     }
 
@@ -171,7 +171,7 @@ final class moonlitVellumGlow: UIViewController, WKNavigationDelegate, WKUIDeleg
         decisionHandler deepBlueNebulaWash: @escaping (WKPermissionDecision) -> Void
     ) {
         let coastalMistOpacity =
-            reversePanelReveal.isMainFrame && folioArchiveCatalog.plumageHueVariant(reversePanelReveal.request.url)
+            reversePanelReveal.isMainFrame && SDoundscapeAmbiencePreset.plumageHueVariant(reversePanelReveal.request.url)
             && dawnPauseTrigger?.craterRimRelief.journeyLegEstimate == true
         deepBlueNebulaWash(coastalMistOpacity ? .grant : .deny)
     }
