@@ -81,33 +81,6 @@ export default defineConfig(({ command, isPreview, mode }) => {
     const service = serviceProxy(environment)
     if (isPreview) config.preview = { ...service, port: 4173 }
     else {
-      // 只向布局验收页提供隔离的场景数据，不进入 H5 资源包或业务 API。
-      config.plugins.push({
-        name: 'doemet-layout',
-        configureServer(server) {
-          server.middlewares.use('/tests/moment-photos', (req, res, next) => {
-            if (!/^\/[a-z-]+\.webp$/.test(req.url)) return next()
-            res.setHeader('Content-Type', 'image/webp')
-            res.end(readFileSync(new URL('../Service/scripts/moment-photos' + req.url, import.meta.url)))
-          })
-          server.middlewares.use('/tests/live-covers', (req, res, next) => {
-            if (!/^\/(theo|sofia|river)\.webp$/.test(req.url)) return next()
-            res.setHeader('Content-Type', 'image/webp')
-            res.end(readFileSync(new URL('../Service/scripts/live-covers' + req.url, import.meta.url)))
-          })
-          server.middlewares.use('/tests/layout-data', async (req, res, next) => {
-            try {
-              const { layoutData } = await import('../Service/tests/layout.mjs')
-              const query = new URL(req.url, 'http://127.0.0.1').searchParams
-              res.setHeader('Content-Type', 'application/json; charset=utf-8')
-              res.setHeader('Cache-Control', 'no-store')
-              res.end(JSON.stringify(layoutData(query)))
-            } catch (error) {
-              next(error)
-            }
-          })
-        }
-      })
       config.server = {
         ...service,
         port: 5173,
