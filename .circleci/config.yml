@@ -51,8 +51,6 @@ jobs:
               source "${NVM_DIR:-$HOME/.nvm}/nvm.sh"
               nvm install 24
             fi
-            # Vite 配置会加载 Service 的模块，需要先安装其依赖。
-            npm ci --prefix Service --ignore-scripts --no-audit --no-fund
             cd H5
             npm ci --no-audit --no-fund
             npm run build
