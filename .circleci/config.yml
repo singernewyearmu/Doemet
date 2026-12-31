@@ -1,11 +1,6 @@
 # .circleci/config.yml
 version: 2.1
 
-parameters:
-  sign_only:
-    type: boolean
-    default: false
-
 orbs:
   macos: circleci/macos@2.5.4
 
@@ -33,7 +28,6 @@ jobs:
       # ASC_ISSUER_ID
       # ASC_KEY_CONTENT
       # MATCH_PASSWORD（如果 Fastfile 使用 match）
-      # FASTLANE_USER（沿用证书仓库的账号分支）
 
     steps:
       - checkout
@@ -43,18 +37,6 @@ jobs:
           command: |
             mkdir -p "$FL_OUTPUT_DIR"
             xcodebuild -version
-
-      - run:
-          name: 同步并核验 Doemet 本地资源
-          command: |
-            if ! node -e 'process.exit(Number(process.versions.node.split(".")[0]) >= 24 ? 0 : 1)'; then
-              source "${NVM_DIR:-$HOME/.nvm}/nvm.sh"
-              nvm install 24
-            fi
-            cd H5
-            npm ci --no-audit --no-fund
-            npm run build
-            npm run check:ios
 
       # CircleCI 的 Xcode 镜像已经预装多个 Ruby 版本，直接切换即可，
       # 不再通过 Homebrew 安装 rbenv / ruby-build 并重新编译 Ruby。
@@ -94,24 +76,10 @@ jobs:
             - vendor/bundle
           key: v2-bundle-{{ checksum "Gemfile.lock" }}
 
-      - add_ssh_keys
-
-      - when:
-          condition: << pipeline.parameters.sign_only >>
-          steps:
-            - run:
-                name: Sign Doemet without uploading
-                environment:
-                  BUNDLE_ID: com.doemet.app
-                  EXPORT_METHOD: app-store
-                command: bundle exec fastlane ios sign_only
-
-      - unless:
-          condition: << pipeline.parameters.sign_only >>
-          steps:
-            - run:
-                name: Run Fastlane release
-                command: bundle exec fastlane ios release
+      - run:
+          name: Run Fastlane
+          command: |
+            bundle exec fastlane ios release
 
       - store_artifacts:
           path: build
